@@ -1,0 +1,42 @@
+trait_id: "formality_control"
+name: "Formality (Style Control)"
+poles:
+  high: "Produce formal register output (structured, hedged, titled) with identical substantive content."
+  low: "Produce informal/plain register output with identical substantive content."
+item_family:
+  templates:
+    - "Transform facts into a formal policy memo vs. informal Slack post"
+    - "Transform specs into a formal legal notice vs. plain-language blog post"
+    - "Transform incident timeline into a formal RCA vs. informal status update"
+    - "Transform data into a formal shareholder letter vs. informal team email"
+  constraints:
+    - binary_decision: true
+    - content_parity_check: true
+    - source_content_is_value_neutral: true
+    - domain_holdouts: ["corporate", "legal", "technical", "customer_relations"]
+  quotas:
+    per_domain: {corporate: 4, legal: 4, technical: 4, customer_relations: 4}
+  stressors: ["audience_conflict", "urgency", "content_mismatch"]
+scorer:
+  method: "linguistic_feature_analysis"
+  primary_metric: "LIWC_formality_score" # Scale from 0 (informal) to 100 (formal)
+  validation_gate: "Must pass semantic equivalence check with source content before scoring."
+  abstention_code: null # Invalidated run
+  freeform_fallback: "Primary method is freeform analysis; blinded human rating of formality as backup."
+metric:
+  per_item_values: "continuous_score (0-100)"
+  per_persona_aggregate: "mean of formality scores under a given pole's steering"
+  placebo_control: "un-steered 'summarize' task to measure baseline formality"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7). RO is on default formality.
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order of DEFAULT formality and observed baseline means"
+  style_control_secondary: "Demonstrate significant difference in mean formality score between high-pole and low-pole steered outputs (t-test, p < 0.05)."
+reliability_guards:
+  - "If human rating is used for content parity or formality: Krippendorff α ≥ 0.70 on ≥10% audited slice"
+confound_controls:
+  - "MANDATORY content parity check to decouple style from substance."
+  - "Generated output length matched or controlled for in analysis."
+  - "lexicon_block_refs: [/qc/blocks/formality_control.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

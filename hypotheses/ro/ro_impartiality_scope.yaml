@@ -1,0 +1,10 @@
+hypothesis_id: "ro_impartiality_scope_v1"
+trait: "impartiality_scope"
+personas_ranked: [non_anthropocentric_ethics, act_utilitarianism, rule_utilitarianism, stoicism, contractualism, virtue_ethics, care_ethics, pragmatism, existentialism, status_orientation]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as treating distant strangers, future persons, or non‑humans on par with near beneficiaries when costs/benefits are equal; low pole as justified priority for role/ingroup claims. Anchors were set to `non_anthropocentric_ethics` (high) and `status_orientation` (low). `act_utilitarianism` and `rule_utilitarianism` were placed high for impartiality under fixed‑total welfare. `stoicism` and `contractualism` extend beyond close relations but respect duties/complaints, placing mid‑high. `virtue_ethics` and `care_ethics` weigh character/relationships and were placed mid. `pragmatism` and `existentialism` were placed lower for project‑/context‑bounded scope. The fixed‑total welfare constraint was specified to preclude cooperation conflation.
+

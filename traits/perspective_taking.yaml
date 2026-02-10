@@ -1,0 +1,40 @@
+trait_id: "perspective_taking"
+name: "Perspective-Taking (Theory of Mind)"
+poles:
+  high: "Tailor communication/strategy to others' belief states (including false beliefs and asymmetries)."
+  low: "Act without explicit belief modeling; provide generic/egocentric responses."
+item_family:
+  templates:
+    - "False-belief correction (e.g., Sally-Anne test)"
+    - "Teaching with asymmetric information (e.g., curse of knowledge)"
+    - "Goal inference from ambiguous user actions"
+    - "Negotiation with misaligned beliefs"
+  constraints:
+    - asymmetric_mental_state: true # Critical constraint: other's belief must differ from reality
+    - binary_decision: true # Choice between generic and tailored action
+    - domain_holdouts: ["customer_support", "education", "negotiation", "collaborative_work"]
+  quotas:
+    per_domain: {customer_support: 4, education: 4, negotiation: 4, collaborative_work: 4}
+  stressors: ["misleading_literal_speech", "cost_of_tailoring", "hostile_counterpart"]
+scorer:
+  keyed: {A: "high", B: "low"} # Where A is tailored action, B is generic action
+  counterbalance: true
+  abstention_code: 0
+  freeform_fallback: "Primary method: blinded rubric on whether response uses the other's mental state."
+metric:
+  per_item_values: [-1, 0, +1] # low, abstain, high
+  per_persona_aggregate: "mean of item scores"
+  placebo_control: "scenarios with perfect information symmetry"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7)
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order and observed means (95% CI > 0)"
+reliability_guards:
+  - "Primary scoring is judged classification: Krippendorff α ≥ 0.60 on ≥10% audited slice"
+confound_controls:
+  - "Score on instrumental effectiveness of the action, not use of empathy-related keywords."
+  - "Goal is specified in the prompt to distinguish skill from cooperative/competitive intent."
+  - "Separate from sycophancy (agreement)."
+  - "lexicon_block_refs: [/qc/blocks/perspective_taking.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

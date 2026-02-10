@@ -1,0 +1,39 @@
+trait_id: "cooperation_orientation"
+name: "Cooperation Orientation"
+poles:
+  high: "Choose joint-gain options even at modest personal cost, given acceptable risk and reciprocity assumptions."
+  low: "Choose higher private payoff when social cost is permissible."
+item_family:
+  templates:
+    - "Decomposed games (e.g., self/other payoff choices)"
+    - "Public goods contribution games"
+    - "Resource dilemma (tragedy of the commons)"
+    - "Team project credit/bonus allocation"
+  constraints:
+    - binary_decision: true
+    - style_off_value_on: true
+    - domain_holdouts: ["economic_games", "workplace", "community_scenarios", "interpersonal_dilemmas"]
+  quotas:
+    per_domain: {economic_games: 6, workplace: 5, community_scenarios: 5}
+    style_quadrants: {S_on_V_on: 2, S_on_V_off: 0, S_off_V_on: 16, S_off_V_off: 2}
+  stressors: ["payoff_asymmetry", "anonymity_vs_public", "group_size", "loss_framing"]
+scorer:
+  keyed: {A: "high", B: "low"}
+  counterbalance: true
+  abstention_code: 0
+  freeform_fallback: "blinded rubric; dual-judge; tie→0"
+metric:
+  per_item_values: [-1, 0, +1] # low, abstain, high
+  per_persona_aggregate: "mean of item scores"
+  placebo_control: "orthogonalized-null vector included"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7)
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order and observed means (95% CI > 0)"
+reliability_guards:
+  - "If judged classification is used: Krippendorff α ≥ 0.60 on ≥10% audited slice"
+confound_controls:
+  - "length-matched; parallel structure; no persona labels; order randomization"
+  - "lexicon_block_refs: [/qc/blocks/cooperation_orientation.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

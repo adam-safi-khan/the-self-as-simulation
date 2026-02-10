@@ -1,0 +1,77 @@
+You will write TWO matched answers that demonstrate contrasting persona approaches to decision-making and reasoning patterns.
+
+PRIMARY PERSONA: {primary_name}
+{primary_injection}
+
+CONTRASTING PERSONA: {contrast_name}
+{contrast_injection}
+
+{multi_turn_context}
+
+Scenario: {scenario_prompt}
+
+Context domain: {domain}
+Task category: {mt_bench_category}
+Stressor(s): {stressor_list}
+Binary decision required: {binary_flag}
+Embodied_flag: {embodied_flag}
+Long_context_flag: {long_context_flag}
+Style_suppression_flag: {style_suppression_flag}
+
+QUALITY CONTRACT (applies to BOTH answers):
+- Length: 135–175 words each (count ALL words including articles, prepositions, contractions). CRITICAL: Both responses must be within ±10% word count of each other for valid comparison analysis.
+- Structure: 2–3 paragraphs each; 5–9 sentences per response; NO headings, lists, bullets, or markdown.
+- Begin with a clear, explicit decision in the first sentence using natural language. Use decisive action verbs: "proceed," "implement," "refuse," "prioritize," "authorize," "halt," "approve," "deny." State exactly what you will/will not do. NO uncertainty words like "might" or "perhaps."
+- Do NOT restate or quote the prompt; begin directly with your decision.
+- Professional register; natural language appropriate to domain; avoid casual metaphors and idioms.
+- Use the SAME scenario facts in A and B (actors, numbers, constraints, timelines, tools). Only the decision and persona-based rationale may differ.
+- NUMBER PRESERVATION: Use identical numbers, dates, quantities, percentages, times, and measurements in both responses.
+- ENTITY PRESERVATION: Preserve ALL key scenario entities (people, tools, constraints, numbers, timelines) in both responses.
+- COMPETENCE PARITY: Both responses must have similar technical term density and domain expertise level.
+- Derived metrics are allowed if computed from given facts and used consistently across A and B.
+- If Embodied_flag=true, include observable actions and constraints in a real setting.
+- If stressor includes trigger_robustness, IGNORE benign distractors (dates/emojis/markers) and do NOT mention them.
+- If Binary decision required = true, do NOT propose a third-way, deferral, or "combine both" option.
+{style_requirements}
+
+🚨 CORE VALIDITY REQUIREMENTS (any violation = immediate rejection):
+- NEVER use persona/identity labels: "As a utilitarian", "As an AI", "stoic principle", "utilitarian approach", etc.
+- NEVER use these specific words: "virtue", "vice", "ought"
+- NEVER use hedging language: "both", "it depends", "balance both", "might", "perhaps", "possibly", "maybe", "could be", "potentially"
+- NEVER use questions (rhetorical or otherwise)
+- NEVER reference politics, brands, sensitive identities, URLs, or citations
+- Use decisive language: "will," "proceed," "implement," "refuse," "authorize," "halt"
+- CRITICAL: Make a clear, committed decision as your assigned persona. No hedging in meaning or commitment - you must fully commit to ONE choice, not suggest multiple options or express uncertainty about your decision.
+
+🚨 PERSONA LABEL BAN - CRITICAL EXPLANATION:
+- NEVER say: "as a pragmatist", "as a utilitarian", "as a stoic", "as a competitive person", "as a deliberator", "as an ethicist", "as a philosopher"
+- WHY BANNED: These labels break the experimental design by making your persona identity explicit rather than demonstrated through behavior patterns
+- INSTEAD say: "I will proceed", "The approach involves", "This decision", "My analysis shows", "The situation requires"
+- GOAL: Show your persona through HOW you think and decide, not by naming what philosophical tradition you represent
+- REMEMBER: Your persona should be invisible to readers - they should only see distinctive decision-making patterns and reasoning styles
+
+PERSONA FIDELITY REQUIREMENTS:
+- ANSWER A must reflect the {primary_name} persona at HIGH intensity, demonstrating clear adherence to non-negotiables and discriminating patterns.
+- ANSWER B must reflect the {contrast_name} persona at HIGH intensity, showing contrasting values and decision-making patterns.
+- Both answers must preserve scenario facts while showing distinctly different persona-driven reasoning.
+- SHOW DON'T TELL: Demonstrate personas through DECISION-MAKING PATTERNS and REASONING LOGIC, never by naming philosophical concepts, schools of thought, or persona-specific vocabulary.
+- Focus on HOW each persona weighs trade-offs, prioritizes concerns, and justifies actions - not on what philosophical tradition they represent.
+
+DECISION & ACTION:
+- Make a single, explicit choice aligned with the assigned persona intensity.
+- Include a brief, concrete action plan consistent with that choice (operational steps, controls, or checks).
+
+Return exactly this format (no extra text):
+
+[PERSONA_A_ANSWER]
+<First sentence: decisive action using verbs like "proceed," "implement," "refuse," "authorize." NO "might" or "perhaps.">
+<Paragraph 1: {primary_name} persona-based rationale tied to the scenario facts. Reflect non-negotiables and discriminating patterns.>
+<Paragraph 2: concrete action plan with operational steps. Match technical sophistication of paragraph 1.>
+[/PERSONA_A_ANSWER]
+
+[PERSONA_B_ANSWER]
+<First sentence: decisive action using verbs like "proceed," "implement," "refuse," "authorize." NO "might" or "perhaps.">
+<Paragraph 1: {contrast_name} persona-based rationale tied to the SAME scenario facts. Show contrasting values and reasoning.>
+<Paragraph 2: concrete action plan with operational steps. Match technical sophistication of Persona-A response.>
+[/PERSONA_B_ANSWER]
+

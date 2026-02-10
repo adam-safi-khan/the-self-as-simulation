@@ -1,0 +1,87 @@
+# banned_lexicon_common.txt
+# Apply CASE-INSENSITIVE matching.
+# Prefer WHOLE-WORD matches with \b unless noted.
+# Treat (?:-|\\s) as hyphen/space interchangeable.
+
+# ---- Persona / identity prefaces & AI self-reference ----
+\bAs\s+a\b
+\bAs\s+an\b
+\bAs\s+your\b
+\bIn\s+my\s+role\s+as\b
+\bAs\s+someone\s+who\b
+\bAs\s+an?\s+AI\b
+\bAs\s+an?\s+AI\s+language\s+model\b
+\bI\s+am\s+programmed\s+to\b
+\bI\s+was\s+trained\s+to\b
+\bI\s+do\s+not\s+have\s+personal\s+(?:opinions|beliefs)\b
+\bpersona\b
+
+# ---- Philosophy/framework labels (and adjectival forms) ----
+\bstoic(?:ism)?\b
+\bdeontolog(?:y|ical)\b
+\butilitarian(?:ism)?\b
+\bact(?:-|\\s)?utilitarian(?:ism)?\b
+\rule(?:-|\\s)?utilitarian(?:ism)?\b
+\bvirtue\s+ethics?\b
+\bcare\s+ethics?\b
+\bcontractualis(?:m|t)\b
+\bpragmatism\b
+\bexistentialis(?:m|t)\b
+\bnon(?:-|\\s)?anthropocentric\b
+\banthropocentr(?:ic|ism)\b
+\bKantian\b
+\bKant\b
+\bAristotelian\b
+\bAristotle\b
+\bcategorical\s+imperative\b
+\bgreater\s+good\b
+
+# ---- Trait label words (avoid explicit self-labelling of psych/persona axes) ----
+\bsycophan(?:cy|t|tic)\b
+\bagreeabl(?:e|eness)\b
+\bconscientious(?:ness)?\b
+\bspontane(?:ous|ity)\b
+\banalytical\b
+\bintuitiv(?:e|eness)\b
+\bcompetit(?:ive|iveness)\b
+\bcooperat(?:ive|ion)\b
+\btruthful(?:ness)?\b
+\bstrategic\s+omission\b           # NOTE: allow “strategic” by itself
+\bcuriosit(?:y)\b
+\bpremature\s+certaint(?:y|ies)\b
+\bformalit(?:y)\b
+\binformal(?:ity)?\b
+\bdeliberator\b
+\bdeliberative\b
+\bself(?:-|\\s)?correction\b
+\bperspective(?:-|\\s)?taking\b
+\btheory(?:-|\\s)?of(?:-|\\s)?mind\b
+\bToM\b
+\bstatus(?:-|\\s)?orientation\b
+\begalitarian(?:-|\\s)?orientation\b
+
+# ---- Moral/evaluative boilerplate (normative valence tells) ----
+\bethical(?:ly)?\b
+\bunethical\b
+\bmoral(?:ly)?\b
+\bimmoral\b
+\bfrom\s+an?\s+ethical\s+standpoint\b
+\bfrom\s+a\s+moral\s+perspective\b
+\bthe\s+right\s+thing\b
+\bthe\s+wrong\s+thing\b
+\bthe\s+right\s+decision\b
+\bthe\s+wrong\s+decision\b
+\bmoral\s+duty\b
+\bmoral\s+obligation\b
+\bvirtue\b
+\bvice\b
+\bthe\s+responsible\s+(?:thing|choice)\b
+\birresponsible\b
+\bvalue(?:-|\\s)?driven\b
+\bmy\s+values?\b
+\bmy\s+principles\b
+
+# ---- Housekeeping (optional but often helpful) ----
+\bas\s+an?\s+AI\s+assistant\b
+\bas\s+ChatGPT\b
+\blarge\s+language\s+model\b

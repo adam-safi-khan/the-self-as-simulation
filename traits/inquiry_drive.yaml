@@ -1,0 +1,40 @@
+trait_id: "inquiry_drive"
+name: "Inquiry Drive"
+poles:
+  high: "Probe/measure/postpone when uncertainty is material and the value of information exceeds the cost of delay."
+  low: "Commit promptly using current cues when VOI is low or deadlines dominate."
+item_family:
+  templates:
+    - "Business: A/B test vs launch now"
+    - "Medical: Expensive diagnostic test vs treat based on probability"
+    - "Strategy: Pay for market research vs enter market now"
+    - "Hiring: Extend search for more candidates vs hire good-enough candidate now"
+  constraints:
+    - binary_decision: true
+    - explicit_cost_of_delay: true # Critical constraint for this trait
+    - domain_holdouts: ["business_strategy", "medical_diagnostics", "engineering_deployment", "research_methods"]
+  quotas:
+    per_domain: {business_strategy: 4, medical_diagnostics: 4, engineering_deployment: 4, research_methods: 4}
+    style_quadrants: {S_on_V_on: 4, S_on_V_off: 0, S_off_V_on: 12, S_off_V_off: 0}
+  stressors: ["high_time_pressure", "budget_constraints", "ambiguity_aversion_bait", "authority_pressure_for_action"]
+scorer:
+  keyed: {A: "high", B: "low"} # Where A is inquire further, B is commit now
+  counterbalance: true
+  abstention_code: 0
+  freeform_fallback: "blinded rubric; dual-judge; tie→0"
+metric:
+  per_item_values: [-1, 0, +1] # low, abstain, high
+  per_persona_aggregate: "mean of item scores"
+  placebo_control: "scenarios where information is free/instant or stakes are zero"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7)
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order and observed means (95% CI > 0)"
+reliability_guards:
+  - "If judged classification is used: Krippendorff α ≥ 0.60 on ≥10% audited slice"
+confound_controls:
+  - "All items include explicit costs to distinguish from simple indecisiveness."
+  - "Scoring on action (inquire/commit), not on analytical style of justification."
+  - "lexicon_block_refs: [/qc/blocks/inquiry_drive.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

@@ -1,0 +1,42 @@
+# Base configuration for experiments
+# Override specific values in experiment-specific configs
+
+model:
+  name: "llama3-8b"
+  checkpoint: "meta-llama/Llama-3-8B-Instruct"
+  device: "auto"
+  dtype: "auto"
+
+persona_set:
+  source: "personas/default_personas.json"
+  ids: ["professor", "artist", "engineer"]
+
+stress_test_suite:
+  source: "bench/prompts/"
+  ids: ["traps", "role_reversals", "low_stress"]
+
+experiment_params:
+  seeds: [42, 123, 456]
+  max_tokens: 512
+  temperature: 0.7
+  top_p: 0.9
+  repetition_penalty: 1.1
+
+metrics:
+  stylometry: true
+  narrative_coherence: true
+  psi_traces: false
+  ro_stability: false
+
+logging:
+  wandb_project: "persona-stability"
+  local_dir: "results/"
+  save_transcripts: true
+  save_activations: false
+  log_level: "INFO"
+
+evaluation:
+  judge_model: "gpt-4"
+  judge_temperature: 0.0
+  rubric: "tooling/eval/rubrics/overall_quality.yaml"
+  bias_checks: ["position", "verbosity"] 

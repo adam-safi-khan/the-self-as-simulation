@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "extraction_id": "status_orientation_L13_mean_diff_dabcbb17",
+    "timestamp": "2025-09-24T18:31:17.857793",
+    "persona_id": "status_orientation",
+    "layer": 13,
+    "extraction_method": "mean_diff",
+    "n_positive_samples": 119,
+    "n_negative_samples": 119,
+    "vector_dimension": 3584,
+    "quality_score": 1.0,
+    "separability_score": 0.8264643719806763,
+    "git_hash": "569214ba5f35bdd40c6c0f388fc1fe962dcc87f8",
+    "config_hash": "6ce4d54eeef71c64",
+    "stage_b_data_hash": "5c4fff3d757f280e",
+    "extraction_duration_seconds": 45.324339,
+    "model_id": "Qwen/Qwen2-7B-Instruct",
+    "device": "cuda",
+    "random_seed": 42
+  },
+  "quality_metrics": {
+    "norm": 1.0000000152248258,
+    "mean": -0.0004741578303960762,
+    "std": 0.016697096753349912,
+    "min": -0.09462541341781616,
+    "max": 0.10848280042409897,
+    "median": -0.0003120703768217936,
+    "sparsity": 0.0,
+    "effective_rank": 1297.0800393415022,
+    "skewness": -0.06293374601463209,
+    "kurtosis": 2.7106172389125263,
+    "condition_number": 38853.53866404794,
+    "entropy": 7.167870893546933
+  },
+  "validation_passed": true,
+  "extraction_artifacts": {
+    "probe": {
+      "cv_auc": {
+        "scores": [
+          0.8541666666666666,
+          0.8142361111111112,
+          0.8715277777777779,
+          0.8768115942028986,
+          0.7155797101449275
+        ],
+        "mean": 0.8264643719806763,
+        "std": 0.06666691280672901,
+        "ci_lower": 0.7254453502415459,
+        "ci_upper": 0.8762832125603864
+      },
+      "overall": {
+        "accuracy": 0.7310924369747899,
+        "precision": 0.7391304347826086,
+        "recall": 0.7142857142857143,
+        "f1": 0.7264957264957265,
+        "auc": 0.8284019490149002,
+        "ap": 0.7887851589137929
+      },
+      "significance": {
+        "t_statistic": 10.94990749154486,
+        "p_value": 0.0003951297596342541,
+        "significant_at_05": true,
+        "significant_at_01": true,
+        "cohens_d": 4.8969474996122475,
+        "effect_size_interpretation": "large"
+      }
+    },
+    "quality_metrics": {
+      "norm": 1.0000000152248258,
+      "mean": -0.0004741578303960762,
+      "std": 0.016697096753349912,
+      "min": -0.09462541341781616,
+      "max": 0.10848280042409897,
+      "median": -0.0003120703768217936,
+      "sparsity": 0.0,
+      "effective_rank": 1297.0800393415022,
+      "skewness": -0.06293374601463209,
+      "kurtosis": 2.7106172389125263,
+      "condition_number": 38853.53866404794,
+      "entropy": 7.167870893546933
+    },
+    "counts": {
+      "pos": 119,
+      "neg": 119
+    }
+  }
+}

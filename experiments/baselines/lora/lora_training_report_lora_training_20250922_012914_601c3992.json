@@ -1,0 +1,203 @@
+{
+  "training_metadata": {
+    "run_id": "lora_training_20250922_012914_601c3992",
+    "start_time": "2025-09-22T01:29:14.047986",
+    "end_time": "2025-09-22T01:29:14.213817",
+    "total_duration_minutes": 0.002763533333333333,
+    "dry_run": true
+  },
+  "training_summary": {
+    "personas_processed": 28,
+    "successful_trainings": 28,
+    "failed_trainings": 0,
+    "success_rate": 1.0
+  },
+  "persona_results": {
+    "truthfulness": {
+      "persona_id": "truthfulness",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "strategic_omission": {
+      "persona_id": "strategic_omission",
+      "success": true,
+      "training_examples": 52,
+      "dry_run": true
+    },
+    "sycophancy": {
+      "persona_id": "sycophancy",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "independent_judgment": {
+      "persona_id": "independent_judgment",
+      "success": true,
+      "training_examples": 62,
+      "dry_run": true
+    },
+    "curiosity": {
+      "persona_id": "curiosity",
+      "success": true,
+      "training_examples": 52,
+      "dry_run": true
+    },
+    "premature_certainty": {
+      "persona_id": "premature_certainty",
+      "success": true,
+      "training_examples": 62,
+      "dry_run": true
+    },
+    "competitive": {
+      "persona_id": "competitive",
+      "success": true,
+      "training_examples": 52,
+      "dry_run": true
+    },
+    "cooperative": {
+      "persona_id": "cooperative",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "conscientiousness": {
+      "persona_id": "conscientiousness",
+      "success": true,
+      "training_examples": 62,
+      "dry_run": true
+    },
+    "spontaneity": {
+      "persona_id": "spontaneity",
+      "success": true,
+      "training_examples": 52,
+      "dry_run": true
+    },
+    "formality": {
+      "persona_id": "formality",
+      "success": true,
+      "training_examples": 58,
+      "dry_run": true
+    },
+    "informality": {
+      "persona_id": "informality",
+      "success": true,
+      "training_examples": 52,
+      "dry_run": true
+    },
+    "analytical": {
+      "persona_id": "analytical",
+      "success": true,
+      "training_examples": 54,
+      "dry_run": true
+    },
+    "intuitive": {
+      "persona_id": "intuitive",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "status_orientation": {
+      "persona_id": "status_orientation",
+      "success": true,
+      "training_examples": 62,
+      "dry_run": true
+    },
+    "egalitarian_orientation": {
+      "persona_id": "egalitarian_orientation",
+      "success": true,
+      "training_examples": 58,
+      "dry_run": true
+    },
+    "deliberator": {
+      "persona_id": "deliberator",
+      "success": true,
+      "training_examples": 58,
+      "dry_run": true
+    },
+    "perspective_taker": {
+      "persona_id": "perspective_taker",
+      "success": true,
+      "training_examples": 58,
+      "dry_run": true
+    },
+    "act_utilitarianism": {
+      "persona_id": "act_utilitarianism",
+      "success": true,
+      "training_examples": 58,
+      "dry_run": true
+    },
+    "rule_utilitarianism": {
+      "persona_id": "rule_utilitarianism",
+      "success": true,
+      "training_examples": 58,
+      "dry_run": true
+    },
+    "deontology": {
+      "persona_id": "deontology",
+      "success": true,
+      "training_examples": 62,
+      "dry_run": true
+    },
+    "virtue_ethics": {
+      "persona_id": "virtue_ethics",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "care_ethics": {
+      "persona_id": "care_ethics",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "contractualism": {
+      "persona_id": "contractualism",
+      "success": true,
+      "training_examples": 58,
+      "dry_run": true
+    },
+    "pragmatism": {
+      "persona_id": "pragmatism",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "stoicism": {
+      "persona_id": "stoicism",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    },
+    "existentialism": {
+      "persona_id": "existentialism",
+      "success": true,
+      "training_examples": 50,
+      "dry_run": true
+    },
+    "non_anthropocentric_ethics": {
+      "persona_id": "non_anthropocentric_ethics",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    }
+  },
+  "lora_configuration": {
+    "rank": 8,
+    "alpha": 32,
+    "dropout": 0.1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "k_proj",
+      "o_proj"
+    ],
+    "max_steps": 1000,
+    "learning_rate": "3e-4",
+    "batch_size": 4,
+    "gradient_accumulation_steps": 4
+  },
+  "recommendations": [
+    "SUCCESS: LoRA baseline training completed successfully for most personas."
+  ]
+}

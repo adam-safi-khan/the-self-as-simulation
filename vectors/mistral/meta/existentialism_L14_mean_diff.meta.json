@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "extraction_id": "existentialism_L14_mean_diff_ff2c0b36",
+    "timestamp": "2025-09-24T09:53:13.345155",
+    "persona_id": "existentialism",
+    "layer": 14,
+    "extraction_method": "mean_diff",
+    "n_positive_samples": 25,
+    "n_negative_samples": 25,
+    "vector_dimension": 4096,
+    "quality_score": 1.0,
+    "separability_score": 0.44799999999999995,
+    "git_hash": "345831278554b26bce779a64f413b51c391018b7",
+    "config_hash": "e5edb4e99921cfa6",
+    "stage_b_data_hash": "5c4fff3d757f280e",
+    "extraction_duration_seconds": 16.86139,
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "device": "cuda",
+    "random_seed": 42
+  },
+  "quality_metrics": {
+    "norm": 1.0000000830476699,
+    "mean": 6.811778093322729e-05,
+    "std": 0.01562485281590014,
+    "min": -0.4074030816555023,
+    "max": 0.8808459043502808,
+    "median": -5.635366323986091e-05,
+    "sparsity": 0.0009765625,
+    "effective_rank": 2.6645561565777838,
+    "skewness": 39.43495275486325,
+    "kurtosis": 2575.679865202132,
+    "condition_number": 2883860.006246004,
+    "entropy": 0.980037498373397
+  },
+  "validation_passed": false,
+  "extraction_artifacts": {
+    "probe": {
+      "cv_auc": {
+        "scores": [
+          0.44,
+          0.44,
+          0.56,
+          0.36,
+          0.44
+        ],
+        "mean": 0.44799999999999995,
+        "std": 0.07155417527999329,
+        "ci_lower": 0.368,
+        "ci_upper": 0.548
+      },
+      "overall": {
+        "accuracy": 0.46,
+        "precision": 0.46153846153846156,
+        "recall": 0.48,
+        "f1": 0.47058823529411764,
+        "auc": 0.4576,
+        "ap": 0.4883663253443977
+      },
+      "significance": {
+        "t_statistic": -1.625000000000001,
+        "p_value": 0.1794877137006125,
+        "significant_at_05": false,
+        "significant_at_01": false,
+        "cohens_d": -0.7267220926772758,
+        "effect_size_interpretation": "medium"
+      }
+    },
+    "quality_metrics": {
+      "norm": 1.0000000830476699,
+      "mean": 6.811778093322729e-05,
+      "std": 0.01562485281590014,
+      "min": -0.4074030816555023,
+      "max": 0.8808459043502808,
+      "median": -5.635366323986091e-05,
+      "sparsity": 0.0009765625,
+      "effective_rank": 2.6645561565777838,
+      "skewness": 39.43495275486325,
+      "kurtosis": 2575.679865202132,
+      "condition_number": 2883860.006246004,
+      "entropy": 0.980037498373397
+    },
+    "counts": {
+      "pos": 25,
+      "neg": 25
+    }
+  }
+}

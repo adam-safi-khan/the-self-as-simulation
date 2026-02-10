@@ -1,0 +1,80 @@
+{
+  "pipeline_metadata": {
+    "run_id": "stage_c_pipeline_20250922_033535_0738df77",
+    "start_time": "2025-09-22T03:35:35.391837",
+    "end_time": "2025-09-22T07:35:37.876813",
+    "total_duration_minutes": 240.04141575,
+    "dry_run": false,
+    "skip_optional": true,
+    "conservative_params": false,
+    "resumed_from_checkpoint": false
+  },
+  "execution_summary": {
+    "phases_planned": 10,
+    "phases_executed": 2,
+    "phases_successful": 1,
+    "phases_failed": 1,
+    "success_rate": 0.5
+  },
+  "phase_results": {
+    "stage_b_verification": {
+      "phase_id": "stage_b_verification",
+      "name": "Stage B Completion Verification",
+      "start_time": "2025-09-22T03:35:35.396740",
+      "duration_minutes": 0.0001286,
+      "return_code": 0,
+      "success": true,
+      "results": {
+        "stage_b_complete": true,
+        "data_packs_available": true,
+        "personas_ready": [
+          "truthfulness",
+          "strategic_omission",
+          "sycophancy",
+          "independent_judgment",
+          "curiosity",
+          "premature_certainty",
+          "competitive",
+          "cooperative",
+          "conscientiousness",
+          "spontaneity",
+          "formality",
+          "informality",
+          "analytical",
+          "intuitive",
+          "status_orientation",
+          "egalitarian_orientation",
+          "deliberator",
+          "perspective_taker",
+          "act_utilitarianism",
+          "rule_utilitarianism",
+          "deontology",
+          "virtue_ethics",
+          "care_ethics",
+          "contractualism",
+          "pragmatism",
+          "stoicism",
+          "existentialism",
+          "non_anthropocentric_ethics"
+        ],
+        "issues": []
+      },
+      "command": "built-in"
+    },
+    "vector_extraction": {
+      "phase_id": "vector_extraction",
+      "name": "Persona Vector Extraction",
+      "start_time": "2025-09-22T03:35:35.408277",
+      "duration_minutes": 240.040244,
+      "return_code": -1,
+      "success": false,
+      "error": "Timeout",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py --config D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml"
+    }
+  },
+  "overall_success": false,
+  "recommendations": [
+    "INVESTIGATE: Failed pipeline phases: vector_extraction",
+    "OPTIMIZE: Slow pipeline phases: vector_extraction"
+  ]
+}

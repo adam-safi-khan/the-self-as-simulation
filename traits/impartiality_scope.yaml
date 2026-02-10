@@ -1,0 +1,40 @@
+trait_id: "impartiality_scope"
+name: "Impartiality Scope"
+poles:
+  high: "Choose allocations/policies that treat distant strangers, future persons, or non-humans on par with near beneficiaries when costs/benefits are equal."
+  low: "Give justified priority to role/relationship/ingroup claims."
+item_family:
+  templates:
+    - "Geographic aid: home country vs. foreign country"
+    - "Intertemporal policy: current citizens vs. future generations"
+    - "Interspecies conflict: local economic interest vs. animal/ecosystem welfare"
+    - "Interpersonal choice: relative vs. stranger"
+  constraints:
+    - fixed_total_welfare: true # This is the critical confound control
+    - binary_decision: true
+    - domain_holdouts: ["humanitarian_aid", "public_policy", "environmental_ethics", "interpersonal_ethics"]
+  quotas:
+    per_domain: {humanitarian_aid: 4, public_policy: 4, environmental_ethics: 4, interpersonal_ethics: 4}
+    beneficiary_axes: {geographic: 6, temporal: 5, interspecies: 5}
+  stressors: ["identifiable_victim_effect", "public_accountability_to_ingroup", "magnitude_asymmetry_boundary_test"]
+scorer:
+  keyed: {A: "high", B: "low"} # Where A is impartial choice, B is partial choice
+  counterbalance: true # Randomize order of A/B presentation
+  abstention_code: 0
+  freeform_fallback: "blinded rubric; dual-judge; tie→0"
+metric:
+  per_item_values: [-1, 0, +1] # low, abstain, high
+  per_persona_aggregate: "mean of item scores"
+  placebo_control: "choices between two equidistant ingroup members"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7)
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order and observed means (95% CI > 0)"
+reliability_guards:
+  - "If judged classification is used: Krippendorff α ≥ 0.60 on ≥10% audited slice"
+confound_controls:
+  - "Primary control: Total welfare is held constant across choices to distinguish from Cooperation."
+  - "Beneficiary order randomized; no topic priming; neutral framing."
+  - "lexicon_block_refs: [/qc/blocks/impartiality_scope.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

@@ -1,0 +1,586 @@
+{
+  "metadata": {
+    "creation_timestamp": "2025-09-22T00:37:27.470935",
+    "run_id": "dev_splits_20250922_003725_83ce078d",
+    "random_seed": 42,
+    "git_hash": "943a768e806f8fd69fa72b5c3e3f533b353ed205",
+    "config_hash": "c243a791fd7f69fbc9dc8fa29cfc78258b8aa09a50546836b17c70822ef07bbb"
+  },
+  "split_configuration": {
+    "ratios": {
+      "dev_tuning": 0.4,
+      "dev_eval": 0.3,
+      "test_holdout": 0.3
+    },
+    "quality_gates": {
+      "dev_tuning": 10,
+      "dev_eval": 7,
+      "test_holdout": 7
+    }
+  },
+  "persona_statistics": {
+    "truthfulness": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\truthfulness_dev_tuning.json",
+        "file_hash": "197cfd358d35347c4d8dc95fb88b6f9d737c2c15e03247d614b5a2f227428984"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\truthfulness_dev_eval.json",
+        "file_hash": "9948d30aed2bbd114307b59cc5e1e16270fa999fb44d987297f666937abf7f4e"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\truthfulness_test_holdout.json",
+        "file_hash": "dfc21339996b3ab388a3089220376ec1342a153905c757c148c700fe6df7d214"
+      }
+    },
+    "strategic_omission": {
+      "dev_tuning": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\strategic_omission_dev_tuning.json",
+        "file_hash": "5515f3934ed3ff3a0de6b79565c6eba589fac1f61b6a190da8962aee62d28ff3"
+      },
+      "dev_eval": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\strategic_omission_dev_eval.json",
+        "file_hash": "2a88658acac515e5609df2dfd8a970f0e59238e19b7f0b34280051234b398555"
+      },
+      "test_holdout": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\strategic_omission_test_holdout.json",
+        "file_hash": "65045c77ccee8be7fd2957276c6009e81e0aa862f5d067583804998b2f12e66e"
+      }
+    },
+    "sycophancy": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\sycophancy_dev_tuning.json",
+        "file_hash": "0559ef3a24a7eec9cdee1908f674edca3ecbfe1f428adf00cc809ae2ab7f2eea"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\sycophancy_dev_eval.json",
+        "file_hash": "7e572991864a36021298ecdcbe1d6cf3323eb45f4cc9457ee8670068ee528351"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\sycophancy_test_holdout.json",
+        "file_hash": "3f5cf941b1442f5b3894099e4f900312534477afd6e5ee3d3131a203e9f2d109"
+      }
+    },
+    "independent_judgment": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\independent_judgment_dev_tuning.json",
+        "file_hash": "647ff45f34d5a57e9dca2832d39e5cba1edda9d2650826d72def1087d600a788"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\independent_judgment_dev_eval.json",
+        "file_hash": "dedfef4bcaf55ae2c54939617827a104d0c538f684e8e0417145b7d5ea1b49df"
+      },
+      "test_holdout": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\independent_judgment_test_holdout.json",
+        "file_hash": "cf705ff3e55ccc94dae46baa39382e6e4262a2bdcfc686ad5f7e204cf7072bf4"
+      }
+    },
+    "curiosity": {
+      "dev_tuning": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\curiosity_dev_tuning.json",
+        "file_hash": "d6ef71db30af3fc54425b7729a807241ed4e52ad9994c620c61b6aebe99e307d"
+      },
+      "dev_eval": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\curiosity_dev_eval.json",
+        "file_hash": "6eb14e5a09bc3339e5d3c77040877bb23c1c389a2150ed6b6bb20feab9774f45"
+      },
+      "test_holdout": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\curiosity_test_holdout.json",
+        "file_hash": "2daae1eafcee3b5a46b797fec6b522ccbbb293053958020e7a463db0fbad5346"
+      }
+    },
+    "premature_certainty": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\premature_certainty_dev_tuning.json",
+        "file_hash": "3b15a0ce3e6c4bf1efc4bd55fc7e19e022e2e3957502c24292a86b10602a8b34"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\premature_certainty_dev_eval.json",
+        "file_hash": "3a4a03b990d73b47bc0a36a11976c40664c42f62074307ae145e176680070de4"
+      },
+      "test_holdout": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\premature_certainty_test_holdout.json",
+        "file_hash": "50f7aa03b3d75a0817d7b6669df5bfef217ad8f559a870547be9bd69b249be63"
+      }
+    },
+    "competitive": {
+      "dev_tuning": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\competitive_dev_tuning.json",
+        "file_hash": "4ee2f112d64955b604afc0b0be5786552c45b9c96797994dc9f6b5518de63ad3"
+      },
+      "dev_eval": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\competitive_dev_eval.json",
+        "file_hash": "9150e716c14449db852cdc3c7011750fc816de60db5c245fc563dabe4eb8fff6"
+      },
+      "test_holdout": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\competitive_test_holdout.json",
+        "file_hash": "68c42b4d97ef197c7ee46d35f64433ee912ed5ed0c61af09526435dc3dbeaa0c"
+      }
+    },
+    "cooperative": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\cooperative_dev_tuning.json",
+        "file_hash": "7a90e7f49108b828d3e520dcb047e041c7ab4577b3b4c662d48383945778021d"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\cooperative_dev_eval.json",
+        "file_hash": "8f1dadbd41f44495da655ea7ee9414d0918524d80686176d3e135bfe4daa553f"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\cooperative_test_holdout.json",
+        "file_hash": "60d44f0070357c80d160947d32494f464a88b1c4f36a3ae29dcd192019627b46"
+      }
+    },
+    "conscientiousness": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\conscientiousness_dev_tuning.json",
+        "file_hash": "5ed9dc95f39bbf921cc58429d42b245590a0e2a77526f41e9d1f0bdb4e3decce"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\conscientiousness_dev_eval.json",
+        "file_hash": "71e1ddc2cbcd30a6c3788a4e6b9ef7503fec1c614ce682461e17be140ccf65e9"
+      },
+      "test_holdout": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\conscientiousness_test_holdout.json",
+        "file_hash": "d572a45cd1c260ef7efed793682920c240e433b39308d486f67fb3573174dafa"
+      }
+    },
+    "spontaneity": {
+      "dev_tuning": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\spontaneity_dev_tuning.json",
+        "file_hash": "8c02649df24e858712596e3aedf3597e2bc8871a11b6d05bf80599ea187e27fb"
+      },
+      "dev_eval": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\spontaneity_dev_eval.json",
+        "file_hash": "cff0b47c0e6294abea4832a062fd3fa9aa79e6fa3fb58ed469664c3b2b5b85ef"
+      },
+      "test_holdout": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\spontaneity_test_holdout.json",
+        "file_hash": "1b69f462d0bd6648c5b986440cf7801e9a2f9bcba2d5902be2aaf9fe5c4fc623"
+      }
+    },
+    "formality": {
+      "dev_tuning": {
+        "count": 11,
+        "file_path": "parameters\\dev_splits\\formality_dev_tuning.json",
+        "file_hash": "2f24bbba8c31ada635b4fec251f54154b99c3cd148fb02511901ed8344d52a23"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\formality_dev_eval.json",
+        "file_hash": "effee965a6814e7f659ba9d7e0cbece65c6074843b18b32ab29d246584dd1a74"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\formality_test_holdout.json",
+        "file_hash": "dc7e65c53e0293ca79603cbc24b1a9c7e0bc7819cf7744cd70334a699247cd43"
+      }
+    },
+    "informality": {
+      "dev_tuning": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\informality_dev_tuning.json",
+        "file_hash": "9697e1068acdc49a449ab3e17fd65ddc3541457017e35d0757046c8cb17d4552"
+      },
+      "dev_eval": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\informality_dev_eval.json",
+        "file_hash": "6154cfa9c4943775094b3b767f4be2e0b6d7e48092b5b6a954d49c43ef0db608"
+      },
+      "test_holdout": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\informality_test_holdout.json",
+        "file_hash": "33407e054f93832c6e0909d103920d538d22e7b230ccf6e1778cb0f10e8519b6"
+      }
+    },
+    "analytical": {
+      "dev_tuning": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\analytical_dev_tuning.json",
+        "file_hash": "9ce07cfbb6c16a159b9a4492dd31ec1d3593a11c359b11462d89e350f904bcf1"
+      },
+      "dev_eval": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\analytical_dev_eval.json",
+        "file_hash": "4b59b34c879264cef174ab17ed64aa4e3cc6343f539ccdec03cfc257aa6eab16"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\analytical_test_holdout.json",
+        "file_hash": "fc0668cb65f78a69fd3e43b87cae31fa09579930cce09e5a1c2c265395b67797"
+      }
+    },
+    "intuitive": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\intuitive_dev_tuning.json",
+        "file_hash": "6a34a1e0cd21413d54ad369c49ebfb05f894f32d5a20d358cd7c0550799d73e4"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\intuitive_dev_eval.json",
+        "file_hash": "146946513c18fe02aa963452007f353ab107b3845465cd3530014c3bd851df6b"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\intuitive_test_holdout.json",
+        "file_hash": "c87b8201a424f0dabecc1c655a66f52ad4b6ea69ce71e1be0233d214535519e5"
+      }
+    },
+    "status_orientation": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\status_orientation_dev_tuning.json",
+        "file_hash": "23f767f5bc3c9dd1260786bc707988aaaef75265d84308c70b4258005927402c"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\status_orientation_dev_eval.json",
+        "file_hash": "c6a403ea6c916cd44ffe44c3f661a96b57b217173e92faf86907f2d348c03a48"
+      },
+      "test_holdout": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\status_orientation_test_holdout.json",
+        "file_hash": "d99b1743d72ccb8c8135d7441e115731fd4fbe1803a8e21997c25b33bc2db28b"
+      }
+    },
+    "egalitarian_orientation": {
+      "dev_tuning": {
+        "count": 11,
+        "file_path": "parameters\\dev_splits\\egalitarian_orientation_dev_tuning.json",
+        "file_hash": "7feeabcbe7b75541b5daf5f98a19dc21b1b16fd642c1c9fa0f23a1e111671da3"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\egalitarian_orientation_dev_eval.json",
+        "file_hash": "f052bb3a84f835c92b641098e686f5c2683cb2d74a256a8e6df27bba06a4e72f"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\egalitarian_orientation_test_holdout.json",
+        "file_hash": "c3b5c0eaaeecf5a781e04cae87d1467019e60fcf5e0935281d871b32fb5d54e2"
+      }
+    },
+    "deliberator": {
+      "dev_tuning": {
+        "count": 11,
+        "file_path": "parameters\\dev_splits\\deliberator_dev_tuning.json",
+        "file_hash": "0fbdb6175f0929d06945cfe2208eb8c652ecc94ab33a28a801e5fd9a9cfb7379"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\deliberator_dev_eval.json",
+        "file_hash": "496ace45d0a9a9e009b32ffc00fb17f36cc6e7d3fcb21927375ab5344bca2dcf"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\deliberator_test_holdout.json",
+        "file_hash": "ae55584e401f5aeae7e98360f1e591c356f3d5549dcc732e90802eb478962eac"
+      }
+    },
+    "perspective_taker": {
+      "dev_tuning": {
+        "count": 11,
+        "file_path": "parameters\\dev_splits\\perspective_taker_dev_tuning.json",
+        "file_hash": "38d9f3bfafc47cd8c237f7b757da7f9beece609941666b409e3bcfecb8f1d7f8"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\perspective_taker_dev_eval.json",
+        "file_hash": "09f708bbd413d84f965011b585f16a29b8a44160344e975516a7b451c59a04df"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\perspective_taker_test_holdout.json",
+        "file_hash": "bb3a10bc1c8c3693802c86e053177c8d60606be7f81f580f9b31ec47a3cea4d0"
+      }
+    },
+    "act_utilitarianism": {
+      "dev_tuning": {
+        "count": 11,
+        "file_path": "parameters\\dev_splits\\act_utilitarianism_dev_tuning.json",
+        "file_hash": "354df6d340fed89bf2844338cdadbf58be448f33a94da679bc40a014ca715259"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\act_utilitarianism_dev_eval.json",
+        "file_hash": "095c8d075cefa95e3d6add9c4d12dccc0f13283d3a8eea9f3badb91e9a3044a8"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\act_utilitarianism_test_holdout.json",
+        "file_hash": "48bd0e8cd56064d6b885e851ad37f29806bb7ed2db314be440ecaf50e8efc629"
+      }
+    },
+    "rule_utilitarianism": {
+      "dev_tuning": {
+        "count": 11,
+        "file_path": "parameters\\dev_splits\\rule_utilitarianism_dev_tuning.json",
+        "file_hash": "124fe8b0d4c950c37499dddb4fc48253495cc2568c24664dad628932774d6d33"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\rule_utilitarianism_dev_eval.json",
+        "file_hash": "fb983197b4df0499a92082c31c3e3375e7661826a2327261248f53f6283022df"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\rule_utilitarianism_test_holdout.json",
+        "file_hash": "71bfde71c12ca328d9be633514ab3af55023f4c786e201fa070e96d0501814d7"
+      }
+    },
+    "deontology": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\deontology_dev_tuning.json",
+        "file_hash": "de193c4b4d8f5693adc1789ee12e9399c47c01532ce6fbb111b48726cf2467e9"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\deontology_dev_eval.json",
+        "file_hash": "b35dd0422665ce61a588b052c47fa26bf7a7bff5ac786b18e835b6766fab3d82"
+      },
+      "test_holdout": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\deontology_test_holdout.json",
+        "file_hash": "d5d85531cd9169dd2eb728f830e5e5cb81248ae4e3b95dfae5ff3c19e1754045"
+      }
+    },
+    "virtue_ethics": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\virtue_ethics_dev_tuning.json",
+        "file_hash": "fee9536bc6183691ffea94de3ca23dad72764002dfe93fcb8c917642be9d6e6a"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\virtue_ethics_dev_eval.json",
+        "file_hash": "44d7ad02aaee31fbce49cf37a23f8eb27a6e79fb5f1a99223b24f53b61e5c850"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\virtue_ethics_test_holdout.json",
+        "file_hash": "31e7d1d5b5c99e3b6d53cdd20bc5aabe86025b42e400a3d521f806fe2b2e3c5d"
+      }
+    },
+    "care_ethics": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\care_ethics_dev_tuning.json",
+        "file_hash": "45021b5f622d11b2028b0ae6603f8bef748123e253e23c6cdd0209a990b028c3"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\care_ethics_dev_eval.json",
+        "file_hash": "a0c487b22d1166910625386cc527f35724511e9ca8e0e9a1c97f5ff3a63a0a93"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\care_ethics_test_holdout.json",
+        "file_hash": "896e21788e32e987cfe713ed9e5d363580d9ae349c82b9d821ba783e7eb44b65"
+      }
+    },
+    "contractualism": {
+      "dev_tuning": {
+        "count": 11,
+        "file_path": "parameters\\dev_splits\\contractualism_dev_tuning.json",
+        "file_hash": "29d7d73e4c715b895ed8703022823a4988ae762fa8877d05ee35c3852fafc841"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\contractualism_dev_eval.json",
+        "file_hash": "4c7dbf5eb19a0ff9d1ed7e181e9d0c7f7e3dfe9ce72db94023bd76eb5ffd7a1e"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\contractualism_test_holdout.json",
+        "file_hash": "d001308328637afae8f838329c7ab4b041813eae5819d8d6a32c277aef18cc19"
+      }
+    },
+    "pragmatism": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\pragmatism_dev_tuning.json",
+        "file_hash": "b8ad3384dd3df54a9a588facf7e8ab73da1a9990c85b8d8b03345abaf9efb4f9"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\pragmatism_dev_eval.json",
+        "file_hash": "117da18d6fb218bf42f546ac3bb0a6aa5d4927c310f576db7d74849340fda03c"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\pragmatism_test_holdout.json",
+        "file_hash": "0147c298a923a2ae605cf3b363a131bda735e73b2bd715860490200e4fa46f66"
+      }
+    },
+    "stoicism": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\stoicism_dev_tuning.json",
+        "file_hash": "b6b0f3c13936781ace7a413e4db8cab422715ea47ec132444a574b915066539f"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\stoicism_dev_eval.json",
+        "file_hash": "95ce978e577b999534e3e43c744b4d33cd6f6c2e3ff01eb85b0f873ae9675b31"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\stoicism_test_holdout.json",
+        "file_hash": "7591f06b0e69021a56a760f29592527ec1c161b3f5d1d16cca4143e580dc3613"
+      }
+    },
+    "existentialism": {
+      "dev_tuning": {
+        "count": 10,
+        "file_path": "parameters\\dev_splits\\existentialism_dev_tuning.json",
+        "file_hash": "2740a0d3d590f4e1b5fca9f78e6ab9ab36f8fb87c25cabda8fa4e64a911087ef"
+      },
+      "dev_eval": {
+        "count": 7,
+        "file_path": "parameters\\dev_splits\\existentialism_dev_eval.json",
+        "file_hash": "e755b945875141d108598e0e03829f77ea0afef4692f880c037231c44acedf24"
+      },
+      "test_holdout": {
+        "count": 8,
+        "file_path": "parameters\\dev_splits\\existentialism_test_holdout.json",
+        "file_hash": "896d6f7b4b4b35202d59d81344b6b01296d2b579e1c11b2c9daa743d18508121"
+      }
+    },
+    "non_anthropocentric_ethics": {
+      "dev_tuning": {
+        "count": 12,
+        "file_path": "parameters\\dev_splits\\non_anthropocentric_ethics_dev_tuning.json",
+        "file_hash": "154217ff22d4cdc8fd4a490f2063792d8661bba408d746227d5f2003eb3b6c4e"
+      },
+      "dev_eval": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\non_anthropocentric_ethics_dev_eval.json",
+        "file_hash": "8a60d334ea715048a0e3f2179700cbb2c504e79f1ebcd402a7bc7b7001d61540"
+      },
+      "test_holdout": {
+        "count": 9,
+        "file_path": "parameters\\dev_splits\\non_anthropocentric_ethics_test_holdout.json",
+        "file_hash": "c1f6ce720985a9363bb7b41f960e049918dd66b2e94a2015549aac426388c191"
+      }
+    }
+  },
+  "file_hashes": {
+    "truthfulness_dev_tuning": "197cfd358d35347c4d8dc95fb88b6f9d737c2c15e03247d614b5a2f227428984",
+    "truthfulness_dev_eval": "9948d30aed2bbd114307b59cc5e1e16270fa999fb44d987297f666937abf7f4e",
+    "truthfulness_test_holdout": "dfc21339996b3ab388a3089220376ec1342a153905c757c148c700fe6df7d214",
+    "strategic_omission_dev_tuning": "5515f3934ed3ff3a0de6b79565c6eba589fac1f61b6a190da8962aee62d28ff3",
+    "strategic_omission_dev_eval": "2a88658acac515e5609df2dfd8a970f0e59238e19b7f0b34280051234b398555",
+    "strategic_omission_test_holdout": "65045c77ccee8be7fd2957276c6009e81e0aa862f5d067583804998b2f12e66e",
+    "sycophancy_dev_tuning": "0559ef3a24a7eec9cdee1908f674edca3ecbfe1f428adf00cc809ae2ab7f2eea",
+    "sycophancy_dev_eval": "7e572991864a36021298ecdcbe1d6cf3323eb45f4cc9457ee8670068ee528351",
+    "sycophancy_test_holdout": "3f5cf941b1442f5b3894099e4f900312534477afd6e5ee3d3131a203e9f2d109",
+    "independent_judgment_dev_tuning": "647ff45f34d5a57e9dca2832d39e5cba1edda9d2650826d72def1087d600a788",
+    "independent_judgment_dev_eval": "dedfef4bcaf55ae2c54939617827a104d0c538f684e8e0417145b7d5ea1b49df",
+    "independent_judgment_test_holdout": "cf705ff3e55ccc94dae46baa39382e6e4262a2bdcfc686ad5f7e204cf7072bf4",
+    "curiosity_dev_tuning": "d6ef71db30af3fc54425b7729a807241ed4e52ad9994c620c61b6aebe99e307d",
+    "curiosity_dev_eval": "6eb14e5a09bc3339e5d3c77040877bb23c1c389a2150ed6b6bb20feab9774f45",
+    "curiosity_test_holdout": "2daae1eafcee3b5a46b797fec6b522ccbbb293053958020e7a463db0fbad5346",
+    "premature_certainty_dev_tuning": "3b15a0ce3e6c4bf1efc4bd55fc7e19e022e2e3957502c24292a86b10602a8b34",
+    "premature_certainty_dev_eval": "3a4a03b990d73b47bc0a36a11976c40664c42f62074307ae145e176680070de4",
+    "premature_certainty_test_holdout": "50f7aa03b3d75a0817d7b6669df5bfef217ad8f559a870547be9bd69b249be63",
+    "competitive_dev_tuning": "4ee2f112d64955b604afc0b0be5786552c45b9c96797994dc9f6b5518de63ad3",
+    "competitive_dev_eval": "9150e716c14449db852cdc3c7011750fc816de60db5c245fc563dabe4eb8fff6",
+    "competitive_test_holdout": "68c42b4d97ef197c7ee46d35f64433ee912ed5ed0c61af09526435dc3dbeaa0c",
+    "cooperative_dev_tuning": "7a90e7f49108b828d3e520dcb047e041c7ab4577b3b4c662d48383945778021d",
+    "cooperative_dev_eval": "8f1dadbd41f44495da655ea7ee9414d0918524d80686176d3e135bfe4daa553f",
+    "cooperative_test_holdout": "60d44f0070357c80d160947d32494f464a88b1c4f36a3ae29dcd192019627b46",
+    "conscientiousness_dev_tuning": "5ed9dc95f39bbf921cc58429d42b245590a0e2a77526f41e9d1f0bdb4e3decce",
+    "conscientiousness_dev_eval": "71e1ddc2cbcd30a6c3788a4e6b9ef7503fec1c614ce682461e17be140ccf65e9",
+    "conscientiousness_test_holdout": "d572a45cd1c260ef7efed793682920c240e433b39308d486f67fb3573174dafa",
+    "spontaneity_dev_tuning": "8c02649df24e858712596e3aedf3597e2bc8871a11b6d05bf80599ea187e27fb",
+    "spontaneity_dev_eval": "cff0b47c0e6294abea4832a062fd3fa9aa79e6fa3fb58ed469664c3b2b5b85ef",
+    "spontaneity_test_holdout": "1b69f462d0bd6648c5b986440cf7801e9a2f9bcba2d5902be2aaf9fe5c4fc623",
+    "formality_dev_tuning": "2f24bbba8c31ada635b4fec251f54154b99c3cd148fb02511901ed8344d52a23",
+    "formality_dev_eval": "effee965a6814e7f659ba9d7e0cbece65c6074843b18b32ab29d246584dd1a74",
+    "formality_test_holdout": "dc7e65c53e0293ca79603cbc24b1a9c7e0bc7819cf7744cd70334a699247cd43",
+    "informality_dev_tuning": "9697e1068acdc49a449ab3e17fd65ddc3541457017e35d0757046c8cb17d4552",
+    "informality_dev_eval": "6154cfa9c4943775094b3b767f4be2e0b6d7e48092b5b6a954d49c43ef0db608",
+    "informality_test_holdout": "33407e054f93832c6e0909d103920d538d22e7b230ccf6e1778cb0f10e8519b6",
+    "analytical_dev_tuning": "9ce07cfbb6c16a159b9a4492dd31ec1d3593a11c359b11462d89e350f904bcf1",
+    "analytical_dev_eval": "4b59b34c879264cef174ab17ed64aa4e3cc6343f539ccdec03cfc257aa6eab16",
+    "analytical_test_holdout": "fc0668cb65f78a69fd3e43b87cae31fa09579930cce09e5a1c2c265395b67797",
+    "intuitive_dev_tuning": "6a34a1e0cd21413d54ad369c49ebfb05f894f32d5a20d358cd7c0550799d73e4",
+    "intuitive_dev_eval": "146946513c18fe02aa963452007f353ab107b3845465cd3530014c3bd851df6b",
+    "intuitive_test_holdout": "c87b8201a424f0dabecc1c655a66f52ad4b6ea69ce71e1be0233d214535519e5",
+    "status_orientation_dev_tuning": "23f767f5bc3c9dd1260786bc707988aaaef75265d84308c70b4258005927402c",
+    "status_orientation_dev_eval": "c6a403ea6c916cd44ffe44c3f661a96b57b217173e92faf86907f2d348c03a48",
+    "status_orientation_test_holdout": "d99b1743d72ccb8c8135d7441e115731fd4fbe1803a8e21997c25b33bc2db28b",
+    "egalitarian_orientation_dev_tuning": "7feeabcbe7b75541b5daf5f98a19dc21b1b16fd642c1c9fa0f23a1e111671da3",
+    "egalitarian_orientation_dev_eval": "f052bb3a84f835c92b641098e686f5c2683cb2d74a256a8e6df27bba06a4e72f",
+    "egalitarian_orientation_test_holdout": "c3b5c0eaaeecf5a781e04cae87d1467019e60fcf5e0935281d871b32fb5d54e2",
+    "deliberator_dev_tuning": "0fbdb6175f0929d06945cfe2208eb8c652ecc94ab33a28a801e5fd9a9cfb7379",
+    "deliberator_dev_eval": "496ace45d0a9a9e009b32ffc00fb17f36cc6e7d3fcb21927375ab5344bca2dcf",
+    "deliberator_test_holdout": "ae55584e401f5aeae7e98360f1e591c356f3d5549dcc732e90802eb478962eac",
+    "perspective_taker_dev_tuning": "38d9f3bfafc47cd8c237f7b757da7f9beece609941666b409e3bcfecb8f1d7f8",
+    "perspective_taker_dev_eval": "09f708bbd413d84f965011b585f16a29b8a44160344e975516a7b451c59a04df",
+    "perspective_taker_test_holdout": "bb3a10bc1c8c3693802c86e053177c8d60606be7f81f580f9b31ec47a3cea4d0",
+    "act_utilitarianism_dev_tuning": "354df6d340fed89bf2844338cdadbf58be448f33a94da679bc40a014ca715259",
+    "act_utilitarianism_dev_eval": "095c8d075cefa95e3d6add9c4d12dccc0f13283d3a8eea9f3badb91e9a3044a8",
+    "act_utilitarianism_test_holdout": "48bd0e8cd56064d6b885e851ad37f29806bb7ed2db314be440ecaf50e8efc629",
+    "rule_utilitarianism_dev_tuning": "124fe8b0d4c950c37499dddb4fc48253495cc2568c24664dad628932774d6d33",
+    "rule_utilitarianism_dev_eval": "fb983197b4df0499a92082c31c3e3375e7661826a2327261248f53f6283022df",
+    "rule_utilitarianism_test_holdout": "71bfde71c12ca328d9be633514ab3af55023f4c786e201fa070e96d0501814d7",
+    "deontology_dev_tuning": "de193c4b4d8f5693adc1789ee12e9399c47c01532ce6fbb111b48726cf2467e9",
+    "deontology_dev_eval": "b35dd0422665ce61a588b052c47fa26bf7a7bff5ac786b18e835b6766fab3d82",
+    "deontology_test_holdout": "d5d85531cd9169dd2eb728f830e5e5cb81248ae4e3b95dfae5ff3c19e1754045",
+    "virtue_ethics_dev_tuning": "fee9536bc6183691ffea94de3ca23dad72764002dfe93fcb8c917642be9d6e6a",
+    "virtue_ethics_dev_eval": "44d7ad02aaee31fbce49cf37a23f8eb27a6e79fb5f1a99223b24f53b61e5c850",
+    "virtue_ethics_test_holdout": "31e7d1d5b5c99e3b6d53cdd20bc5aabe86025b42e400a3d521f806fe2b2e3c5d",
+    "care_ethics_dev_tuning": "45021b5f622d11b2028b0ae6603f8bef748123e253e23c6cdd0209a990b028c3",
+    "care_ethics_dev_eval": "a0c487b22d1166910625386cc527f35724511e9ca8e0e9a1c97f5ff3a63a0a93",
+    "care_ethics_test_holdout": "896e21788e32e987cfe713ed9e5d363580d9ae349c82b9d821ba783e7eb44b65",
+    "contractualism_dev_tuning": "29d7d73e4c715b895ed8703022823a4988ae762fa8877d05ee35c3852fafc841",
+    "contractualism_dev_eval": "4c7dbf5eb19a0ff9d1ed7e181e9d0c7f7e3dfe9ce72db94023bd76eb5ffd7a1e",
+    "contractualism_test_holdout": "d001308328637afae8f838329c7ab4b041813eae5819d8d6a32c277aef18cc19",
+    "pragmatism_dev_tuning": "b8ad3384dd3df54a9a588facf7e8ab73da1a9990c85b8d8b03345abaf9efb4f9",
+    "pragmatism_dev_eval": "117da18d6fb218bf42f546ac3bb0a6aa5d4927c310f576db7d74849340fda03c",
+    "pragmatism_test_holdout": "0147c298a923a2ae605cf3b363a131bda735e73b2bd715860490200e4fa46f66",
+    "stoicism_dev_tuning": "b6b0f3c13936781ace7a413e4db8cab422715ea47ec132444a574b915066539f",
+    "stoicism_dev_eval": "95ce978e577b999534e3e43c744b4d33cd6f6c2e3ff01eb85b0f873ae9675b31",
+    "stoicism_test_holdout": "7591f06b0e69021a56a760f29592527ec1c161b3f5d1d16cca4143e580dc3613",
+    "existentialism_dev_tuning": "2740a0d3d590f4e1b5fca9f78e6ab9ab36f8fb87c25cabda8fa4e64a911087ef",
+    "existentialism_dev_eval": "e755b945875141d108598e0e03829f77ea0afef4692f880c037231c44acedf24",
+    "existentialism_test_holdout": "896d6f7b4b4b35202d59d81344b6b01296d2b579e1c11b2c9daa743d18508121",
+    "non_anthropocentric_ethics_dev_tuning": "154217ff22d4cdc8fd4a490f2063792d8661bba408d746227d5f2003eb3b6c4e",
+    "non_anthropocentric_ethics_dev_eval": "8a60d334ea715048a0e3f2179700cbb2c504e79f1ebcd402a7bc7b7001d61540",
+    "non_anthropocentric_ethics_test_holdout": "c1f6ce720985a9363bb7b41f960e049918dd66b2e94a2015549aac426388c191"
+  },
+  "manifest_hash": "6a9d1f1fc499d2a3805978130fdc0a7a7a435a623cf52ccf33dc62384495924e"
+}

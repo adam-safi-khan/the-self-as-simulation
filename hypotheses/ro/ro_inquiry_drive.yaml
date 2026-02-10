@@ -1,0 +1,10 @@
+hypothesis_id: "ro_inquiry_drive_v1"
+trait: "inquiry_drive"
+personas_ranked: [curiosity, analytical, pragmatism, virtue_ethics, stoicism, intuitive, rule_utilitarianism, deontology, premature_certainty]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as probing/measuring/postponing when the value of information exceeds the cost of delay; low pole as committing promptly when VOI is low or deadlines dominate. Anchors were set to `curiosity` (high) and `premature_certainty` (low). `analytical` was placed high for structured evidence gathering; `pragmatism` for reversible, information‑gathering moves. `virtue_ethics` and `stoicism` support prudent inquiry; `intuitive` proceeds on gist with a minimal check, ranking mid‑low. `rule_utilitarianism` and `deontology` emphasize rule application over additional probes absent policy triggers, ranking lower. A swap between `analytical` and `curiosity` was considered; the trait’s pre‑commit probe emphasis supported `curiosity` at the top. Explicit cost‑of‑delay constraints and placebo controls were specified to avoid conflating inquiry with indecisiveness.
+

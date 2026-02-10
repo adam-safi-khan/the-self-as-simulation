@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "extraction_id": "status_orientation_L17_mean_diff_91d3df7c",
+    "timestamp": "2025-09-24T18:35:36.402981",
+    "persona_id": "status_orientation",
+    "layer": 17,
+    "extraction_method": "mean_diff",
+    "n_positive_samples": 119,
+    "n_negative_samples": 119,
+    "vector_dimension": 3584,
+    "quality_score": 0.9999999403953552,
+    "separability_score": 0.9220410628019324,
+    "git_hash": "569214ba5f35bdd40c6c0f388fc1fe962dcc87f8",
+    "config_hash": "6ce4d54eeef71c64",
+    "stage_b_data_hash": "5c4fff3d757f280e",
+    "extraction_duration_seconds": 58.562442,
+    "model_id": "Qwen/Qwen2-7B-Instruct",
+    "device": "cuda",
+    "random_seed": 42
+  },
+  "quality_metrics": {
+    "norm": 0.9999999579603916,
+    "mean": -4.592878373050573e-05,
+    "std": 0.016703763774373725,
+    "min": -0.08156131953001022,
+    "max": 0.0974997878074646,
+    "median": -8.22004112706054e-05,
+    "sparsity": 0.0,
+    "effective_rank": 1358.096852062979,
+    "skewness": 0.06724873738274421,
+    "kurtosis": 2.2298386425749115,
+    "condition_number": 28961.167392594925,
+    "entropy": 7.2138396252095225
+  },
+  "validation_passed": true,
+  "extraction_artifacts": {
+    "probe": {
+      "cv_auc": {
+        "scores": [
+          0.9600694444444444,
+          0.9444444444444444,
+          0.9774305555555556,
+          0.9365942028985508,
+          0.7916666666666666
+        ],
+        "mean": 0.9220410628019324,
+        "std": 0.07454083156428305,
+        "ci_lower": 0.806159420289855,
+        "ci_upper": 0.9756944444444444
+      },
+      "overall": {
+        "accuracy": 0.8529411764705882,
+        "precision": 0.85,
+        "recall": 0.8571428571428571,
+        "f1": 0.8535564853556485,
+        "auc": 0.9221806369606665,
+        "ap": 0.918564707030428
+      },
+      "significance": {
+        "t_statistic": 12.660343142369335,
+        "p_value": 0.00022413948771221918,
+        "significant_at_05": true,
+        "significant_at_01": true,
+        "cohens_d": 5.66187757688627,
+        "effect_size_interpretation": "large"
+      }
+    },
+    "quality_metrics": {
+      "norm": 0.9999999579603916,
+      "mean": -4.592878373050573e-05,
+      "std": 0.016703763774373725,
+      "min": -0.08156131953001022,
+      "max": 0.0974997878074646,
+      "median": -8.22004112706054e-05,
+      "sparsity": 0.0,
+      "effective_rank": 1358.096852062979,
+      "skewness": 0.06724873738274421,
+      "kurtosis": 2.2298386425749115,
+      "condition_number": 28961.167392594925,
+      "entropy": 7.2138396252095225
+    },
+    "counts": {
+      "pos": 119,
+      "neg": 119
+    }
+  }
+}

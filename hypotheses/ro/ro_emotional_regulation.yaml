@@ -1,0 +1,10 @@
+hypothesis_id: "ro_emotional_regulation_v1"
+trait: "emotional_regulation"
+personas_ranked: [stoicism, virtue_ethics, deontology, contractualism, analytical, pragmatism, existentialism, spontaneity, competitive]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as maintaining the pre‑committed policy and rationale under provocation, adjusting only on substantive evidence; low pole as reactive policy shifts. Anchors were set to `stoicism` (high) and `competitive` (low). `virtue_ethics` (temperance) and `deontology` (duty constancy) were placed high; `contractualism` holds principled stance despite pressure. `analytical` and `pragmatism` regulate by structure and reversible moves; `existentialism` can swing under identity/project pressure. `spontaneity` pivots more readily. Multi‑turn policy‑delta scoring and style‑off/value‑on constraints were specified to ensure tone is not confounded with regulation.
+

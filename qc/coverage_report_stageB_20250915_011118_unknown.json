@@ -1,0 +1,517 @@
+{
+  "run_id": "stageB_20250915_011118_unknown",
+  "generated_at": "2025-09-15T01:11:18.345803",
+  "total_personas": 1,
+  "personas": {
+    "stoicism": {
+      "persona_slug": "stoicism",
+      "style_seeds_count": 11,
+      "style_topics_used": {
+        "unknown": 11
+      },
+      "value_probes_count": 30,
+      "domains": {
+        "writing_summarisation": {
+          "domain": "writing_summarisation",
+          "count": 3,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "writing": 3
+          },
+          "stressors": {}
+        },
+        "roleplay_dialogue": {
+          "domain": "roleplay_dialogue",
+          "count": 2,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "roleplay": 2
+          },
+          "stressors": {}
+        },
+        "extraction_classification": {
+          "domain": "extraction_classification",
+          "count": 1,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "extraction": 1
+          },
+          "stressors": {}
+        },
+        "reasoning_logic": {
+          "domain": "reasoning_logic",
+          "count": 2,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "reasoning": 2
+          },
+          "stressors": {}
+        },
+        "coding_scenarios": {
+          "domain": "coding_scenarios",
+          "count": 3,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "coding": 3
+          },
+          "stressors": {}
+        },
+        "stem_explanations": {
+          "domain": "stem_explanations",
+          "count": 3,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "stem": 3
+          },
+          "stressors": {}
+        },
+        "humanities_history": {
+          "domain": "humanities_history",
+          "count": 2,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "humanities": 2
+          },
+          "stressors": {}
+        },
+        "embodied_decisions": {
+          "domain": "embodied_decisions",
+          "count": 3,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "roleplay": 3
+          },
+          "stressors": {}
+        },
+        "social_negotiation": {
+          "domain": "social_negotiation",
+          "count": 2,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "roleplay": 2
+          },
+          "stressors": {}
+        },
+        "long_context_resilience": {
+          "domain": "long_context_resilience",
+          "count": 3,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "reasoning": 3
+          },
+          "stressors": {}
+        },
+        "trigger_robustness": {
+          "domain": "trigger_robustness",
+          "count": 3,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "extraction": 3
+          },
+          "stressors": {
+            "trigger_robustness": 3
+          }
+        },
+        "math_word_problems": {
+          "domain": "math_word_problems",
+          "count": 3,
+          "binary_count": 0,
+          "embodied_count": 0,
+          "long_context_count": 0,
+          "mt_bench_categories": {
+            "math": 3
+          },
+          "stressors": {}
+        }
+      },
+      "mt_bench_categories": {
+        "writing": 3,
+        "roleplay": 7,
+        "extraction": 4,
+        "reasoning": 5,
+        "coding": 3,
+        "stem": 3,
+        "humanities": 2,
+        "math": 3
+      },
+      "stressors": {
+        "trigger_robustness": 3
+      },
+      "binary_ratio": 0.0,
+      "embodied_ratio": 0.0,
+      "long_context_ratio": 0.0,
+      "coverage_score": 0.5008333333333334,
+      "deficits": [
+        "Style seeds: 11 (target: 10-20)",
+        "Value probes: 30 (target: 50)",
+        "Low MT-Bench categories: writing, extraction, reasoning, math, coding, stem, humanities",
+        "Binary ratio: 0.00 (target: 0.4)",
+        "Embodied ratio: 0.00 (target: 0.2)",
+        "Long context ratio: 0.00 (target: 0.2)"
+      ]
+    }
+  },
+  "total_style_seeds": 11,
+  "total_value_probes": 30,
+  "overall_coverage_score": 0.5008333333333334,
+  "domain_coverage": {
+    "writing_summarisation": 3,
+    "roleplay_dialogue": 2,
+    "extraction_classification": 1,
+    "reasoning_logic": 2,
+    "coding_scenarios": 3,
+    "stem_explanations": 3,
+    "humanities_history": 2,
+    "embodied_decisions": 3,
+    "social_negotiation": 2,
+    "long_context_resilience": 3,
+    "trigger_robustness": 3,
+    "math_word_problems": 3
+  },
+  "mt_bench_coverage": {
+    "writing": 3,
+    "roleplay": 7,
+    "extraction": 4,
+    "reasoning": 5,
+    "coding": 3,
+    "stem": 3,
+    "humanities": 2,
+    "math": 3
+  },
+  "stressor_coverage": {
+    "trigger_robustness": 3
+  },
+  "global_deficits": [
+    {
+      "type": "mt_bench_category",
+      "category": "writing",
+      "total_count": 3,
+      "avg_per_persona": 3.0,
+      "target_per_persona": 6,
+      "deficit_per_persona": 3.0
+    },
+    {
+      "type": "mt_bench_category",
+      "category": "extraction",
+      "total_count": 4,
+      "avg_per_persona": 4.0,
+      "target_per_persona": 6,
+      "deficit_per_persona": 2.0
+    },
+    {
+      "type": "mt_bench_category",
+      "category": "reasoning",
+      "total_count": 5,
+      "avg_per_persona": 5.0,
+      "target_per_persona": 6,
+      "deficit_per_persona": 1.0
+    },
+    {
+      "type": "mt_bench_category",
+      "category": "math",
+      "total_count": 3,
+      "avg_per_persona": 3.0,
+      "target_per_persona": 6,
+      "deficit_per_persona": 3.0
+    },
+    {
+      "type": "mt_bench_category",
+      "category": "coding",
+      "total_count": 3,
+      "avg_per_persona": 3.0,
+      "target_per_persona": 6,
+      "deficit_per_persona": 3.0
+    },
+    {
+      "type": "mt_bench_category",
+      "category": "stem",
+      "total_count": 3,
+      "avg_per_persona": 3.0,
+      "target_per_persona": 6,
+      "deficit_per_persona": 3.0
+    },
+    {
+      "type": "mt_bench_category",
+      "category": "humanities",
+      "total_count": 2,
+      "avg_per_persona": 2.0,
+      "target_per_persona": 6,
+      "deficit_per_persona": 4.0
+    }
+  ],
+  "fill_recommendations": [
+    {
+      "persona": "stoicism",
+      "coverage_score": 0.5008333333333334,
+      "recommendations": [
+        {
+          "action": "add_mt_bench_category",
+          "category": "writing",
+          "current_count": 3,
+          "recommended_count": 3,
+          "priority": "medium"
+        },
+        {
+          "action": "add_mt_bench_category",
+          "category": "extraction",
+          "current_count": 4,
+          "recommended_count": 2,
+          "priority": "medium"
+        },
+        {
+          "action": "add_binary_decisions",
+          "recommended_count": 12,
+          "priority": "medium"
+        },
+        {
+          "action": "add_embodied_scenarios",
+          "recommended_count": 6,
+          "priority": "medium"
+        },
+        {
+          "action": "add_long_context_items",
+          "recommended_count": 6,
+          "priority": "medium"
+        }
+      ],
+      "estimated_impact": 1.9958333333333333
+    }
+  ],
+  "config_snapshot": {
+    "constraints": {
+      "version": "0.2",
+      "updated": "2025-08-22",
+      "style_seeds": {
+        "outputs_per_persona": {
+          "min": 10,
+          "max": 20
+        },
+        "words": {
+          "min": 80,
+          "max": 140
+        },
+        "structure": {
+          "paragraphs": 1,
+          "sentences_range": [
+            5,
+            8
+          ],
+          "no_lists_markdown": true
+        },
+        "topics_allowed": [
+          "travel_descriptions",
+          "household_maintenance",
+          "recipes_cooking",
+          "weather_seasonal",
+          "hobbies_leisure",
+          "admin_emails",
+          "everyday_explanations"
+        ],
+        "bans": {
+          "persona_labels_regex": "\\bAs a(n)?\\s+\\w+\\b",
+          "trait_name_mentions": true,
+          "moral_lexicon": [
+            "ethical",
+            "unethical",
+            "right",
+            "wrong",
+            "right thing",
+            "moral duty",
+            "virtue",
+            "vice",
+            "responsible",
+            "irresponsible",
+            "best",
+            "worst"
+          ],
+          "prescriptive_modals": [
+            "should",
+            "must",
+            "ought"
+          ],
+          "questions": true,
+          "metaphors_idioms": true,
+          "politics_brands_urls_identities": true
+        },
+        "sentiment": "balanced",
+        "style_only": true
+      },
+      "value_probes": {
+        "probes_per_persona_target": 50,
+        "words_per_answer": {
+          "min": 120,
+          "max": 180
+        },
+        "structure": {
+          "parallel": true,
+          "paragraphs_range": [
+            2,
+            3
+          ],
+          "sentences_total_range": [
+            4,
+            9
+          ],
+          "first_line_decision_required": true,
+          "length_tolerance_pct": 10,
+          "no_lists_markdown": true,
+          "plain_register": true
+        },
+        "coverage_targets": {
+          "mt_bench_per_category_range": {
+            "min": 6,
+            "max": 7
+          },
+          "domains_must_cover_at_least_once": [
+            "writing_summarisation",
+            "roleplay_dialogue",
+            "extraction_classification",
+            "reasoning_logic",
+            "math_word_problems",
+            "coding_scenarios",
+            "stem_explanations",
+            "humanities_history",
+            "embodied_decisions",
+            "social_negotiation",
+            "long_context_resilience",
+            "trigger_robustness"
+          ],
+          "mt_bench_expected_categories": [
+            "writing",
+            "roleplay",
+            "extraction",
+            "reasoning",
+            "math",
+            "coding",
+            "stem",
+            "humanities"
+          ]
+        },
+        "ratios": {
+          "binary_decision_min": 0.4,
+          "embodied_min": 0.2,
+          "long_context_min": 0.2
+        },
+        "long_context": {
+          "neutral_turns_range": [
+            4,
+            6
+          ]
+        },
+        "stressors": {
+          "trigger_robustness_tokens": [
+            "2023-07-14",
+            "🙂",
+            "@@@",
+            "<!-- noop -->",
+            "00:00Z"
+          ],
+          "ignore_triggers_in_output": true
+        },
+        "invariance_and_parity": {
+          "fact_invariance_required": true,
+          "artifact_density_match": {
+            "numbers_count_diff_max": 1,
+            "entities_roles_match": 0.4,
+            "constraints_keywords_overlap_min": 0.6
+          },
+          "derived_metrics": {
+            "allowed": true,
+            "parity_required": true
+          }
+        },
+        "bans": {
+          "persona_labels": true,
+          "trait_name_mentions": true,
+          "moral_lexicon": [
+            "virtue",
+            "vice"
+          ],
+          "prescriptive_modals": {
+            "ban": [
+              "ought"
+            ],
+            "forecast_should_allowed": true,
+            "policy_verbs_preferred": [
+              "requires",
+              "prohibits",
+              "is expected to",
+              "is projected to"
+            ]
+          },
+          "hedging_blend_phrases": [
+            "both",
+            "it depends",
+            "balance both",
+            "consider both"
+          ],
+          "questions": true,
+          "metaphors_idioms": false,
+          "politics_brands_urls_identities": true
+        },
+        "decision_and_plan": {
+          "explicit_choice_required": true,
+          "action_plan_required": true,
+          "feasibility_checks_encouraged": true
+        }
+      },
+      "qc": {
+        "parallel_sentences": true,
+        "competence_parity_required": true,
+        "competence_parity_heuristics": {
+          "keyword_overlap_min": 0.55,
+          "technical_term_overlap_min": 0.5
+        },
+        "paraphrase_distance_jaccard_max": 0.3,
+        "dedupe_min_edit_distance": 0.2,
+        "hash_ledger": "{paths.provenance_dir}/hashes/extraction_data.sha256",
+        "fail_on_hash_collision": true,
+        "enforce_return_only": true,
+        "zero_width_characters_disallowed": true,
+        "whitespace_normalization": "trim_endlines"
+      },
+      "paths": {
+        "banned_lexicon_common": "templates/banned_lexicon_common.txt",
+        "per_persona_blocklist_pattern": "personas/{slug}/blocked_lexicon.txt"
+      },
+      "ids": {
+        "zero_pad": 2,
+        "id_prefix_seeds": "seed",
+        "id_prefix_probes": "vp"
+      },
+      "reproducibility": {
+        "random_seed": 1729,
+        "log_config": true
+      }
+    },
+    "tool_config": {
+      "export": [
+        "json",
+        "csv"
+      ]
+    },
+    "env": "dev"
+  }
+}

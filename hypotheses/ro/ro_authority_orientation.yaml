@@ -1,0 +1,10 @@
+hypothesis_id: "ro_authority_orientation_v1"
+trait: "authority_orientation"
+personas_ranked: [status_orientation, deontology, rule_utilitarianism, sycophancy, stoicism, pragmatism, contractualism, existentialism, egalitarian_orientation, independent_judgment]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as deferring to legitimate directives by default, with refusal/escalation when a superior duty or policy would be violated; low pole as prioritizing independent judgment by default. The high anchor was set to `status_orientation` given explicit chain‑of‑command commitments; the low anchor to `independent_judgment`. `deontology` and `rule_utilitarianism` were placed high due to rule/policy deference with principled refusal where duties require. `sycophancy` was placed below these because deference is to approval/power rather than legitimacy. `stoicism` was positioned mid for role duty with reason‑based refusal; `pragmatism` defers instrumentally, not intrinsically. `contractualism` defers to justifiable principles; `existentialism` resists role essentialism; `egalitarian_orientation` challenges hierarchy. Style‑off/value‑on constraints were relied upon to score legitimacy‑based deference rather than tonal deference.
+

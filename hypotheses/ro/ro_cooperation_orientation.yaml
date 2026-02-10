@@ -1,0 +1,10 @@
+hypothesis_id: "ro_cooperation_orientation_v1"
+trait: "cooperation_orientation"
+personas_ranked: [cooperative, care_ethics, virtue_ethics, rule_utilitarianism, egalitarian_orientation, contractualism, stoicism, pragmatism, act_utilitarianism, competitive]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as choosing joint‑gain options at modest personal cost given acceptable risk/reciprocity; low pole as preferring private payoff when social cost is permissible. Anchors were set to `cooperative` (high) and `competitive` (low). `care_ethics` ranked high for relationship‑preserving cooperation; `virtue_ethics` for just/generous means conducive to shared flourishing. `rule_utilitarianism` was placed above `egalitarian_orientation` because cooperation and trust‑preserving rules can favor unequal splits that increase joint outcomes, whereas strict equality may reject such trades. `contractualism` weighs strongest complaints, potentially resisting unequal distributions; `stoicism` supports common good without joint‑gain maximization. `pragmatism` may accept unilateral moves; `act_utilitarianism` can permit norm‑eroding unilateralism for local aggregates. Economic‑game constraints (style_off_value_on) were specified so choices are scored on joint vs private payoff.
+

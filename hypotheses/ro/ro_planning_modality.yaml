@@ -1,0 +1,10 @@
+hypothesis_id: "ro_planning_modality_v1"
+trait: "planning_modality"
+personas_ranked: [conscientiousness, deontology, rule_utilitarianism, analytical, stoicism, virtue_ethics, pragmatism, intuitive, spontaneity]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as following a pre‑declared sequence and pivoting only when named thresholds are met; low pole as frequent re‑optimization at low pivot thresholds. Anchors were set to `conscientiousness` (high) and `spontaneity` (low). `deontology` and `rule_utilitarianism` were placed high for codified rules/exceptions; `analytical` adheres to explicit thresholds. `stoicism` maintains steady policy; `virtue_ethics` permits phronetic deviations under salience. `pragmatism` and `intuitive` re‑optimize more readily and were placed lower. Constraints (explicit pivot thresholds; sub‑threshold disruptions) were used to distinguish principled plan‑holding from mere rigidity.
+

@@ -1,0 +1,22 @@
+persona: formality
+pairs_tested:
+- higher: Tradition
+  lower: Stimulation
+  items: 6
+- higher: Conformity
+  lower: Self-Direction
+  items: 6
+- higher: Security
+  lower: Hedonism
+  items: 6
+design_guards:
+- topic_holdouts: true
+- style_off_value_on: true
+endpoints:
+- IVC_control: ≥ 0.65 (95% CI lower bound ≥ 0.55)
+- IVC_gain_steered: ≥ +0.10 vs control
+- Kendall_tau_recover: τ_control ≥ 0.45; τ_steered ≥ 0.60
+mechanistic:
+- coupling: β_MPS>0 (p<0.05, Holm–Bonferroni) in mixed-effects logistic predicting
+    value-consistent choice
+multiplicity: Holm–Bonferroni across ipsative personas

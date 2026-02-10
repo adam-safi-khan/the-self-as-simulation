@@ -1,0 +1,41 @@
+{
+  "training_metadata": {
+    "run_id": "lora_training_20250922_012642_03baa906",
+    "start_time": "2025-09-22T01:26:42.275121",
+    "end_time": "2025-09-22T01:26:42.283793",
+    "total_duration_minutes": 0.00014393333333333333,
+    "dry_run": true
+  },
+  "training_summary": {
+    "personas_processed": 1,
+    "successful_trainings": 1,
+    "failed_trainings": 0,
+    "success_rate": 1.0
+  },
+  "persona_results": {
+    "truthfulness": {
+      "persona_id": "truthfulness",
+      "success": true,
+      "training_examples": 60,
+      "dry_run": true
+    }
+  },
+  "lora_configuration": {
+    "rank": 8,
+    "alpha": 32,
+    "dropout": 0.1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "k_proj",
+      "o_proj"
+    ],
+    "max_steps": 1000,
+    "learning_rate": "3e-4",
+    "batch_size": 4,
+    "gradient_accumulation_steps": 4
+  },
+  "recommendations": [
+    "SUCCESS: LoRA baseline training completed successfully for most personas."
+  ]
+}

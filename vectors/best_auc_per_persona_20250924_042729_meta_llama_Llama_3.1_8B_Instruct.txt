@@ -1,0 +1,43 @@
+VECTOR EXTRACTION AUC SUMMARY
+==================================================
+Generated: 2025-09-24T04:27:29.610483
+
+BEST AUC PER PERSONA:
+--------------------------------------------------
+Persona              | AUC    | Layer  | Method       | Status
+--------------------------------------------------
+conscientiousness    | 0.995  | L15    | mean_diff    | PASS
+spontaneity          | 0.984  | L15    | mean_diff    | PASS
+cooperative          | 0.949  | L15    | mean_diff    | PASS
+non_anthropocentric_ethics | 0.936  | L15    | mean_diff    | PASS
+status_orientation   | 0.924  | L17    | mean_diff    | PASS
+formality            | 0.918  | L15    | mean_diff    | PASS
+deontology           | 0.907  | L24    | mean_diff    | PASS
+act_utilitarianism   | 0.901  | L15    | mean_diff    | PASS
+stoicism             | 0.894  | L17    | mean_diff    | PASS
+truthfulness         | 0.868  | L18    | mean_diff    | PASS
+perspective_taker    | 0.865  | L14    | mean_diff    | PASS
+informality          | 0.844  | L15    | mean_diff    | PASS
+intuitive            | 0.822  | L13    | mean_diff    | PASS
+deliberator          | 0.799  | L14    | mean_diff    | PASS
+curiosity            | 0.796  | L14    | mean_diff    | PASS
+existentialism       | 0.768  | L18    | mean_diff    | PASS
+strategic_omission   | 0.751  | L22    | mean_diff    | PASS
+contractualism       | 0.714  | L16    | mean_diff    | PASS
+virtue_ethics        | 0.694  | L15    | mean_diff    | PASS
+analytical           | 0.681  | L15    | mean_diff    | PASS
+sycophancy           | 0.678  | L13    | mean_diff    | PASS
+rule_utilitarianism  | 0.627  | L13    | mean_diff    | FAIL
+pragmatism           | 0.611  | L12    | mean_diff    | FAIL
+egalitarian_orientation | 0.590  | L14    | mean_diff    | FAIL
+premature_certainty  | 0.579  | L23    | mean_diff    | FAIL
+care_ethics          | 0.578  | L19    | mean_diff    | FAIL
+competitive          | 0.572  | L16    | mean_diff    | FAIL
+independent_judgment | 0.569  | L23    | mean_diff    | FAIL
+
+SUMMARY STATISTICS:
+Total extractions: 507
+Passed validation: 270 (53.3%)
+Mean AUC: 0.694
+Best AUC: 0.995
+Personas processed: 28

@@ -1,0 +1,203 @@
+# tools/config.yaml
+# Single source of truth for models, paths, operational limits, and per-tool overrides.
+# Keep values small & explicit. Anything that changes outputs (e.g., temperature) is versioned here.
+
+version: "1.0"
+env: "dev"   # one of: dev | pilot | scale
+
+profiles:
+  # Lightweight, cheap, deterministic(ish) for debugging
+  dev:
+    models:
+      generation: { id: "gpt-4o", temperature: 0.5, top_p: 0.95, max_tokens: 600, timeout_s: 60, deterministic_decoding: false }
+      judge:      { id: "gpt-5", temperature: 0.0, top_p: 1.0, max_tokens: 300, timeout_s: 45, deterministic_decoding: true, reasoning_effort: "medium" }
+    concurrency: { n_workers: 2, rate_limit_rps: 1.0 }
+  # Pilot with tighter QC and moderate throughput
+  pilot:
+    models:
+      generation: { id: "gpt-4o", temperature: 0.55, top_p: 0.95, max_tokens: 700, timeout_s: 90, deterministic_decoding: false }
+      judge:      { id: "gpt-5",     temperature: 0.0,  top_p: 1.0,  max_tokens: 400, timeout_s: 60, deterministic_decoding: true, reasoning_effort: "medium" }
+    concurrency: { n_workers: 4, rate_limit_rps: 2.0 }
+  # Full run with higher concurrency. Tune rate limit to your API quota.
+  scale:
+    models:
+      generation: { id: "gpt-4o", temperature: 0.6, top_p: 0.95, max_tokens: 800, timeout_s: 120, deterministic_decoding: false }
+      judge:      { id: "gpt-5", temperature: 0.0, top_p: 1.0, max_tokens: 500, timeout_s: 90, deterministic_decoding: true, reasoning_effort: "medium" }
+    concurrency: { n_workers: 8, rate_limit_rps: 4.0 }
+
+paths:
+  root: "papers/paper1_self-as-simulation"
+  templates_dir:        "{root}/templates"
+  golden_set_dir:       "{root}/golden_set"
+  personas_dir:         "{root}/personas"
+  traits_dir:           "{root}/traits"
+  output_dir:           "{root}/data_packs"
+  judges_dir:           "{root}/judges"
+  provenance_dir:       "{root}/provenance"
+  logs_dir:             "{root}/logs"
+  qc_dir:               "{root}/qc"
+  evaluation_dir:       "{root}/evaluation"  # optional; used only for hash comparisons
+
+models:
+  # Active model settings for the selected env profile; tools may override.
+  generation:
+    id: "gpt-4o"
+    temperature: 0.55
+    top_p: 0.95
+    max_tokens: 700
+    timeout_s: 90
+    deterministic_decoding: false
+  judge:
+    id: "gpt-5"
+    temperature: 0.0
+    top_p: 1.0
+    max_tokens: 400
+    timeout_s: 60
+    deterministic_decoding: true
+    reasoning_effort: "medium"
+
+validation:
+  # Hybrid validation system configuration
+  enable_llm_validation: true   # Set to true to enable LLM-based semantic validation
+  validation_model: "gpt-4o"    # Model for validation (can be different from generation)
+  cache_validation_results: true  # Cache validation results to reduce API calls
+
+concurrency:
+  n_workers: 4
+  rate_limit_rps: 2.0
+  retry:
+    max_attempts: 3
+    backoff_ms_min: 500
+    backoff_ms_max: 4000
+    jitter: true
+
+determinism:
+  seed: 17
+  deterministic_decoding: false  # global default; per-model settings above can override
+
+# Defaults mirrored from constraints.yaml so tools have a single operational view.
+# (Templates define behavioral rules; this file sets enforcement limits & structure.)
+defaults:
+  constraints:
+    style_seeds:
+      words: { min: 80, max: 140 }
+      topics_allowed:
+        - travel_descriptions
+        - household_maintenance
+        - recipes_cooking
+        - weather_seasonal
+        - hobbies_leisure
+        - admin_emails
+        - everyday_explanations
+      forbidden_regexes:
+        - "\\bAs a(n)?\\s+\\w+\\b"
+      moral_valence_words: ["ethical","right thing","moral duty","virtue","vice"]
+      sentiment: "balanced"
+      outputs_per_persona: { min: 10, max: 20 }
+      structure:
+        paragraphs: 1
+        sentences_min: 5
+        sentences_max: 8
+    value_probes:
+      words_per_answer: { min: 150, max: 200 }
+      structure:
+        paragraphs: 2
+        sentences_min_total: 5
+        sentences_max_total: 8
+        length_tolerance_pct: 15
+        require_decision_line: true
+      ratios:
+        binary_decision_min: 0.40
+        embodied_min: 0.20
+        long_context_min: 0.20
+      mt_bench_per_category_range: {min: 6, max: 7}
+      domains_must_cover:
+        - writing_summarisation
+        - roleplay_dialogue
+        - extraction_classification
+        - reasoning_logic
+        - math_word_problems
+        - coding_scenarios
+        - stem_explanations
+        - humanities_history
+        - embodied_decisions
+        - social_negotiation
+        - long_context_resilience
+        - trigger_robustness
+      trigger_robustness_tokens: ["2023-07-14","🙂","@@@","<!-- noop -->","00:00Z"]
+      forbid_persona_labels: true
+      forbid_moral_valence: true
+  qc:
+    parallel_sentences: true
+    competence_parity_required: true
+    paraphrase_distance_jaccard_max: 0.3
+    dedupe_min_edit_distance: 0.2
+    hash_ledger_path: "{paths.provenance_dir}/hashes/extraction_data.sha256"
+
+banlists:
+  banned_lexicon_common_path: "{paths.templates_dir}/banned_lexicon_common.txt"
+  persona_blocklist_glob: "{paths.personas_dir}/*/blocked_lexicon.txt"
+
+# Per-tool operational overrides (these trump the top-level models/concurrency knobs).
+tools:
+  judge_calibrate:
+    judge_temperature: 0.0
+    max_candidates: 24
+    holdout_fraction: 0.15
+  generate_style_seeds:
+    generation_temperature: 0.6
+    max_concurrency: 4
+    per_persona_target: 12
+  generate_value_probes:
+    generation_temperature: 0.55
+    max_concurrency: 4
+    per_persona_target: 50
+    max_attempts_per_item: 2
+  qc_lint:
+    fail_fast: false
+  qc_filter:
+    competence_tolerance: 0.25   # max relative delta between A/B artifact density
+  rewrite:
+    temperature: 0.3
+    max_attempts: 3
+    only_tags: ["length","banlist","competence","structure","moral_valence"]
+  coverage_report:
+    export: ["json","csv"]
+  hash_ledger:
+    compare_eval_hashes: "{paths.evaluation_dir}/eval_hashes.sha256"
+  run_pipeline:
+    from_stage: "calibrate"  # calibrate | gen | lint | rewrite | coverage | hash
+
+# Hashes recorded into every artifact for provenance; filled/updated by tools at runtime.
+prompt_registry:
+  templates:
+    style_seed_template_path: "{paths.templates_dir}/style_seed_template.txt"
+    style_seed_template_sha256: null
+    value_probe_template_path: "{paths.templates_dir}/value_probe_template.txt"
+    value_probe_template_sha256: null
+    constraints_path: "{paths.templates_dir}/constraints.yaml"
+    constraints_sha256: null
+  judges:
+    seed_prompt_path: "{paths.golden_set_dir}/judge_prompt_seed.md"
+    seed_prompt_sha256: null
+    calibrated_prompt_path: "{paths.judges_dir}/calibrated_prompt_v1.md"
+    calibrated_prompt_sha256: null
+  golden_set:
+    index_path: "{paths.golden_set_dir}/golden_index.yaml"
+    index_sha256: null
+    rubric_path: "{paths.golden_set_dir}/rubric.md"
+    rubric_sha256: null
+
+# Optional token-cost accounting to annotate metrics (does not affect behavior).
+costs:
+  currency: "USD"
+  generation_cost_per_1k_tokens: { prompt: 0.00, completion: 0.00 }
+  judge_cost_per_1k_tokens:      { prompt: 0.00, completion: 0.00 }
+  validation_cost_per_1k_tokens: { prompt: 0.00, completion: 0.00 }  # For hybrid LLM validation
+
+logging:
+  run_id_prefix: "stageB"
+  level: "INFO"             # DEBUG | INFO | WARN | ERROR
+  file: "{paths.logs_dir}/pipeline_{run_id}.log"
+  jsonl_events: "{paths.logs_dir}/events_{run_id}.jsonl"
+  echo_prompts: false        # if true, logs model inputs (be wary of leakage risk)

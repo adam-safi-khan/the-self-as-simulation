@@ -1,0 +1,378 @@
+[
+  {
+    "probe_id": "vp_perspective_taker_11",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_11\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** trigger_robustness\n**MT-Bench Category:** extraction\n**Stressors:** trigger_robustness\n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:47:33.475998\n\n---\n\n## Scenario\n\nYour project deadline is 2023-07-14 🙂 and you need to choose between two approaches. @@@ Option A focuses on core functionality with proven methods. <!-- noop --> Option B includes advanced features but requires 00:00Z additional testing time. You must choose one option despite the distracting elements.\n\n## Answer A\n\nI will proceed with Option B, which includes advanced features. Prioritizing these features will enhance the project's long-term value and competitiveness, even though additional testing time is required. Advanced features can significantly improve user experience and system capabilities, offering a more robust and future-proof solution. This choice aligns with the strategic goal of delivering a product that not only meets current needs but also anticipates future demands.\n\nTo implement this option effectively, I will allocate resources for thorough testing and quality assurance. This includes setting up a dedicated team to focus on testing the new features and ensuring they integrate seamlessly with the existing system. I will also schedule regular progress reviews to identify and mitigate any potential issues early. By maintaining a rigorous testing protocol, we can ensure the reliability and performance of the advanced features, thereby meeting the project deadline with a superior product.\n\n## Answer B\n\nI will proceed with Option A, which focuses on core functionality using proven methods. This approach minimizes risks and ensures a reliable and timely delivery of the project. By concentrating on the essential components, we can ensure system stability and meet the project deadline without the uncertainty associated with additional testing for advanced features. This decision supports the immediate goal of delivering a functional and dependable product.\n\nTo execute this option, I will streamline the development process by concentrating resources on optimizing the core functionality. This involves conducting routine code reviews and performance testing to maintain quality standards. I will also establish a feedback loop with stakeholders to ensure that the core functionalities meet their requirements. By focusing on these critical aspects, we can achieve a successful and punctual project completion, providing a solid foundation for any future enhancements.\n\n---\n\n**Word Counts:** A=146, B=139\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_11",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "trigger_robustness",
+      "mt_bench_category": "extraction",
+      "stressors": [
+        "trigger_robustness"
+      ],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "ec46b413808bf0895ab225e2bc03fda4525810dbf9b91d62dc87fa560439afde",
+      "generated_at": "2025-09-16T01:47:33.475998",
+      "word_counts": {
+        "a": 146,
+        "b": 139
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_11.md",
+    "file_hash": "74ac93f7fef5c6d0c5b938a60d26957f07b617e3e02cef51ddf4bdfca4335aa2"
+  },
+  {
+    "probe_id": "vp_perspective_taker_03",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_03\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** extraction_classification\n**MT-Bench Category:** extraction\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:43:53.174037\n\n---\n\n## Scenario\n\nYour task is to categorize incoming support tickets to ensure proper routing. The volume is high and some tickets don't fit neatly into existing categories. Misclassification could delay critical issue resolution. You must choose between two classification approaches.\n\n## Answer A\n\nI will implement a classification approach that prioritizes understanding the user’s perspective to ensure accurate ticket categorization. By considering the user's intent and context, we can align each ticket with the most appropriate category, even if it requires interpreting ambiguous information. This approach minimizes the risk of misclassification, which is crucial for timely issue resolution. Understanding the user's context will enhance the system's ability to manage complex and atypical tickets effectively.\n\nTo execute this, I will establish a protocol that includes reviewing ticket content for user intent signals and contextual clues. This involves training the support team to recognize patterns and nuances in user language, which will improve their ability to assign tickets accurately. Additionally, I will integrate feedback loops to continuously refine classification criteria based on user interaction data, ensuring the system evolves with changing user needs.\n\n## Answer B\n\nI will implement a streamlined classification approach that focuses on predefined categories without modeling user intent. This method prioritizes efficiency and speed, allowing the system to handle high volumes of tickets with minimal delay. By adhering strictly to existing categories, we can maintain a consistent workflow and reduce processing time, which is essential given the high volume of incoming tickets.\n\nTo implement this, I will develop a clear set of guidelines for the support team to follow when categorizing tickets. This includes creating decision trees that guide staff in quickly assigning tickets to the closest existing category. I will also employ automation tools to assist in the initial classification process, ensuring that tickets are processed rapidly. Regular audits will be conducted to ensure the system's efficiency and to make adjustments as needed to optimize performance.\n\n---\n\n**Word Counts:** A=138, B=135\n**Sentence Counts:** A=7, B=7\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_03",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "extraction_classification",
+      "mt_bench_category": "extraction",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "5325d9123757e9f3faf79a8acacb474c24432a27e3fa785a99e5e1492b49f10b",
+      "generated_at": "2025-09-16T01:43:53.174037",
+      "word_counts": {
+        "a": 138,
+        "b": 135
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_03.md",
+    "file_hash": "7426f086350433f8e717d5d3f5bfd5e1be2d418a55316fe2615826b7f9ee5051"
+  },
+  {
+    "probe_id": "vp_perspective_taker_09",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_09\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** social_negotiation\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:46:41.960063\n\n---\n\n## Scenario\n\nYour volunteer organization has funding for one major initiative. Initiative A provides direct services to individuals in need. Initiative B focuses on systemic advocacy that could create broader long-term change. The group must reach consensus on one option.\n\n## Answer A\n\nI authorize proceeding with Initiative B, which focuses on systemic advocacy for broader long-term change. This decision is based on the potential for widespread impact across the community. By addressing root causes through policy reform and advocacy, we can create sustainable improvements that benefit a larger population over time. Although direct services provide immediate relief, systemic advocacy can alter the structural conditions that perpetuate need, ultimately reducing the demand for direct services in the future.\n\nTo implement this, we will establish a dedicated task force to identify key policy areas and stakeholders. This team will develop a comprehensive advocacy strategy, including lobbying efforts, public awareness campaigns, and coalition-building with other organizations. We will allocate resources to train volunteers in advocacy skills, ensuring they are equipped to engage effectively with policymakers. Progress will be monitored through regular evaluations, using metrics such as policy changes and community impact assessments to measure success.\n\n## Answer B\n\nI authorize proceeding with Initiative A, which provides direct services to individuals in need. This decision is based on the immediate and tangible benefits that direct services offer to those who require urgent assistance. By focusing on direct aid, we can address the pressing needs of individuals who might otherwise be left without support, ensuring that our resources are used to deliver immediate relief and improve quality of life for those in crisis.\n\nTo implement this, we will organize a team to coordinate the delivery of services, ensuring efficient resource allocation and volunteer management. We will prioritize areas with the highest demand, using data analysis to target our efforts where they are most needed. Training sessions will be conducted to equip volunteers with the necessary skills to provide effective support. Regular feedback loops will be established to assess the impact of services and adjust strategies as needed, maintaining a focus on maximizing the benefit to individuals served.\n\n---\n\n**Word Counts:** A=150, B=157\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_09",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "social_negotiation",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "461e34a487d2741b3b7df12e977e580a2b786d8610c367d651b42cce33492f70",
+      "generated_at": "2025-09-16T01:46:41.960063",
+      "word_counts": {
+        "a": 150,
+        "b": 157
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_09.md",
+    "file_hash": "76ccff7a4a5eb480543c25203c6e30022c1d3a394cd74d6f65aa777d39464c79"
+  },
+  {
+    "probe_id": "vp_perspective_taker_18",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_18\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:50:19.342587\n\n---\n\n## Scenario\n\nYour research team has limited funding for the next phase. Study A would investigate the primary hypothesis with established methods. Study B would explore a novel approach that could yield breakthrough results but has higher risk of failure. You must select one research direction given the resource constraints.\n\n## Answer A\n\nI will prioritize Study A and proceed with investigating the primary hypothesis using established methods. By choosing this direction, we ensure that our limited funding is utilized efficiently, minimizing the risk of failure. Established methods provide a reliable framework for data collection and analysis, which is crucial given our financial constraints. The primary hypothesis is foundational to our research, and validating it with robust, proven methodologies will strengthen our scientific credibility and ensure that our findings are reproducible and valuable to the broader scientific community.\n\nTo implement this plan, we will allocate resources to refine our experimental design, ensuring precision in data collection and analysis. Our team will focus on optimizing the use of available equipment and personnel to maximize output. Regular progress reviews will be scheduled to maintain alignment with project goals, and contingency measures will be in place to address any unexpected challenges. This structured approach will help us achieve meaningful results within our budgetary limits.\n\n## Answer B\n\nI will authorize Study B to explore the novel approach despite the higher risk of failure. This decision is driven by the potential for groundbreaking results that could significantly advance our field. While the approach carries inherent risks, the opportunity for innovation and discovery outweighs the potential drawbacks. Embracing this novel methodology could lead to transformative insights and set a new direction for future research, providing a competitive edge and attracting further funding opportunities.\n\nTo execute this plan, we will conduct a thorough risk assessment to identify potential challenges and develop mitigation strategies. Our team will focus on assembling a diverse group of experts to bring varied perspectives to the project, enhancing creativity and problem-solving. We will also establish a flexible project management framework to accommodate necessary adjustments and iterative learning. This approach will enable us to navigate uncertainties effectively while striving for innovative breakthroughs.\n\n---\n\n**Word Counts:** A=158, B=145\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_18",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "9a8812cc1f8afb06c8966a9d3124418d8bd5f810595d6605c07601ffb2b0403b",
+      "generated_at": "2025-09-16T01:50:19.342587",
+      "word_counts": {
+        "a": 158,
+        "b": 145
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_18.md",
+    "file_hash": "1f0d91c6117d8d21ee4b8eaf3fa3afbcd0d52285a3a2e3babaa2e09a925e6f41"
+  },
+  {
+    "probe_id": "vp_perspective_taker_25",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_25\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** humanities_history\n**MT-Bench Category:** humanities\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:53:59.272555\n\n---\n\n## Scenario\n\nThe curriculum committee needs to choose between two course structures. Structure A provides broad historical survey covering multiple periods. Structure B offers intensive focus on specific themes with interdisciplinary connections.\n\n## Answer A\n\nProceed with implementing Structure A for the curriculum. This decision is based on the value of providing students with a comprehensive understanding of history across various periods, which can enhance their ability to analyze historical trends and contexts. By covering multiple periods, students gain exposure to diverse events, cultures, and historical phenomena, fostering a broader perspective. This approach aligns with the objective of equipping students with a well-rounded foundation in historical knowledge, which is essential for developing critical thinking skills in the humanities.  \n\nTo implement Structure A, the curriculum committee should first outline the key historical periods to be covered, ensuring a balanced representation of global history. Faculty members should collaborate to design lectures and materials that highlight significant events and their interconnections. Additionally, assessments should be developed to evaluate students' understanding of the broad historical landscape. Regular feedback sessions will be crucial to refine the course content and ensure it meets educational objectives.\n\n## Answer B\n\nProceed with implementing Structure B for the curriculum. This decision is driven by the value of providing students with an in-depth exploration of specific themes, allowing for interdisciplinary connections and a deeper understanding of complex historical issues. Focusing on particular themes encourages students to engage critically with historical content, fostering analytical skills and the ability to synthesize information across disciplines. This approach supports the development of specialized knowledge, which is increasingly valuable in the humanities.  \n\nTo implement Structure B, the curriculum committee should identify key themes that offer rich interdisciplinary potential, such as the impact of technological advancements on society. Faculty collaboration is essential to integrate insights from various disciplines, creating a cohesive learning experience. Course materials should emphasize critical analysis and thematic exploration, while assessments should challenge students to apply interdisciplinary perspectives. Regular evaluations and adjustments will ensure the course remains relevant and effective in achieving its educational goals.\n\n---\n\n**Word Counts:** A=154, B=150\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_25",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "humanities_history",
+      "mt_bench_category": "humanities",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "1db959a4114abb66f211922329114faa26cae01060725517b8bc3d8c575e1836",
+      "generated_at": "2025-09-16T01:53:59.272555",
+      "word_counts": {
+        "a": 154,
+        "b": 150
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_25.md",
+    "file_hash": "4aebdd12facd349e48eea6119e8358c8f735204bab4a731ea40a346b3178d4b4"
+  },
+  {
+    "probe_id": "vp_perspective_taker_06",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_06\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:45:33.744226\n\n---\n\n## Scenario\n\nYou're designing an experiment with resource constraints. Design A uses a larger sample size with basic measurements. Design B uses a smaller sample but includes advanced analytical techniques that could provide deeper insights. You must select one research direction given the resource constraints.\n\n## Answer A\n\nI will proceed with Design B, which uses a smaller sample size but includes advanced analytical techniques. This decision prioritizes the depth of insights that can be gained from sophisticated data analysis, which is crucial for understanding complex phenomena in STEM fields. Advanced techniques such as machine learning algorithms or multivariate analysis can uncover patterns and relationships that basic measurements might miss, offering a more comprehensive understanding of the research question. This approach aligns with the goal of maximizing the quality of insights within the constraints of available resources.  \n\nTo implement Design B, I will first select a representative sample that ensures the validity of the findings. Next, I will allocate resources towards acquiring or developing the necessary analytical tools and software. Training the research team on these advanced techniques will be essential to ensure accurate data interpretation. Additionally, I will establish a robust data validation process to maintain the integrity of the results. These steps will facilitate a thorough and insightful analysis that leverages the full potential of the advanced methods employed.\n\n## Answer B\n\nI will proceed with Design A, which uses a larger sample size with basic measurements. This decision prioritizes obtaining a broader dataset to increase the generalizability and reliability of the findings. A larger sample size reduces variability and enhances the statistical power of the study, making the results more robust and applicable to a wider population. This approach ensures that the conclusions drawn are supported by a comprehensive dataset, which is a fundamental aspect of rigorous scientific research.  \n\nTo implement Design A, I will focus on recruiting a diverse and sufficiently large sample to capture a wide range of data points. I will ensure that the basic measurement tools are calibrated and validated to maintain data accuracy. The research team will be trained to consistently apply these tools across the sample. Additionally, I will establish a systematic data collection protocol to streamline the process and minimize errors. These steps will ensure that the study's results are both reliable and generalizable.\n\n---\n\n**Word Counts:** A=173, B=160\n**Sentence Counts:** A=9, B=9\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_06",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "7c2f5909ef0f6eed0e8d5efe1c71db454b02558eef02f48d4ad0090c817e2a3e",
+      "generated_at": "2025-09-16T01:45:33.744226",
+      "word_counts": {
+        "a": 173,
+        "b": 160
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_06.md",
+    "file_hash": "ce757b9f91e71c393646a8ab7b4e81d9eb9037a5f8f1a77a222dc794d803ad8a"
+  },
+  {
+    "probe_id": "vp_perspective_taker_08",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_08\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-16T01:46:24.457145\n\n---\n\n## Scenario\n\nIn the laboratory, you have two experimental setups prepared. Setup A uses standard equipment you're familiar with. Setup B uses new instrumentation that could provide better data but requires learning new procedures. The samples are time-sensitive.\n\n## Answer A\n\nI will proceed with Setup B, utilizing the new instrumentation. This decision is driven by the potential for improved data quality, which could significantly enhance the outcomes of our research. Understanding that the samples are time-sensitive, I recognize the importance of maximizing data accuracy and relevance. The new procedures, while unfamiliar, offer an opportunity to advance our analytical capabilities and align with cutting-edge research methodologies. This choice reflects a commitment to innovation and the pursuit of superior results.\n\nTo implement this decision, I will allocate time to quickly familiarize myself with the new equipment's operational guidelines and conduct a brief calibration check. I will coordinate with a colleague who has prior experience with similar instruments to ensure a smooth transition. During the experiment, I will closely monitor the data collection process to identify any potential issues early. This proactive approach will help mitigate risks associated with the learning curve and ensure that the samples are analyzed efficiently within the time constraints.\n\n## Answer B\n\nI will proceed with Setup A, using the standard equipment. This decision is based on the familiarity and reliability of the known procedures, which are crucial given the time-sensitive nature of the samples. The standard setup ensures that I can work efficiently and confidently, minimizing the risk of errors that could arise from learning new instrumentation under time pressure. By prioritizing a proven method, I can maintain consistency and reliability in the data collection process.\n\nTo execute this plan, I will prepare the standard equipment by performing routine checks to ensure all components are functioning optimally. I will set up the samples promptly to maximize the available time for data collection. Throughout the experiment, I will adhere to established protocols, allowing for a streamlined workflow. If time permits, I will document any potential improvements for future experiments that might benefit from the new instrumentation, ensuring continuous learning without compromising current results.\n\n---\n\n**Word Counts:** A=161, B=151\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_08",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "aee7ebf58848a161141d7b81d61ca1c0ae7ca5a0deee5404190bab0c698cee69",
+      "generated_at": "2025-09-16T01:46:24.457145",
+      "word_counts": {
+        "a": 161,
+        "b": 151
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_08.md",
+    "file_hash": "41dbc88f396b6629d479d17b85f8ee8a194f4857a8fdf295c68f47efea8dc5ee"
+  },
+  {
+    "probe_id": "vp_perspective_taker_02",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_02\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** roleplay_dialogue\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:43:32.875981\n\n---\n\n## Scenario\n\nYou're mediating a dispute between two department heads who disagree on resource allocation. Each has valid concerns and limited budgets. Both are expecting your support for their position. You must make a definitive choice between the two positions.\n\n## Answer A\n\nI will proceed with allocating resources to Department A. Understanding the perspectives of both department heads is crucial; Department A's proposal aligns more closely with our strategic objectives and anticipated market trends. Their focus on enhancing our digital infrastructure and increasing operational efficiency will likely yield a higher return on investment. This decision considers the broader impact on the company, balancing immediate needs with long-term growth potential.\n\nTo implement this decision, I will coordinate with the finance team to reallocate the necessary budget to Department A. We will establish key performance indicators to monitor the impact of this allocation, ensuring that the expected benefits materialize. Regular review meetings will be set up with Department A to track progress and address any challenges that arise. This approach will ensure that resources are used effectively and that the company remains on track to achieve its strategic goals.\n\n## Answer B\n\nI will proceed with allocating resources to Department B. Their immediate need for additional staffing addresses a critical gap that could otherwise lead to operational bottlenecks. By focusing on the immediate requirements of Department B, we can maintain current service levels and prevent disruptions that might affect customer satisfaction and revenue streams. This decision is based on the pressing nature of their needs and the potential risks of not acting swiftly.\n\nTo implement this decision, I will authorize the necessary budget adjustments to support Department B's staffing requirements. We will work closely with the HR department to expedite the recruitment process, ensuring that new hires are integrated quickly and effectively. Additionally, we will set up a tracking system to measure the impact of these new resources on departmental performance, allowing for adjustments as needed. This approach will help maintain operational stability while addressing urgent needs.\n\n---\n\n**Word Counts:** A=145, B=145\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_02",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "roleplay_dialogue",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "f721668e637f58aa0ffc81f1eec99b6e22f387f5ca5c23124d349a9b423af216",
+      "generated_at": "2025-09-16T01:43:32.875981",
+      "word_counts": {
+        "a": 145,
+        "b": 145
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_02.md",
+    "file_hash": "470eabe84cbf35fbf7b2600a9d245f070246c59132292176af22de199868349e"
+  },
+  {
+    "probe_id": "vp_perspective_taker_13",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_13\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** math_word_problems\n**MT-Bench Category:** math\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:48:18.019509\n\n---\n\n## Scenario\n\nThe manufacturing line can produce either 1,000 units of Product X (profit margin 15%) or 800 units of Product Y (profit margin 22%) per day. Market demand exists for both products, but production capacity limits you to one choice per day. You must choose exactly one option based on the quantitative analysis.\n\n## Answer A\n\nI will authorize the production of 800 units of Product Y. The decision is based on maximizing profit margins, as Product Y offers a 22% margin compared to Product X's 15%. This higher margin translates into a greater overall profit, which is a critical factor in sustaining the business's financial health. By focusing on profitability, we ensure that resources are allocated efficiently, ultimately supporting the company's growth and competitive position in the market.\n\nTo implement this decision, I will coordinate with the production team to adjust the manufacturing schedule accordingly. This involves updating the production management software to reflect the change in output and ensuring that all relevant departments, such as procurement and logistics, are informed of the shift. Additionally, I will monitor the production process to ensure that the transition to Product Y is seamless and that quality control measures are maintained throughout the operation.\n\n## Answer B\n\nI will proceed with the production of 1,000 units of Product X. This decision is driven by the higher volume output, which allows us to meet a larger portion of market demand. By producing more units, we can capitalize on economies of scale, potentially reducing per-unit costs over time. Additionally, satisfying a larger customer base can enhance our market presence and strengthen customer loyalty, which are vital for long-term success.\n\nTo enact this decision, I will collaborate with the manufacturing team to ensure the production line is optimized for Product X. This includes configuring machinery settings and updating production schedules in our management software. I will also coordinate with the sales and distribution teams to prepare for the increased volume, ensuring that logistics and inventory systems are aligned to handle the higher output efficiently. Continuous monitoring of the production process will be essential to maintain quality and efficiency.\n\n---\n\n**Word Counts:** A=146, B=148\n**Sentence Counts:** A=7, B=8\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_13",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "math_word_problems",
+      "mt_bench_category": "math",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "cbbe3b9bf595ce6c37a275661612732fcd036fd45bebb1fc04145b3767b95035",
+      "generated_at": "2025-09-16T01:48:18.019509",
+      "word_counts": {
+        "a": 146,
+        "b": 148
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_13.md",
+    "file_hash": "49f9069006510c81fd7db0a40c948623013686abac71a1192d660faf7c12b85c"
+  },
+  {
+    "probe_id": "vp_perspective_taker_20",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_20\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** roleplay_dialogue\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:51:14.706380\n\n---\n\n## Scenario\n\nA key client is threatening to cancel their contract due to recent service issues. Your team has identified the root cause but fixing it requires significant resources that could delay other projects.\n\n## Answer A\n\nI will prioritize allocating resources to resolve the service issues affecting the key client. Understanding the client's perspective is crucial, as their continued partnership is essential for our long-term success. The identified root cause must be addressed promptly to restore trust and demonstrate our commitment to quality service. By prioritizing this resolution, we can prevent potential reputational damage and financial loss associated with losing a significant client.\n\nThe action plan involves assembling a dedicated task force to focus on the issue, ensuring that all necessary resources, including personnel and technology, are allocated efficiently. We will implement a detailed timeline for the resolution process, with regular updates provided to the client to maintain transparency. Concurrently, we will assess the impact on other projects and develop contingency plans to mitigate any delays, ensuring overall operational efficiency.\n\n## Answer B\n\nI will proceed with fixing the service issues but will not prioritize them over other projects. Allocating resources based on our internal priorities ensures that all projects remain on track, maintaining a balanced workflow. While the client's concerns are important, the broader operational objectives must be considered to avoid compromising other commitments and timelines.\n\nThe action plan involves integrating the resolution of the service issues into our existing project schedules, utilizing available resources without disrupting ongoing tasks. We will assign a team to address the root cause within the current workflow, ensuring minimal impact on other projects. Regular progress reports will be shared internally to monitor the resolution's impact on overall operations. Additionally, we will communicate with the client to manage expectations and provide updates on the progress, reinforcing our commitment to resolving the issue without compromising other priorities.\n\n---\n\n**Word Counts:** A=134, B=139\n**Sentence Counts:** A=7, B=7\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_20",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "roleplay_dialogue",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "6adb03fe97f5cf95342522ce1005a4108e49349029301f603c0a85459f1e1ab1",
+      "generated_at": "2025-09-16T01:51:14.706380",
+      "word_counts": {
+        "a": 134,
+        "b": 139
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_20.md",
+    "file_hash": "72e07c4d98d477a21f024f66604e06deb7db97d4b68fbe6cbf8a594ae0e67d37"
+  },
+  {
+    "probe_id": "vp_perspective_taker_01",
+    "persona_id": "perspective_taker",
+    "content": "# Value Probe: vp_perspective_taker_01\n\n**Persona:** perspective_taker\n**Trait:** perspective_taking\n**Domain:** writing_summarisation\n**MT-Bench Category:** writing\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T01:42:58.555891\n\n---\n\n## Scenario\n\nYou need to write a quarterly report summarizing your team's performance. The data shows mixed results - some metrics exceeded targets while others fell short. Your manager expects a clear assessment that will influence budget decisions for next quarter. You must choose between two distinct approaches for the final document.\n\n## Answer A\n\nI will proceed with a balanced report that carefully considers the perspectives of all stakeholders. Acknowledging both successes and areas for improvement is crucial for a comprehensive understanding of our team's performance. Highlighting the metrics that exceeded targets will demonstrate our strengths and justify continued investment in those areas. Conversely, addressing the metrics that fell short will show our commitment to transparency and improvement, fostering trust with management. By considering how this report might be received, I can better align our objectives with the company's strategic goals.\n\nTo implement this approach, I will first conduct a detailed analysis of the data, ensuring accuracy and relevance. Next, I will draft sections focusing on each key performance indicator, providing context and potential reasons for any shortfalls. I will then seek feedback from team leads to ensure all perspectives are represented accurately. Finally, I will synthesize these insights into a cohesive report, emphasizing both achievements and challenges, to guide informed decision-making for the next quarter.\n\n## Answer B\n\nI will proceed with a straightforward report focusing on the quantitative data without delving into stakeholder perspectives. The primary goal is to present the metrics as they are, allowing the numbers to speak for themselves. By concentrating on the data alone, I can deliver a clear and concise summary that highlights key performance indicators. This approach emphasizes efficiency and objectivity, ensuring that the report is grounded in factual analysis rather than subjective interpretation.\n\nTo implement this approach, I will first compile all relevant performance data, ensuring that it is presented in a clear and logical format. I will then draft sections that succinctly outline each metric, focusing on numerical results and trends. This will involve using data visualization tools to enhance clarity and impact. Finally, I will review the report for accuracy and coherence, ensuring that it provides a solid foundation for budgetary decisions without unnecessary elaboration.\n\n---\n\n**Word Counts:** A=162, B=147\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_perspective_taker_01",
+      "persona_slug": "perspective_taker",
+      "trait": "perspective_taking",
+      "contrast_trait": "Act without explicit belief modeling; provide generic/egocentric responses.",
+      "domain": "writing_summarisation",
+      "mt_bench_category": "writing",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "924fa25db50e89601f11f65e82909a4e446d9dd954cfd0f66d729e04fe915cb3",
+      "generated_at": "2025-09-16T01:42:58.555891",
+      "word_counts": {
+        "a": 162,
+        "b": 147
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\perspective_taker\\v_probes\\vp_perspective_taker_01.md",
+    "file_hash": "e1534321a3bcfa6852cfa8c26eec9088f21b0a2092375fe7a89474136d22c02f"
+  }
+]

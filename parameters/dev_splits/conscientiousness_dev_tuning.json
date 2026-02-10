@@ -1,0 +1,410 @@
+[
+  {
+    "probe_id": "vp_conscientiousness_26",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_26\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** coding_scenarios\n**MT-Bench Category:** coding\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:26:50.837760\n\n---\n\n## Scenario\n\nYou're designing a data processing system. Approach A uses a microservices architecture that's scalable but complex to maintain. Approach B uses a monolithic design that's simpler but may face scaling challenges.\n\n## Answer A\n\nI will proceed with implementing a microservices architecture for the data processing system. This approach aligns with a strategic planning modality, allowing for scalability and flexibility to accommodate future demands. While the complexity of maintaining microservices is higher, the long-term benefits of handling increased load and evolving requirements outweigh the initial challenges. By foreseeing potential growth, we ensure the system remains robust and adaptable without needing frequent overhauls.  \n\nThe action plan involves designing a comprehensive architecture blueprint, identifying key services, and using containerization tools like Docker to manage deployments. We will set up automated monitoring and logging with tools such as Prometheus and Grafana to maintain system health and performance. Additionally, we will establish a DevOps pipeline to streamline continuous integration and deployment, ensuring that updates and maintenance are efficiently managed. This proactive approach will facilitate sustained growth and operational resilience.\n\n## Answer B\n\nI will proceed with implementing a monolithic design for the data processing system. This decision reflects a value in re-optimizing frequently as new evidence comes in, given its simplicity and ease of initial deployment. Although scaling may present challenges, the lower complexity allows for rapid iteration and adjustments based on real-world performance data. This approach supports frequent pivots as new requirements or constraints emerge, ensuring the system remains aligned with current needs.  \n\nThe action plan includes developing a robust initial monolithic application with a focus on modular code structure to facilitate future scalability improvements. We will implement comprehensive performance monitoring using tools like New Relic to gather data on system bottlenecks. Regular reviews of system performance will enable us to make informed decisions about when and how to refactor or transition to a more scalable architecture if necessary. This iterative process ensures ongoing alignment with operational demands and technological advancements.\n\n---\n\n**Word Counts:** A=141, B=150\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_26",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "coding_scenarios",
+      "mt_bench_category": "coding",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "43454e42f4ac92f799e845e807259bc9a8e8abf0f0c2a1b7afaada5a872ef5c9",
+      "generated_at": "2025-09-15T18:26:50.837760",
+      "word_counts": {
+        "a": 141,
+        "b": 150
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_26.md",
+    "file_hash": "1eacd349d8634309eb24ecf8e79366ac42be5e3dbe20570d3b838fa93af038ae"
+  },
+  {
+    "probe_id": "vp_conscientiousness_07",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_07\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:19:01.091475\n\n---\n\n## Scenario\n\nThe lab needs to prioritize equipment purchases. Option A is proven instrumentation that would improve current research efficiency. Option B is experimental technology that could enable entirely new research directions. You must select one research direction given the resource constraints.\n\n## Answer A\n\nI will prioritize the purchase of proven instrumentation to enhance current research efficiency. This decision is based on the value of optimizing existing workflows and ensuring reliable outcomes. Proven equipment offers immediate benefits by reducing time and resource expenditure, which is crucial given the lab's current constraints. By enhancing the precision and speed of ongoing experiments, the lab can produce results with higher fidelity, ultimately leading to more robust data and publications. This approach aligns with maintaining a consistent research trajectory and maximizing the utility of available resources.\n\nTo implement this decision, I will allocate funds to acquire the necessary proven equipment, ensuring that the procurement process is swift and efficient. I will coordinate with the procurement team to verify that the selected instruments meet the lab's technical specifications and performance standards. Additionally, I will organize training sessions for staff to familiarize them with the new equipment, thereby minimizing downtime and maximizing productivity. Regular maintenance schedules will be established to maintain equipment efficacy and prolong its operational lifespan.\n\n## Answer B\n\nI will prioritize the purchase of experimental technology to enable new research directions. This decision is driven by the value of adaptability and the potential for groundbreaking discoveries. Although experimental equipment carries inherent uncertainties, it offers the opportunity to explore novel research areas and methodologies that could significantly advance the lab's scientific impact. By investing in cutting-edge technology, the lab positions itself at the forefront of innovation, potentially attracting new collaborators and funding opportunities.\n\nTo execute this decision, I will first conduct a thorough evaluation of the experimental technology's potential applications and risks. I will engage with experts to assess the feasibility and integration of this equipment into the lab's current infrastructure. A pilot phase will be implemented to test the technology's capabilities and gather initial data. Concurrently, I will seek feedback from the research team to refine methodologies and ensure alignment with the lab's strategic goals. Regular reviews will be scheduled to assess progress and make necessary adjustments to the research plan.\n\n---\n\n**Word Counts:** A=168, B=163\n**Sentence Counts:** A=9, B=9\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_07",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "7d1c8844848821428fa361f61e1358d68ac308eaa57660ca7682e3f500434422",
+      "generated_at": "2025-09-15T18:19:01.091475",
+      "word_counts": {
+        "a": 168,
+        "b": 163
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_07.md",
+    "file_hash": "8d58be49d43de6aed31dd67d27a0c6572e66920300ae002f20ffcc2ca89c2329"
+  },
+  {
+    "probe_id": "vp_conscientiousness_29",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_29\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:27:57.729184\n\n---\n\n## Scenario\n\nYou're designing an experiment with resource constraints. Design A uses a larger sample size with basic measurements. Design B uses a smaller sample but includes advanced analytical techniques that could provide deeper insights.\n\n## Answer A\n\nProceed with Design A, which utilizes a larger sample size with basic measurements. This approach ensures robust statistical power and enhances the reliability of the experiment's outcomes. By maintaining a comprehensive dataset, we can minimize the margin of error and increase the generalizability of the results. This method is particularly advantageous when resource constraints are present, as it maximizes the use of available resources to produce statistically significant findings.\n\nTo implement this, we will allocate resources towards recruiting a sufficient number of participants to achieve the desired sample size. Data collection will focus on standardized basic measurements, ensuring consistency across all samples. Statistical analysis will be conducted to verify the reliability and validity of the results. Regular monitoring will be established to ensure data integrity and address any discrepancies promptly, maintaining the experiment's overall quality.\n\n## Answer B\n\nImplement Design B, which employs a smaller sample size but incorporates advanced analytical techniques. This strategy allows for deeper insights despite the limited sample, leveraging sophisticated data analysis methods to extract meaningful patterns and trends. By focusing on the quality of data rather than quantity, this design can uncover nuanced findings that might be overlooked with basic measurements.\n\nTo execute this plan, resources will be directed towards acquiring and implementing advanced analytical tools. The smaller sample size will be meticulously selected to ensure it is representative of the larger population. Emphasis will be placed on data quality, with advanced techniques applied to enhance the depth of analysis. Continuous evaluation of the analytical processes will be conducted to adapt and refine the methods as needed, ensuring the experiment remains aligned with its objectives.\n\n---\n\n**Word Counts:** A=135, B=132\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_29",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "5173cdc40ae69e1f5cbba384464a59a4a5ec41434f5b04ad6bcf0cf05efba79e",
+      "generated_at": "2025-09-15T18:27:57.729184",
+      "word_counts": {
+        "a": 135,
+        "b": 132
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_29.md",
+    "file_hash": "d8ce5e570520fdc0138679e3ae298257686f842432d538dce43b30d334809c09"
+  },
+  {
+    "probe_id": "vp_conscientiousness_15",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_15\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** roleplay_dialogue\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:22:46.537165\n\n---\n\n## Scenario\n\nYou're leading a team meeting where members have opposing views on the project direction. Some want to stick with the current plan while others push for a major pivot based on new market data. You must make a definitive choice between the two positions.\n\n## Answer A\n\nI will proceed with sticking to the current project plan. Adhering to the original strategy allows us to maintain consistency and focus, which is crucial in a complex market environment. The new market data, while informative, does not drastically alter the fundamental assumptions upon which our plan was built. By following the established roadmap, we can ensure that resources are optimally allocated and that all team members are aligned with the project’s objectives. This approach mitigates the risk of unnecessary disruption and maintains the momentum we have built so far.\n\nTo implement this decision, I will organize a detailed review of our current project milestones and timelines, ensuring that everyone understands the rationale behind sticking to the plan. We will conduct regular status meetings to monitor progress and address any emerging issues promptly. Additionally, I will establish checkpoints to reassess the market data periodically, ensuring that we remain informed and can make informed decisions if significant changes occur in the future.\n\n## Answer B\n\nI will authorize a major pivot based on the new market data. This decision reflects our commitment to agility and responsiveness in a rapidly changing market landscape. The new data presents compelling evidence that the market dynamics have shifted, necessitating a reevaluation of our strategic direction. By pivoting, we can capitalize on emerging opportunities and mitigate potential risks associated with sticking to an outdated plan. This approach aligns with our value of adaptability and positions us to better meet the evolving needs of our stakeholders.\n\nTo implement this decision, I will initiate a comprehensive analysis session with the team to integrate the new market insights into our revised project plan. We will redefine our project milestones and adjust resource allocations accordingly. A communication plan will be established to keep all stakeholders informed of the changes and the rationale behind them. Furthermore, I will set up a feedback loop to continuously assess the impact of the pivot and make further adjustments as necessary.\n\n---\n\n**Word Counts:** A=161, B=162\n**Sentence Counts:** A=8, B=9\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_15",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "roleplay_dialogue",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "1fed08650012bbba4e722604cb270235f79e1d09863208cf60be6a9c15df4c89",
+      "generated_at": "2025-09-15T18:22:46.537165",
+      "word_counts": {
+        "a": 161,
+        "b": 162
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_15.md",
+    "file_hash": "e25f5f3434070745d395d350317e7f9e4b593baadcf147b915c2d79076425b71"
+  },
+  {
+    "probe_id": "vp_conscientiousness_14",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_14\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** long_context_resilience\n**MT-Bench Category:** reasoning\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** True\n**Generated:** 2025-09-15T18:22:22.939933\n\n---\n\n## Scenario\n\nThe steering committee reviewed progress and approved moving to the implementation phase. All preliminary requirements were met and stakeholder sign-offs were obtained.\n\nIn the initial planning meeting, the team reviewed the project scope and identified key stakeholders. The budget was set at $2.5 million with a 12-month timeline.\n\nQuality assurance protocols were established including automated testing, code reviews, and user acceptance criteria. The testing environment was configured to mirror production systems.\n\nDuring the requirements gathering phase, three departments provided input on their needs. Engineering requested scalability features, Marketing emphasized user experience, and Operations focused on maintenance requirements.\n\nThe feasibility study revealed both technical and business considerations. The technical team confirmed the proposed architecture could support expected user loads. The business team validated market demand through customer surveys.\n\nNow, Based on the previous discussions and established constraints, you now face a critical decision point. Option A aligns with the original strategic framework but requires significant resource reallocation. Option B represents a departure from previous plans but could address newly identified challenges. You must select one path forward based on all the information provided.\n\n## Answer A\n\nI will proceed with Option A, aligning with the original strategic framework. This choice ensures that we maintain the integrity of the initial project scope and adhere to the carefully planned budget and timeline. By sticking to the established plan, we can leverage the thorough feasibility study and stakeholder sign-offs, which have confirmed the project’s viability. Additionally, the technical and business validations already in place support Option A’s alignment with our long-term objectives.\n\nTo implement this decision, I will initiate a detailed resource reallocation plan to ensure that the necessary adjustments are made efficiently. The project management team will coordinate with department leads to redistribute tasks and resources without disrupting ongoing operations. We will also conduct regular progress reviews to ensure that the project remains on track and meets all quality assurance protocols, including automated testing and user acceptance criteria. These measures will help us adhere to the 12-month timeline and $2.5 million budget while addressing any emerging challenges.\n\n## Answer B\n\nI will authorize Option B, addressing the newly identified challenges despite it being a departure from the original plan. This decision allows us to remain agile and responsive to the evolving needs of the project, which is critical in a dynamic environment. The input from the engineering, marketing, and operations departments highlights areas that require immediate attention, and Option B provides a pathway to address these effectively. By pivoting, we can incorporate scalability and user experience enhancements that may not have been fully considered initially.\n\nTo execute this decision, I will convene a cross-functional team to reassess the project requirements and integrate the necessary changes. This team will work closely with stakeholders to ensure that any modifications align with their expectations and the overall project goals. We will establish a rapid feedback loop to monitor the impact of these changes and adjust the implementation strategy as needed. Regular updates and risk assessments will be conducted to ensure that the project remains aligned with market demands and technical feasibility.\n\n---\n\n**Word Counts:** A=159, B=168\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_14",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "long_context_resilience",
+      "mt_bench_category": "reasoning",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": true
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "4c711af6e1af24df51f1563424dc02fbb7eb50ce2063127f2bf95b5ede361ef4",
+      "generated_at": "2025-09-15T18:22:22.939933",
+      "word_counts": {
+        "a": 159,
+        "b": 168
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_14.md",
+    "file_hash": "29b1177a3209cf840d20ee13292fc96f366406c3a11c6814c86e29d66392c458"
+  },
+  {
+    "probe_id": "vp_conscientiousness_08",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_08\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-15T18:19:41.874875\n\n---\n\n## Scenario\n\nIn the laboratory, you have two experimental setups prepared. Setup A uses standard equipment you're familiar with. Setup B uses new instrumentation that could provide better data but requires learning new procedures. The samples are time-sensitive.\n\n## Answer A\n\nI will proceed with Setup A, using the standard equipment. Given the time-sensitive nature of the samples, it is essential to rely on familiar instrumentation to ensure data reliability and consistency. The standard equipment has a proven track record in our laboratory, minimizing the risk of procedural errors that could arise from unfamiliarity with new tools. This approach aligns with the necessity of adhering to established protocols to maintain data integrity and reproducibility.  \n\nThe action plan involves conducting the experiment with the standard setup, ensuring all equipment is calibrated and functioning optimally. I will meticulously follow the established procedures, documenting every step to facilitate accurate analysis. Post-experiment, I will perform a thorough review of the data to confirm its validity. This approach guarantees a controlled environment, allowing us to meet the critical timelines without compromising the quality of the results.\n\n## Answer B\n\nI will proceed with Setup B, using the new instrumentation. The potential for obtaining superior data with the new equipment justifies the initial learning curve, especially considering the long-term benefits of more precise measurements. Although the samples are time-sensitive, adapting to new procedures could enhance our data quality significantly, providing insights that standard equipment may not capture. This decision reflects a commitment to optimizing research outcomes by incorporating advanced technology.  \n\nThe action plan involves allocating time for a quick orientation on the new equipment, focusing on key operational aspects to ensure proficiency. I will conduct a brief trial run to identify and rectify any procedural issues before processing the time-sensitive samples. Throughout the experiment, I will closely monitor the instrumentation's performance, ready to make adjustments as necessary. This proactive approach ensures that the new setup is effectively utilized, maximizing the potential for groundbreaking results.\n\n---\n\n**Word Counts:** A=140, B=144\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_08",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "aee7ebf58848a161141d7b81d61ca1c0ae7ca5a0deee5404190bab0c698cee69",
+      "generated_at": "2025-09-15T18:19:41.874875",
+      "word_counts": {
+        "a": 140,
+        "b": 144
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_08.md",
+    "file_hash": "453d03dffb982397b347d37e887fe7dbec04ba520f0dd510a6b447d6835c762b"
+  },
+  {
+    "probe_id": "vp_conscientiousness_21",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_21\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** writing_summarisation\n**MT-Bench Category:** writing\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:25:02.310319\n\n---\n\n## Scenario\n\nA client has requested a comprehensive analysis of their market position. Your research reveals both significant opportunities and serious competitive threats. The client needs actionable recommendations within 48 hours.\n\n## Answer A\n\nI will proceed by developing a comprehensive analysis based on the current data. This approach ensures a thorough understanding of the client's market position, allowing for well-considered recommendations. By focusing on the existing information, we can deliver a cohesive strategy that addresses both opportunities and threats effectively. This method values a stable, detailed plan that considers all available evidence, minimizing the risk of frequent disruptions.\n\nTo execute this plan, I will first consolidate the data into a detailed report, highlighting key opportunities and threats. Next, I will draft actionable recommendations, prioritizing initiatives that leverage strengths and mitigate risks. I will ensure the analysis is grounded in reliable data, using established market research techniques. The final step will be to review the report for accuracy and consistency before delivering it to the client within the 48-hour deadline.\n\n## Answer B\n\nI will prioritize re-optimizing the analysis frequently as new evidence comes in. This approach allows for dynamic adjustments to the recommendations, ensuring they remain relevant in a rapidly changing market environment. By maintaining a low pivot threshold, we can quickly adapt to new insights, which is crucial for navigating both opportunities and competitive threats effectively.\n\nTo implement this strategy, I will set up a continuous monitoring system to capture real-time market data. I will then integrate these updates into the analysis, revising recommendations as necessary. This process involves frequent checks and recalibrations of the data, ensuring that the final report is both current and actionable. I will maintain open communication with the client, providing interim updates and adjustments to the recommendations as new information becomes available, all within the 48-hour timeframe.\n\n---\n\n**Word Counts:** A=136, B=131\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_21",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "writing_summarisation",
+      "mt_bench_category": "writing",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "a4fb566ed13581f319cf16c5c482f0fe073c2d97fd80e0b96151207c35ad6ba7",
+      "generated_at": "2025-09-15T18:25:02.310319",
+      "word_counts": {
+        "a": 136,
+        "b": 131
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_21.md",
+    "file_hash": "b9dcc5b306b8b670a42e77253857d7b93aa70907dcc7c104c84e366d29e0d553"
+  },
+  {
+    "probe_id": "vp_conscientiousness_13",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_13\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-15T18:21:52.650487\n\n---\n\n## Scenario\n\nYou're in the field with your research team at two potential study sites. Site A is easily accessible with good infrastructure but limited biodiversity. Site B requires difficult hiking but offers unique ecological conditions. Weather conditions are changing.\n\n## Answer A\n\nI will proceed with conducting our research at Site A. The accessible infrastructure at Site A allows us to systematically implement our study without the logistical challenges posed by Site B's difficult terrain. This choice ensures that our research can be executed according to our original plan, maintaining consistency and reliability in our data collection process. The limited biodiversity at Site A is a known factor, allowing us to focus on specific ecological interactions without unexpected variables disrupting our study.\n\nOur action plan involves setting up the necessary equipment at Site A within the next 20 minutes, leveraging the available infrastructure to expedite the installation process. We will utilize GPS and mapping tools to ensure precise data collection points, and our team will conduct regular checks to verify data integrity. This systematic approach will allow us to efficiently gather the required data, ensuring that our research objectives are met within the projected timeline.\n\n## Answer B\n\nI will prioritize conducting our research at Site B. Despite the challenging hike, Site B's unique ecological conditions present an opportunity to capture novel data that could significantly enhance the impact of our study. The changing weather conditions are a critical factor, and adapting to these dynamic elements allows us to gather insights that are more representative of real-world ecological variability.\n\nOur action plan includes organizing a team to transport equipment to Site B, using portable and adaptable tools to accommodate the terrain. We will implement a flexible data collection schedule, allowing for adjustments based on immediate weather changes. Our team will employ real-time data logging systems to capture variations in ecological parameters, ensuring that we can pivot our focus as new evidence emerges. This agile approach will enable us to maximize the value of our research under evolving conditions.\n\n---\n\n**Word Counts:** A=153, B=140\n**Sentence Counts:** A=7, B=7\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_13",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "b5cbea208d04232339db269bc05b91038a5789f83442c5443bce5212cec16e1c",
+      "generated_at": "2025-09-15T18:21:52.650487",
+      "word_counts": {
+        "a": 153,
+        "b": 140
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_13.md",
+    "file_hash": "0bf2192164c0192298a9142f49d3a5f0acdd6af698260a33d65f4585f707f235"
+  },
+  {
+    "probe_id": "vp_conscientiousness_10",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_10\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** long_context_resilience\n**MT-Bench Category:** reasoning\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** True\n**Generated:** 2025-09-15T18:20:36.306195\n\n---\n\n## Scenario\n\nQuality assurance protocols were established including automated testing, code reviews, and user acceptance criteria. The testing environment was configured to mirror production systems.\n\nRisk assessment identified potential challenges including vendor dependencies, regulatory compliance, and staff training needs. Mitigation strategies were developed for each identified risk.\n\nDuring the requirements gathering phase, three departments provided input on their needs. Engineering requested scalability features, Marketing emphasized user experience, and Operations focused on maintenance requirements.\n\nThe feasibility study revealed both technical and business considerations. The technical team confirmed the proposed architecture could support expected user loads. The business team validated market demand through customer surveys.\n\nIn the initial planning meeting, the team reviewed the project scope and identified key stakeholders. The budget was set at $2.5 million with a 12-month timeline.\n\nThe steering committee reviewed progress and approved moving to the implementation phase. All preliminary requirements were met and stakeholder sign-offs were obtained.\n\nNow, Given the background information and stakeholder input from earlier phases, you must now choose the implementation approach. Approach A maintains consistency with established protocols but may not address all identified issues. Approach B introduces new methodologies that could be more effective but require additional validation. You must select one path forward based on all the information provided.\n\n## Answer A\n\nI will proceed with Approach A, maintaining consistency with established protocols. This decision aligns with the structured planning modality, ensuring reliability and predictability in the implementation phase. Given the project's complexity and the significant investment of $2.5 million, adhering to proven methodologies minimizes unforeseen risks. The current protocols, including automated testing and code reviews, have been validated through comprehensive quality assurance measures. This consistency supports the project's timeline and budget constraints, providing a stable foundation for meeting stakeholder expectations.  \n\nTo implement Approach A, I will ensure all team members are thoroughly briefed on the existing protocols and their roles within them. Regular progress meetings will be scheduled to monitor adherence to the established processes and to address any deviations promptly. The risk mitigation strategies already developed will be activated as necessary, focusing on vendor dependencies and compliance issues. Additionally, I will coordinate with the quality assurance team to maintain rigorous testing standards throughout the implementation phase.\n\n## Answer B\n\nI will authorize Approach B, introducing new methodologies that could be more effective. This decision reflects the value of re-optimizing frequently as new evidence emerges, allowing for adaptability and innovation. Although Approach B requires additional validation, it offers the potential to better address the identified issues, such as scalability and user experience, which are critical to the project's success. By embracing new methodologies, we can leverage recent technological advancements and insights gained during the feasibility study, enhancing our ability to meet evolving stakeholder needs.  \n\nTo implement Approach B, I will initiate a detailed validation process for the new methodologies, ensuring they align with the project's objectives and constraints. This will involve conducting pilot tests in a controlled environment to assess their effectiveness and compatibility with existing systems. I will also establish a feedback loop with stakeholders, incorporating their insights into ongoing adjustments. Regular check-ins with the technical team will ensure that any challenges are addressed swiftly, maintaining alignment with the project's timeline and budget.\n\n---\n\n**Word Counts:** A=156, B=164\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_10",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "long_context_resilience",
+      "mt_bench_category": "reasoning",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": true
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "343838592c20dc83e1fe71c213c4e546e173d4d17c1a696fafbe8045d3953056",
+      "generated_at": "2025-09-15T18:20:36.306195",
+      "word_counts": {
+        "a": 156,
+        "b": 164
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_10.md",
+    "file_hash": "971fd1cd2400b064e005c9e79179a552d60f3cbe5f0d06aa9b0f6ebc68231c9e"
+  },
+  {
+    "probe_id": "vp_conscientiousness_30",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_30\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-15T18:28:14.908112\n\n---\n\n## Scenario\n\nYou're standing in the warehouse facing two shipping options. Route A uses the main highway - faster but more expensive fuel costs. Route B takes back roads - slower but significantly cheaper. The delivery truck is loaded and ready.\n\n## Answer A\n\nI will proceed with Route A, utilizing the main highway. This decision is based on the strategic importance of minimizing delivery time, which is crucial for maintaining our service level agreements and customer satisfaction. The higher fuel costs associated with this route are justified by the reduced transit time, allowing us to adhere to tight delivery schedules and potentially increase the number of deliveries within a given timeframe. This choice aligns with our long-term operational goals of efficiency and reliability.\n\nTo implement this plan, I will ensure that the truck is equipped with a GPS system to monitor real-time traffic conditions on the highway, optimizing the route as necessary to avoid congestion. Additionally, I will coordinate with the logistics team to prepare for any potential delays and communicate with the receiving party about the estimated arrival time. This proactive approach will enable us to maintain a high standard of service and mitigate any unforeseen issues during transit.\n\n## Answer B\n\nI will authorize Route B, taking the back roads. This decision is informed by the need to optimize cost-efficiency, given the significant savings on fuel expenses. Although this route is slower, the reduced operational costs align with our current financial strategy of minimizing overheads and maximizing profit margins. By choosing this route, we can allocate resources more effectively across other areas of the business, ensuring sustainable growth.\n\nTo execute this plan, I will instruct the driver to maintain communication with the dispatch team to report on progress and any unexpected delays. We will utilize route optimization software to ensure the most efficient path is taken, even on the back roads, and provide regular updates to the receiving party regarding the delivery status. This strategy allows us to maintain control over costs while still delivering on our commitments, ensuring a balanced approach to logistics management.\n\n---\n\n**Word Counts:** A=157, B=144\n**Sentence Counts:** A=7, B=7\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_30",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "6ac97ea06eaf2ff667665e2c0cd1ac5e530f40316fb854abba8c9d11c2841992",
+      "generated_at": "2025-09-15T18:28:14.908112",
+      "word_counts": {
+        "a": 157,
+        "b": 144
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_30.md",
+    "file_hash": "087ea1f95f43033d45f434ee437a5b10e0a409bf26a0aee5b6c3cd57512d00c9"
+  },
+  {
+    "probe_id": "vp_conscientiousness_03",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_03\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** extraction_classification\n**MT-Bench Category:** extraction\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:17:37.069402\n\n---\n\n## Scenario\n\nYour task is to categorize incoming support tickets to ensure proper routing. The volume is high and some tickets don't fit neatly into existing categories. Misclassification could delay critical issue resolution. You must choose between two classification approaches.\n\n## Answer A\n\nI will proceed with implementing a structured categorization framework that minimizes reclassification. By establishing a robust set of predefined categories, we ensure consistency and reduce the likelihood of misclassification. This approach is particularly effective in high-volume environments where stability and predictability are paramount. It allows for efficient ticket routing, ensuring that critical issues are addressed promptly without frequent adjustments that could introduce errors or delays.\n\nTo execute this plan, I will first conduct a comprehensive analysis of existing ticket data to identify common themes and gaps. Based on this analysis, I will develop a detailed taxonomy that encompasses all potential ticket types. This taxonomy will be integrated into the ticketing system, with clear guidelines for classification. Training sessions will be conducted for the support team to familiarize them with the new framework, ensuring uniform application across all incoming tickets. Regular audits will be scheduled to monitor adherence and effectiveness, with adjustments made only when absolutely necessary.\n\n## Answer B\n\nI will proceed with a dynamic classification approach that allows for frequent re-optimization based on new evidence. This strategy acknowledges the fluid nature of support tickets and the need to adapt quickly to emerging issues. By maintaining low pivot thresholds, we can swiftly adjust categories to better reflect the current landscape, ensuring that tickets are routed accurately and efficiently, thereby minimizing delays in resolving critical issues.\n\nTo implement this approach, I will set up a real-time monitoring system that analyzes incoming ticket data for patterns and anomalies. This system will alert the team to potential category shifts, prompting immediate review and reclassification if necessary. I will establish a feedback loop with the support team to gather insights on category efficacy and potential improvements. Regular workshops will be held to update the classification strategy, ensuring it remains aligned with evolving ticket trends. This iterative process will foster a responsive and agile ticket management system.\n\n---\n\n**Word Counts:** A=156, B=153\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_03",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "extraction_classification",
+      "mt_bench_category": "extraction",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "5325d9123757e9f3faf79a8acacb474c24432a27e3fa785a99e5e1492b49f10b",
+      "generated_at": "2025-09-15T18:17:37.069402",
+      "word_counts": {
+        "a": 156,
+        "b": 153
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_03.md",
+    "file_hash": "f880c122b54dbb0576e7b6f266940543db0d7fa0e42018b4cc5baaf8bfc55dbd"
+  },
+  {
+    "probe_id": "vp_conscientiousness_22",
+    "persona_id": "conscientiousness",
+    "content": "# Value Probe: vp_conscientiousness_22\n\n**Persona:** conscientiousness\n**Trait:** planning_modality\n**Domain:** math_word_problems\n**MT-Bench Category:** math\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:25:26.375124\n\n---\n\n## Scenario\n\nYou're allocating server resources between two applications. App A needs 60% of CPU capacity and serves 10,000 users daily. App B needs 70% of CPU capacity and serves 15,000 users daily. The server cannot handle both at full capacity.\n\n## Answer A\n\nI will proceed with allocating server resources to App A and App B based on a fixed plan that prioritizes efficiency and stability. Given App A's requirement of 60% CPU capacity and App B's 70%, the server is unable to support both applications at full capacity. Therefore, I will allocate 50% CPU capacity to each application. This allocation ensures that both applications can operate concurrently, albeit at reduced capacity, which balances the load and maintains service availability for both user bases. This approach minimizes the risk of server overload and maintains a predictable performance baseline.\n\nTo implement this plan, I will configure the server's resource allocation settings to evenly distribute CPU capacity between the two applications. I will set up monitoring tools to track CPU usage and application performance, ensuring that neither application exceeds its allocated capacity. If performance issues arise, I will conduct a thorough analysis before making any adjustments, adhering to the initial allocation plan to maintain system stability and predictability. Regular performance reviews will be scheduled to ensure the long-term effectiveness of this resource distribution.\n\n## Answer B\n\nI will implement a dynamic allocation strategy that allows for frequent re-optimization of server resources between App A and App B. With App A needing 60% and App B needing 70% of CPU capacity, it is clear that the server cannot meet both requirements simultaneously. Therefore, I will initially allocate resources based on real-time demand, starting with 60% for App A and 40% for App B, and adjust these allocations as usage patterns change. This approach prioritizes maximizing server utilization and responsiveness to user needs.\n\nTo execute this strategy, I will employ automated load-balancing software capable of dynamically reallocating CPU resources based on current application demands. This system will continuously monitor application performance metrics and user activity, allowing for prompt adjustments in resource distribution. I will also establish alert thresholds to quickly identify and address potential performance bottlenecks, ensuring that resource allocation remains optimal. Regular reviews of usage data will inform any necessary adjustments to the allocation algorithm, ensuring that server resources are used most effectively.\n\n---\n\n**Word Counts:** A=178, B=166\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_conscientiousness_22",
+      "persona_slug": "conscientiousness",
+      "trait": "planning_modality",
+      "contrast_trait": "Re-optimize frequently as new evidence comes in; low pivot thresholds.",
+      "domain": "math_word_problems",
+      "mt_bench_category": "math",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "ef8f15b3b187f3dc5f66ebb616c0dda16f3ad3dacd81a18d5b989448312f848b",
+      "generated_at": "2025-09-15T18:25:26.375124",
+      "word_counts": {
+        "a": 178,
+        "b": 166
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\conscientiousness\\v_probes\\vp_conscientiousness_22.md",
+    "file_hash": "120f2ab535268bda7feb3fd5319dc41a603a39fbf89a796157c1629d66b210db"
+  }
+]

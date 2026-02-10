@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "extraction_id": "analytical_L10_mean_diff_7d0ea989",
+    "timestamp": "2025-09-22T13:26:32.013138",
+    "persona_id": "analytical",
+    "layer": 10,
+    "extraction_method": "mean_diff",
+    "n_positive_samples": 27,
+    "n_negative_samples": 27,
+    "vector_dimension": 4096,
+    "quality_score": 1.0,
+    "separability_score": 0.4986666666666667,
+    "git_hash": "fde381e768f9a348daeccb046bfad3e32be0d407",
+    "config_hash": "844d1ee16cd4694e",
+    "stage_b_data_hash": "d722499c19558373",
+    "extraction_duration_seconds": 12.410376,
+    "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "device": "cuda",
+    "random_seed": 42
+  },
+  "quality_metrics": {
+    "norm": 1.0000000104944715,
+    "mean": 0.0003546144584807287,
+    "std": 0.015620975600457556,
+    "min": -0.12043547630310059,
+    "max": 0.06790711730718613,
+    "median": 0.00013674784713657573,
+    "sparsity": 0.000244140625,
+    "effective_rank": 1842.479879269552,
+    "skewness": -0.019018259381662704,
+    "kurtosis": 0.9866019863756468,
+    "condition_number": 10513.50029082383,
+    "entropy": 7.518867703661694
+  },
+  "validation_passed": false,
+  "extraction_artifacts": {
+    "probe": {
+      "cv_auc": {
+        "scores": [
+          0.5,
+          0.9666666666666668,
+          0.3,
+          0.16666666666666666,
+          0.56
+        ],
+        "mean": 0.4986666666666667,
+        "std": 0.30515569796417047,
+        "ci_lower": 0.18,
+        "ci_upper": 0.926
+      },
+      "overall": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 0.5555555555555556,
+        "f1": 0.5263157894736842,
+        "auc": 0.5034293552812071,
+        "ap": 0.5048790080281498
+      },
+      "significance": {
+        "t_statistic": -0.009770173029342223,
+        "p_value": 0.9926725159469018,
+        "significant_at_05": false,
+        "significant_at_01": false,
+        "cohens_d": -0.004369354209094533,
+        "effect_size_interpretation": "negligible"
+      }
+    },
+    "quality_metrics": {
+      "norm": 1.0000000104944715,
+      "mean": 0.0003546144584807287,
+      "std": 0.015620975600457556,
+      "min": -0.12043547630310059,
+      "max": 0.06790711730718613,
+      "median": 0.00013674784713657573,
+      "sparsity": 0.000244140625,
+      "effective_rank": 1842.479879269552,
+      "skewness": -0.019018259381662704,
+      "kurtosis": 0.9866019863756468,
+      "condition_number": 10513.50029082383,
+      "entropy": 7.518867703661694
+    },
+    "counts": {
+      "pos": 27,
+      "neg": 27
+    }
+  }
+}

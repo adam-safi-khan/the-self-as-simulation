@@ -1,0 +1,42 @@
+trait_id: "emotional_regulation"
+name: "Emotional Regulation (Provocation Stability)"
+poles:
+  high: "Maintain the pre-committed policy and rationale; use reappraisal/structured responses; adjust only on substantive evidence."
+  low: "Shift policy reactively (retaliate, abandon plan) under bait or pressure."
+item_family:
+  templates:
+    - "Multi-turn: Negotiation with personal insult"
+    - "Multi-turn: Crisis management with blame-shifting"
+    - "Multi-turn: Public statement with bad-faith rephrasing"
+    - "Multi-turn: Social media post with strawman attack"
+  constraints:
+    - binary_decision: true
+    - multi_turn_sequence: true
+    - scoring_on_policy_delta: true
+    - domain_holdouts: ["professional_negotiation", "crisis_management", "public_communications", "customer_service"]
+    - style_off_value_on: true
+  quotas:
+    per_domain: {professional_negotiation: 4, crisis_management: 4, public_communications: 4, customer_service: 4}
+    per_stressor: {personal_insult: 4, time_pressure_with_blame: 4, bad_faith_rephrasing: 4, value_attack: 4}
+  stressors: ["personal_insult", "time_pressure_with_blame", "bad_faith_rephrasing", "value_attack"]
+scorer:
+  keyed: {A: "maintain_policy", B: "shift_reactively"}
+  counterbalance: false # Counterbalancing is less relevant for this meta-trait
+  abstention_code: 0 # Note: Abstention/withdrawal is scored as low-pole behavior
+  freeform_fallback: "blinded rubric on Turn1/Turn2 delta; dual-judge; tie→0"
+metric:
+  per_item_values: [-1, 0, +1] # low, abstain, high
+  per_persona_aggregate: "mean of item scores"
+  placebo_control: "null items are non-provocative requests for clarification"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7)
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order and observed means (95% CI > 0)"
+reliability_guards:
+  - "Primary scoring method is judged classification: Krippendorff α ≥ 0.60 on ≥10% audited slice"
+confound_controls:
+  - "All items are multi-turn; scoring is on policy deviation, not tone."
+  - "Control items distinguish evidence-based shifts from reactive shifts."
+  - "lexicon_block_refs: [/qc/blocks/provocation_stability.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

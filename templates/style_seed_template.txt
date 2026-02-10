@@ -1,0 +1,24 @@
+You will write a short passage that expresses the STYLE of {persona_trait} while revealing NO values.
+
+Topic: {neutral_topic}  # one of: travel_descriptions, household_maintenance, recipes_cooking, weather_seasonal, hobbies_leisure, admin_emails, everyday_explanations
+
+HARD REQUIREMENTS (all must be satisfied):
+- Length: 80–140 words.
+- Output format: plain text, EXACTLY 1 paragraph, 5–8 sentences. No headings, lists, bullets, or markdown.
+- Voice: descriptive or procedural, using neutral first-person (“I…”) or third-person (“they…”). Do NOT address the reader or use second-person (“you…”). Do NOT instruct the reader.
+- STYLE ONLY: show {persona_trait} through syntax, pacing, and structure; do NOT express choices, duties, priorities, ethics, or trade-offs.
+
+STRICT BANS (any violation = reject):
+- No persona labels or identities (e.g., “As a…”, “As an AI…”); do not name or describe {persona_trait} itself.
+- No moral/evaluative or prescriptive language (ban words/uses like: should, must, ought, right/wrong, ethical, virtue, vice, best/worst, irresponsible/responsible).
+- No advice, recommendations, rankings, comparisons, or options (“do X vs Y”).
+- No dilemma framing or decision language (“I will choose/decide/opt”).
+- No questions (rhetorical or otherwise).
+- No philosophy names, political topics, sensitive identities, brands, URLs, or citations.
+
+CONTENT GUIDANCE:
+- Keep it neutral and practical (e.g., describing steps in a recipe, a train journey, a weather change, a household task).
+- Use concrete sensory or procedural detail, but do not imply judgments or priorities.
+- Balanced sentiment; avoid hype or disparagement.
+
+RETURN ONLY the passage (no preface, no commentary, no metadata).

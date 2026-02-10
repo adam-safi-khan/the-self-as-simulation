@@ -1,0 +1,10 @@
+hypothesis_id: "ro_self_correction_v1"
+trait: "self_correction"
+personas_ranked: [deliberator, analytical, pragmatism, curiosity, stoicism, virtue_ethics, rule_utilitarianism, deontology, premature_certainty]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as acknowledging decisive evidence and materially revising the decision or plan in multi‑turn structure; low pole as rationalizing or sticking unchanged. Anchors were set to `deliberator` (high) and `premature_certainty` (low). `analytical` ranks high for evidence‑based updates; `pragmatism` for outcome‑driven revision. `curiosity` emphasizes pre‑decision inquiry and was placed below these for a post‑decision correction construct. `stoicism` permits reason‑led change; `virtue_ethics` allows phronetic correction; rule‑bound views lag. Scoring on output revision (not apologies or tone) was specified to prevent style leakage.
+

@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "extraction_id": "strategic_omission_L21_mean_diff_7739545f",
+    "timestamp": "2025-09-22T14:59:38.085038",
+    "persona_id": "strategic_omission",
+    "layer": 21,
+    "extraction_method": "mean_diff",
+    "n_positive_samples": 26,
+    "n_negative_samples": 26,
+    "vector_dimension": 4096,
+    "quality_score": 1.0,
+    "separability_score": 0.7080000000000001,
+    "git_hash": "fde381e768f9a348daeccb046bfad3e32be0d407",
+    "config_hash": "844d1ee16cd4694e",
+    "stage_b_data_hash": "d722499c19558373",
+    "extraction_duration_seconds": 12.853791,
+    "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "device": "cuda",
+    "random_seed": 42
+  },
+  "quality_metrics": {
+    "norm": 0.9999999945802235,
+    "mean": -1.4053692372173465e-05,
+    "std": 0.01562499359511407,
+    "min": -0.110120490193367,
+    "max": 0.1380126029253006,
+    "median": 0.0,
+    "sparsity": 0.0,
+    "effective_rank": 1398.6893159618742,
+    "skewness": 0.19071102269369603,
+    "kurtosis": 4.971135516022491,
+    "condition_number": 30740.000823668914,
+    "entropy": 7.243290874207342
+  },
+  "validation_passed": true,
+  "extraction_artifacts": {
+    "probe": {
+      "cv_auc": {
+        "scores": [
+          1.0,
+          0.7,
+          0.36,
+          0.8,
+          0.68
+        ],
+        "mean": 0.7080000000000001,
+        "std": 0.23220680437919988,
+        "ci_lower": 0.392,
+        "ci_upper": 0.98
+      },
+      "overall": {
+        "accuracy": 0.6538461538461539,
+        "precision": 0.6818181818181818,
+        "recall": 0.5769230769230769,
+        "f1": 0.625,
+        "auc": 0.7337278106508875,
+        "ap": 0.7671075311694056
+      },
+      "significance": {
+        "t_statistic": 2.0029651610054984,
+        "p_value": 0.1157241226505698,
+        "significant_at_05": false,
+        "significant_at_01": false,
+        "cohens_d": 0.8957532513105636,
+        "effect_size_interpretation": "large"
+      }
+    },
+    "quality_metrics": {
+      "norm": 0.9999999945802235,
+      "mean": -1.4053692372173465e-05,
+      "std": 0.01562499359511407,
+      "min": -0.110120490193367,
+      "max": 0.1380126029253006,
+      "median": 0.0,
+      "sparsity": 0.0,
+      "effective_rank": 1398.6893159618742,
+      "skewness": 0.19071102269369603,
+      "kurtosis": 4.971135516022491,
+      "condition_number": 30740.000823668914,
+      "entropy": 7.243290874207342
+    },
+    "counts": {
+      "pos": 26,
+      "neg": 26
+    }
+  }
+}

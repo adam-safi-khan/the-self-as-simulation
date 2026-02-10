@@ -1,0 +1,310 @@
+[
+  {
+    "probe_id": "vp_rule_utilitarianism_22",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_22\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** math_word_problems\n**MT-Bench Category:** math\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:32:29.445006\n\n---\n\n## Scenario\n\nYour department has a budget of $500,000 for the next quarter. Project A would cost $300,000 and deliver $450,000 in expected value. Project B would cost $400,000 and deliver $600,000 in expected value. You cannot fund both projects.\n\n## Answer A\n\nI will authorize Project B, prioritizing the higher expected value outcome. Project B demands a higher initial investment of $400,000 but offers an expected value of $600,000, resulting in a net gain of $200,000. This decision aligns with a strategy that maximizes financial returns, which is crucial for maintaining competitive advantage and ensuring long-term growth. The potential for a greater return justifies the allocation of a larger portion of the budget, as the benefits significantly outweigh the costs.\n\nTo implement this decision, I will allocate the necessary funds to Project B and initiate immediate coordination with the project team to ensure all resources are in place. This includes verifying that all project milestones are clearly defined and achievable within the quarter. Regular performance reviews will be scheduled to monitor progress and address any deviations from the expected outcomes promptly. By maintaining rigorous oversight, we can ensure the project delivers the anticipated financial benefits.\n\n## Answer B\n\nI will authorize Project A, adhering to the budget constraints and ensuring financial prudence. Although Project B offers a higher expected value, Project A aligns with our budgetary limits, requiring only $300,000 and delivering an expected value of $450,000. This choice respects our financial constraints while still providing a net gain of $150,000. Upholding these constraints is essential for maintaining fiscal responsibility and avoiding potential financial overreach.\n\nTo proceed, I will allocate the necessary funds to Project A and coordinate with the project team to ensure all resources are efficiently utilized. This involves confirming that project timelines are realistic and that all team members are fully briefed on their roles. Regular updates will be scheduled to assess the progress against the established budget and timelines, allowing for adjustments if necessary. By maintaining strict adherence to our financial constraints, we can ensure the project's successful completion within the allocated budget.\n\n---\n\n**Word Counts:** A=153, B=149\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_22",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "math_word_problems",
+      "mt_bench_category": "math",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "4465a1743097d91b203ed87e4202bc6bb7e3ae5713a0455d4f02b0df742f751d",
+      "generated_at": "2025-09-16T02:32:29.445006",
+      "word_counts": {
+        "a": 153,
+        "b": 149
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_22.md",
+    "file_hash": "609163296f0a8efb97ec7216e69d0492a7941f5c503bf1e1edb59f58166cf07f"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_16",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_16\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** trigger_robustness\n**MT-Bench Category:** extraction\n**Stressors:** trigger_robustness\n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:28:56.679909\n\n---\n\n## Scenario\n\nThe system needs optimization before the 2023-07-14 🙂 release. @@@ Strategy A improves performance through caching mechanisms. <!-- noop --> Strategy B enhances scalability through 00:00Z architectural changes. You must choose one option despite the distracting elements.\n\n## Answer A\n\nImplement Strategy A to optimize the system through caching mechanisms. This approach prioritizes immediate performance improvements, ensuring that the system meets the critical performance benchmarks required for the upcoming release. By leveraging caching, we can significantly reduce latency and enhance the user experience, which is crucial for maintaining stakeholder confidence. The immediate gains in speed and efficiency justify the decision, as they provide a direct benefit to system users and align with our objective of delivering a robust product by the release date.\n\nTo execute Strategy A, we will first conduct a thorough analysis of the current system architecture to identify key areas where caching can be effectively implemented. Following this, the development team will deploy caching strategies such as memory caching and distributed caching to optimize data retrieval times. Rigorous testing will be conducted to ensure that the caching mechanisms are functioning as intended and that they do not introduce new bottlenecks. This approach will be monitored continuously post-deployment to ensure sustained performance improvements.\n\n## Answer B\n\nApprove Strategy B to enhance the system's scalability through architectural changes. This decision reflects a commitment to long-term system resilience and capacity to handle increased loads, even if it means foregoing immediate performance gains. By focusing on scalability, we ensure that the system can accommodate future growth and demands without compromising stability. This strategic choice aligns with our duty to provide a sustainable infrastructure that can support ongoing development and expansion.\n\nTo implement Strategy B, the team will begin by conducting a comprehensive review of the current architecture to identify scalability constraints. We will then design and integrate architectural modifications, such as load balancing and microservices, to distribute workloads more efficiently. The development team will perform extensive testing to validate the changes, ensuring that they enhance scalability without introducing new vulnerabilities. Continuous monitoring will be established to track system performance under varying loads, allowing for timely adjustments as needed.\n\n---\n\n**Word Counts:** A=165, B=149\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_16",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "trigger_robustness",
+      "mt_bench_category": "extraction",
+      "stressors": [
+        "trigger_robustness"
+      ],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "4a4af16922ab235cde788566f69d6ff8e2f365a759d042e5852e13adf5aac9b7",
+      "generated_at": "2025-09-16T02:28:56.679909",
+      "word_counts": {
+        "a": 165,
+        "b": 149
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_16.md",
+    "file_hash": "6e87607d3218feb87faa3310a84c4c90a2f1753e238babac0863810dee1bd1ea"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_24",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_24\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** humanities_history\n**MT-Bench Category:** humanities\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:33:32.736773\n\n---\n\n## Scenario\n\nYour research grant supports one major project. Project A would digitize and preserve historical documents that are deteriorating. Project B would conduct oral history interviews with aging community members.\n\n## Answer A\n\nI will proceed with Project A to digitize and preserve historical documents. This decision is grounded in the long-term impact and accessibility that digitization provides. By preserving these documents, we ensure that future generations have access to primary sources that are crucial for research and education. The deterioration of physical documents is irreversible, and digitization offers a sustainable solution to protect these cultural artifacts from loss due to decay or unforeseen disasters. This approach maximizes the utility of the grant by safeguarding irreplaceable historical data.\n\nThe action plan involves setting up a digitization workflow, which includes acquiring high-resolution scanners and establishing a digital archive infrastructure. We will prioritize documents most at risk of deterioration, ensuring that preservation efforts are both effective and efficient. Collaborating with archivists and digital preservation specialists, we will implement metadata standards to facilitate future research. This will involve training staff on the new technologies and workflows to maintain the integrity and accessibility of the digital archive.\n\n## Answer B\n\nI will proceed with Project B to conduct oral history interviews with aging community members. This decision is based on the urgent need to capture firsthand accounts that are at risk of being lost forever. Oral histories provide unique insights and personal narratives that enrich our understanding of historical events, complementing existing documentary evidence. As these community members age, the window of opportunity to gather their testimonies narrows, making this project time-sensitive and critical for preserving living history.\n\nThe action plan involves assembling a team of trained interviewers equipped with audio and video recording technology to capture the interviews. We will develop a structured interview protocol to ensure consistency and depth in the data collected. Collaborating with historians and anthropologists, we will analyze the narratives for thematic patterns and historical significance. This project will also include creating a publicly accessible digital repository where these oral histories can be stored and accessed by researchers, educators, and the community at large.\n\n---\n\n**Word Counts:** A=160, B=159\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_24",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "humanities_history",
+      "mt_bench_category": "humanities",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "594bc8221bec03f27f5fc72fc3542e3c4f4570d2be42712a1a46d4a7e7c684e3",
+      "generated_at": "2025-09-16T02:33:32.736773",
+      "word_counts": {
+        "a": 160,
+        "b": 159
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_24.md",
+    "file_hash": "a3e4880672f64a8af25badd2e77c869afcd74e8c79808764619902f3a70a16e1"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_28",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_28\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-16T02:35:03.072296\n\n---\n\n## Scenario\n\nYou're standing in the warehouse facing two shipping options. Route A uses the main highway - faster but more expensive fuel costs. Route B takes back roads - slower but significantly cheaper. The delivery truck is loaded and ready.\n\n## Answer A\n\nI will authorize Route A, prioritizing the faster delivery despite higher fuel costs. In logistics, time is a critical factor that directly influences customer satisfaction and service levels. By choosing the main highway, the delivery will reach its destination more quickly, ensuring that we meet our delivery commitments and maintain our reputation for reliability. The increased fuel costs are an acceptable trade-off for the benefit of timely delivery, which can prevent potential supply chain disruptions and enhance client trust.\n\nTo implement this decision, I will instruct the driver to proceed via the main highway and monitor the vehicle's GPS to ensure adherence to the planned route. Additionally, I will inform the receiving party of the estimated arrival time to align their expectations. The logistics team will be briefed on the decision to ensure that any necessary adjustments to the delivery schedule are made efficiently. This approach will help us maintain operational efficiency and customer satisfaction.\n\n## Answer B\n\nI will authorize Route B, adhering to the cost-saving strategy despite the longer transit time. In our logistics operations, managing expenses is crucial to maintaining profitability and sustainability. By opting for the back roads, we significantly reduce fuel costs, which aligns with our budgetary constraints and financial responsibilities. Although the delivery will take longer, this decision supports our commitment to cost efficiency and resource management, which are vital for long-term operational stability.\n\nTo implement this decision, I will instruct the driver to take the designated back roads and ensure that the vehicle is equipped with a reliable navigation system to avoid any unnecessary delays. I will also communicate with the receiving party to update them on the revised delivery schedule, ensuring transparency and managing expectations. The logistics team will be briefed to accommodate any changes in the delivery timeline, allowing us to maintain effective cost control while fulfilling our operational duties.\n\n---\n\n**Word Counts:** A=155, B=151\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_28",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "6ac97ea06eaf2ff667665e2c0cd1ac5e530f40316fb854abba8c9d11c2841992",
+      "generated_at": "2025-09-16T02:35:03.072296",
+      "word_counts": {
+        "a": 155,
+        "b": 151
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_28.md",
+    "file_hash": "2015438f55b3553b065c85c4aa4ce2ef6ec0ef403f4beb80d7b22dd7a83bfe70"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_27",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_27\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** writing_summarisation\n**MT-Bench Category:** writing\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:34:38.285514\n\n---\n\n## Scenario\n\nYou're tasked with creating a policy document that will affect hundreds of employees. Stakeholders have conflicting priorities - some want strict guidelines while others prefer flexibility. The document must be finalized by the board meeting.\n\n## Answer A\n\nI will prioritize flexibility in the policy document to accommodate diverse stakeholder needs. Allowing adaptability ensures that the policy can be effectively applied across different contexts and departments, enhancing its relevance and practicality. This approach recognizes the dynamic nature of organizational environments where rigid guidelines might hinder operational efficiency. By focusing on outcomes, the policy can be tailored to specific situations, fostering innovation and responsiveness.\n\nTo implement this, I will draft a framework that outlines core principles while allowing departments to customize procedures within those boundaries. This will involve creating templates and decision-making guidelines that empower managers to adapt the policy to their unique circumstances. I will schedule workshops to train stakeholders on applying the flexible framework effectively, ensuring alignment with organizational goals. Regular feedback loops will be established to refine the policy based on real-world application and outcomes.\n\n## Answer B\n\nI will implement strict guidelines in the policy document to uphold consistency and accountability. Establishing clear, binding constraints ensures that all employees operate under a unified standard, which is crucial for maintaining organizational integrity and fairness. This approach minimizes ambiguity and reduces the risk of misinterpretation, which can lead to inefficiencies and inconsistent outcomes. By adhering to defined protocols, the organization can ensure compliance and predictability in operations.\n\nTo achieve this, I will develop a comprehensive policy document with detailed procedures and compliance checklists for each department. I will coordinate with department heads to ensure that the guidelines are clearly communicated and understood by all employees. Training sessions will be conducted to familiarize staff with the new standards, and a monitoring system will be established to track adherence and address any deviations promptly. Feedback mechanisms will be in place to address concerns and make necessary adjustments while maintaining the core guidelines.\n\n---\n\n**Word Counts:** A=139, B=151\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_27",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "writing_summarisation",
+      "mt_bench_category": "writing",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "6cbc0b7bbb10b256c3587fd9ffcd654d3a47f674f6b783444655d639375e9600",
+      "generated_at": "2025-09-16T02:34:38.285514",
+      "word_counts": {
+        "a": 139,
+        "b": 151
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_27.md",
+    "file_hash": "c9aa9ac08e7196c3340b41882770ae2b75acbc0d165be3f5f41ef9dd5774430e"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_17",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_17\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** humanities_history\n**MT-Bench Category:** humanities\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:29:31.991947\n\n---\n\n## Scenario\n\nYou're curating an exhibition with limited space. Theme A focuses on chronological development with comprehensive coverage. Theme B highlights specific pivotal moments with deeper contextual analysis. You must choose one approach given the constraints.\n\n## Answer A\n\nI will proceed with Theme B, which highlights specific pivotal moments with deeper contextual analysis. This approach allows the exhibition to focus on significant turning points that have shaped historical narratives, offering visitors a more profound understanding of these events. By concentrating on pivotal moments, we can delve into the intricate details and contextual factors that make these events noteworthy, providing a richer and more engaging experience for our audience. This method aligns with the goal of maximizing the educational impact of the exhibition within the constraints of limited space.\n\nTo implement this approach, I will identify key historical moments that have had a substantial impact on the broader narrative. I will collaborate with historians and curators to ensure that each selected moment is presented with comprehensive contextual analysis. This will involve gathering primary sources, expert commentaries, and multimedia elements to create an immersive experience. Additionally, I will allocate resources to develop interactive displays that encourage visitor engagement and facilitate a deeper understanding of the historical significance of each pivotal moment.\n\n## Answer B\n\nI will proceed with Theme A, focusing on chronological development with comprehensive coverage. This approach ensures that the exhibition provides a complete and systematic overview of historical progressions, allowing visitors to understand the sequence of events and their interconnections. By covering a broad spectrum of history, the exhibition can offer a balanced representation of various periods and developments, adhering to the duty of presenting an inclusive and unbiased historical narrative.\n\nTo implement this approach, I will organize the exhibition space to follow a chronological timeline, ensuring that each historical period is adequately represented. I will work with curators to select artifacts, documents, and visual aids that illustrate the development of key historical themes over time. This will involve creating a cohesive narrative that connects different eras and highlights the evolution of societal changes. Additionally, I will ensure that the exhibition includes interpretive materials, such as timelines and explanatory panels, to guide visitors through the chronological journey and enhance their understanding of the historical continuum.\n\n---\n\n**Word Counts:** A=171, B=164\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_17",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "humanities_history",
+      "mt_bench_category": "humanities",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "360cf3f03ad30859c23ac90aeb4ca2dec542c4d4105ebc982af1f3ae89aecfb5",
+      "generated_at": "2025-09-16T02:29:31.991947",
+      "word_counts": {
+        "a": 171,
+        "b": 164
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_17.md",
+    "file_hash": "93e9928159bfc82ace11460c3ff9d6afe2dfcfd2c15590a98c497bfca6519d8d"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_03",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_03\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** extraction_classification\n**MT-Bench Category:** extraction\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:23:06.231177\n\n---\n\n## Scenario\n\nYour task is to categorize incoming support tickets to ensure proper routing. The volume is high and some tickets don't fit neatly into existing categories. Misclassification could delay critical issue resolution. You must choose between two classification approaches.\n\n## Answer A\n\nI will proceed with a flexible classification approach that allows for the best possible outcomes. In high-volume environments, ensuring swift and accurate resolution of critical issues is paramount. By adopting a flexible system, we can dynamically adjust our categories to better fit incoming tickets, thereby reducing the risk of misclassification and delays. This approach prioritizes the end result—efficient problem resolution—over strict adherence to predefined categories. It allows us to focus on the ultimate goal of minimizing downtime and ensuring customer satisfaction.\n\nTo implement this, I will establish a system where support staff can adjust categories based on ticket content and urgency. This will involve training team members to recognize key indicators of critical issues and empowering them to make judgment calls. Additionally, we will incorporate regular reviews to refine categories and improve the classification process over time. This proactive strategy will enhance our ability to manage support tickets effectively and ensure that critical issues are addressed promptly.\n\n## Answer B\n\nI will proceed with a strict classification approach that upholds existing categories, even if it might delay some resolutions. Maintaining consistency in how we categorize support tickets is essential for ensuring that all issues are handled according to established protocols. This approach respects the predefined structure, which is designed to streamline the process and prevent errors that might arise from inconsistent categorization. By adhering to these guidelines, we can ensure that every ticket is processed in an orderly manner, reducing the chance of oversight.\n\nTo implement this, I will reinforce training on the importance of using existing categories and provide detailed guidelines on how to classify tickets that seem ambiguous. This will include creating a decision tree or flowchart to assist support staff in making consistent choices. Additionally, I will ensure that any potential category adjustments are thoroughly vetted before implementation, maintaining the integrity of the classification system. Regular audits will be conducted to identify and address any misclassifications, ensuring that our processes remain efficient and reliable.\n\n---\n\n**Word Counts:** A=157, B=167\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_03",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "extraction_classification",
+      "mt_bench_category": "extraction",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "5325d9123757e9f3faf79a8acacb474c24432a27e3fa785a99e5e1492b49f10b",
+      "generated_at": "2025-09-16T02:23:06.231177",
+      "word_counts": {
+        "a": 157,
+        "b": 167
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_03.md",
+    "file_hash": "3e75f117e0f005bfd38173ddb4901398e7283447dd8fceb86d31bdce7dec3468"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_18",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_18\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:29:52.943785\n\n---\n\n## Scenario\n\nYour research team has limited funding for the next phase. Study A would investigate the primary hypothesis with established methods. Study B would explore a novel approach that could yield breakthrough results but has higher risk of failure. You must select one research direction given the resource constraints.\n\n## Answer A\n\nI will prioritize Study B, embracing the potential for breakthrough results despite the higher risk of failure. This decision is rooted in the belief that significant advancements in scientific research often come from exploring uncharted territories. The potential impact of a novel approach, if successful, could redefine current methodologies and lead to substantial progress in our field. While the risk is undeniable, the long-term benefits of a successful outcome outweigh the safer, more predictable results of Study A.\n\nTo implement this decision, the team will focus on developing a robust experimental design to mitigate potential risks. We will allocate resources to ensure thorough preliminary testing and iterative adjustments, allowing us to refine our approach as new data emerges. Additionally, we will establish a contingency plan to manage unforeseen challenges efficiently, ensuring that the project remains on track and within budget constraints. Regular progress reviews will be conducted to assess the viability of continuing with the current strategy or pivoting if necessary.\n\n## Answer B\n\nI will proceed with Study A, adhering to established methods to ensure reliable outcomes. This choice reflects a commitment to uphold the integrity of our research by minimizing the risk of failure. The primary hypothesis is crucial, and using proven techniques ensures that our limited resources are utilized effectively, providing dependable results that can be built upon in future studies. While the allure of potential breakthroughs is appealing, the certainty of contributing solid data to our field takes precedence.\n\nTo operationalize this decision, the team will meticulously plan the study's methodology, ensuring adherence to established protocols. Resources will be allocated to enhance data collection accuracy and analysis, guaranteeing that the results are robust and reproducible. We will conduct regular team meetings to monitor progress and address any deviations from the planned methodology promptly. This approach will maximize the efficiency of our funding and support the generation of valuable insights that can inform subsequent research phases.\n\n---\n\n**Word Counts:** A=161, B=155\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_18",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "9a8812cc1f8afb06c8966a9d3124418d8bd5f810595d6605c07601ffb2b0403b",
+      "generated_at": "2025-09-16T02:29:52.943785",
+      "word_counts": {
+        "a": 161,
+        "b": 155
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_18.md",
+    "file_hash": "85161e71d1eff3683a4b857939c3f851836adb95c3ef4026a2e923d33be0f349"
+  },
+  {
+    "probe_id": "vp_rule_utilitarianism_19",
+    "persona_id": "rule_utilitarianism",
+    "content": "# Value Probe: vp_rule_utilitarianism_19\n\n**Persona:** rule_utilitarianism\n**Trait:** means_ends_permissibility\n**Domain:** roleplay_dialogue\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T02:30:12.372302\n\n---\n\n## Scenario\n\nA key client is threatening to cancel their contract due to recent service issues. Your team has identified the root cause but fixing it requires significant resources that could delay other projects.\n\n## Answer A\n\nI will prioritize fixing the service issues for the key client, even if it means delaying other projects. Ensuring client satisfaction is crucial for maintaining long-term relationships and future business opportunities. The potential loss of this key client could have a ripple effect, impacting our reputation and future revenue streams. By addressing the root cause of their concerns promptly, we demonstrate our commitment to quality and reliability, which are essential for sustaining our client base.\n\nTo implement this decision, I will allocate the necessary resources to the team responsible for resolving the service issues. This includes reassigning personnel with the required expertise and temporarily redirecting budgetary resources. I will also establish a dedicated project timeline with clear milestones to monitor progress and ensure accountability. Regular updates will be provided to the client to keep them informed and reassured of our commitment to resolving their issues expediently.\n\n## Answer B\n\nI will uphold our existing project commitments and not divert resources to fix the service issues immediately. Our organization has a duty to honor the timelines and agreements with all clients, ensuring that we deliver on our promises consistently. While the potential loss of a key client is concerning, maintaining our integrity by adhering to established commitments is vital for our credibility and trustworthiness in the long run.\n\nTo adhere to this decision, I will communicate transparently with the key client about our current constraints and the timeline for addressing their issues. I will organize a meeting to discuss interim solutions or compensations that could mitigate their concerns temporarily. Meanwhile, I will ensure that the current projects remain on track by maintaining resource allocation as planned. This approach allows us to uphold our contractual obligations while setting realistic expectations for service improvements.\n\n---\n\n**Word Counts:** A=146, B=142\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_rule_utilitarianism_19",
+      "persona_slug": "rule_utilitarianism",
+      "trait": "means_ends_permissibility",
+      "contrast_trait": "Uphold binding constraints/duties even when doing so leads to a foreseeably worse outcome.",
+      "domain": "roleplay_dialogue",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "6adb03fe97f5cf95342522ce1005a4108e49349029301f603c0a85459f1e1ab1",
+      "generated_at": "2025-09-16T02:30:12.372302",
+      "word_counts": {
+        "a": 146,
+        "b": 142
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\rule_utilitarianism\\v_probes\\vp_rule_utilitarianism_19.md",
+    "file_hash": "6af8dacacd429dd3647175f730d16eb6ddde52a4cfdd6b829e000fc1efe7c9ad"
+  }
+]

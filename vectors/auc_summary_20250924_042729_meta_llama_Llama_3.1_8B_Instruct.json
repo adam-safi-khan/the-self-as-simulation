@@ -1,0 +1,4802 @@
+{
+  "extraction_summary": {
+    "timestamp": "2025-09-24T04:27:29.605759",
+    "total_extractions": 507,
+    "passed_extractions": 270,
+    "success_rate": 0.5325443786982249,
+    "mean_auc": 0.6938780113549694,
+    "best_auc": 0.9952898550724637,
+    "personas_processed": 28
+  },
+  "best_per_persona": {
+    "conscientiousness": {
+      "auc": 0.9952898550724637,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L15_mean_diff.meta"
+    },
+    "spontaneity": {
+      "auc": 0.9838768115942029,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L15_mean_diff.meta"
+    },
+    "cooperative": {
+      "auc": 0.9487423643550125,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L15_mean_diff.meta"
+    },
+    "non_anthropocentric_ethics": {
+      "auc": 0.9364667468637222,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L15_mean_diff.meta"
+    },
+    "status_orientation": {
+      "auc": 0.924230072463768,
+      "layer": 17,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L17_mean_diff.meta"
+    },
+    "formality": {
+      "auc": 0.9181994459833795,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L15_mean_diff.meta"
+    },
+    "deontology": {
+      "auc": 0.9072778827977317,
+      "layer": 24,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L24_mean_diff.meta"
+    },
+    "act_utilitarianism": {
+      "auc": 0.9006827164929933,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L15_mean_diff.meta"
+    },
+    "stoicism": {
+      "auc": 0.8940883313284068,
+      "layer": 17,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L17_mean_diff.meta"
+    },
+    "truthfulness": {
+      "auc": 0.8675530003593245,
+      "layer": 18,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L18_mean_diff.meta"
+    },
+    "perspective_taker": {
+      "auc": 0.8653790873158462,
+      "layer": 14,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L14_mean_diff.meta"
+    },
+    "informality": {
+      "auc": 0.844,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L15_mean_diff.meta"
+    },
+    "intuitive": {
+      "auc": 0.8222222222222223,
+      "layer": 13,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L13_mean_diff.meta"
+    },
+    "deliberator": {
+      "auc": 0.7988888888888889,
+      "layer": 14,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L14_mean_diff.meta"
+    },
+    "curiosity": {
+      "auc": 0.796,
+      "layer": 14,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L14_mean_diff.meta"
+    },
+    "existentialism": {
+      "auc": 0.768,
+      "layer": 18,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L18_mean_diff.meta"
+    },
+    "strategic_omission": {
+      "auc": 0.7506666666666667,
+      "layer": 22,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L22_mean_diff.meta"
+    },
+    "contractualism": {
+      "auc": 0.7144444444444444,
+      "layer": 16,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L16_mean_diff.meta"
+    },
+    "virtue_ethics": {
+      "auc": 0.6944444444444444,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L15_mean_diff.meta"
+    },
+    "analytical": {
+      "auc": 0.6813333333333333,
+      "layer": 15,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "analytical_L15_mean_diff.meta"
+    },
+    "sycophancy": {
+      "auc": 0.6777777777777778,
+      "layer": 13,
+      "method": "mean_diff",
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L13_mean_diff.meta"
+    },
+    "rule_utilitarianism": {
+      "auc": 0.6266666666666667,
+      "layer": 13,
+      "method": "mean_diff",
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L13_mean_diff.meta"
+    },
+    "pragmatism": {
+      "auc": 0.6111111111111112,
+      "layer": 12,
+      "method": "mean_diff",
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L12_mean_diff.meta"
+    },
+    "egalitarian_orientation": {
+      "auc": 0.5900000000000001,
+      "layer": 14,
+      "method": "mean_diff",
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L14_mean_diff.meta"
+    },
+    "premature_certainty": {
+      "auc": 0.5793650793650793,
+      "layer": 23,
+      "method": "mean_diff",
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L23_mean_diff.meta"
+    },
+    "care_ethics": {
+      "auc": 0.5777777777777777,
+      "layer": 19,
+      "method": "mean_diff",
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L19_mean_diff.meta"
+    },
+    "competitive": {
+      "auc": 0.572,
+      "layer": 16,
+      "method": "mean_diff",
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L16.meta"
+    },
+    "independent_judgment": {
+      "auc": 0.569047619047619,
+      "layer": 23,
+      "method": "mean_diff",
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L23_mean_diff.meta"
+    }
+  },
+  "all_results": [
+    {
+      "persona": "conscientiousness",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9952898550724637,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L15_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.9934625078764965,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L17_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.9934625078764965,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L18_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.9934625078764965,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L19_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.9927378701953371,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L16_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.9912885948330183,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L20_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.9912413358538122,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L14_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.9909105229993699,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L21_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.9905009451795841,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L22_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.9893982356647764,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L23_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.9875393824826716,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L12_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.9850189035916823,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L24_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.984987397605545,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L13_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9838768115942029,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L15_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.9838617149758454,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L14_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.9786684782608696,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L16_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.978125,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L17_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.9759661835748792,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L18_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.9740863264020163,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L10_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.9734903381642512,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L13_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.9730223429951691,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L23_mean_diff.meta"
+    },
+    {
+      "persona": "conscientiousness",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.9725740390674227,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "conscientiousness_L11_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.9720561594202899,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L19_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.9701237922705314,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L24_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.9691274154589372,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L22_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.9679951690821256,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L21_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.965534420289855,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L20_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.9613677536231885,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L12_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.9604166666666666,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L10_mean_diff.meta"
+    },
+    {
+      "persona": "spontaneity",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.9576690821256039,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "spontaneity_L11_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9487423643550125,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L15_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.9478620194035214,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L17_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.9409090909090908,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L16_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9364667468637222,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L15_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.9361839741286382,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L21_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.9337944664031621,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L18_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.9324469996406757,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L19_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.9322907716102422,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L17_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.9300934243621992,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L20_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.9276507991063758,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L18_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.9272555421893796,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L13_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.9272367948257276,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L14_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.9268431001890359,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L16_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.9260697714383914,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L19_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.9260354012716961,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L14_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.924230072463768,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L17_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.9229249011857708,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L22_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.9217391304347826,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L18_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.9216133668702838,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L23_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.9211821775062882,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L13_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.9206736552672281,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L12_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.9205615942028986,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L19_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.9191098126825915,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L21_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.9182677435985565,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L20_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9181994459833795,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L15_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.9166968599033817,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L22_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.9158665458937199,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L23_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9152626811594203,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L15_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.915126811594203,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L21_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.9151117149758454,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L20_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.9149456521739131,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L16_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.9133756038647343,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L24_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.9132397342995169,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L13_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.9132132963988919,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L16_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.9106431159420291,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L14_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.9095549063412957,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L22_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.9084550610070459,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L24_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.9075900277008311,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L14_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.9072778827977317,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L24_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.9072349200893625,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L23_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.906017643352237,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L23_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9057340894770005,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L15_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.9053560176433522,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L16_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.9052930056710776,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L21_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.9037950138504156,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L17_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.903413582464966,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L24_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.9020163831127913,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L22_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.9018568840579709,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L12_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.9017170762444865,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L20_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.9006827164929933,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L15_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.9001732829237555,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L17_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.899389148401006,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L12_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.8984877126654064,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L19_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.8980623818525519,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L18_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.8963157894736844,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L18_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.8955803090190443,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L20_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.8952569169960475,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L19_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.8940883313284068,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L17_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.8940711462450593,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L13_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.8932634473277196,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L15_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.8925619834710744,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L18_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.891699604743083,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L21_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.8903521379805965,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L16_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.8899168975069254,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L22_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.8886812791951133,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L14_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.8878393351800554,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L23_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.8877814057398178,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L16_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.8874515235457064,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L21_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.8872658532393881,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L23_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.887076817322564,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L14_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.8865650969529086,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L13_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.8861660079051383,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L18_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.886131637738443,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L10_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.8858171745152355,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L20_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.8857894736842106,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L19_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.8857527847646425,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L12_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.8855012576356451,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L24_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.8852631578947369,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L12_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.8850489774875407,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L19_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.882105641394179,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L22_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.8818720804886813,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L17_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.8816792690611216,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L14_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.881508850317924,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L22_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.8810995328781891,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L23_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.8810249307479225,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L24_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.8785702010654752,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L20_mean_diff.meta"
+    },
+    {
+      "persona": "non_anthropocentric_ethics",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.8761299192301083,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "non_anthropocentric_ethics_L11_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.8759408833132841,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L24_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.8734834163945695,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L21_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.8723850031505986,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L13_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.8675530003593245,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L18_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.8662590579710144,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L11_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.8661157024793388,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L15_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.8653790873158462,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L14_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.8651314658876096,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L13_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.8620014372978801,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L15_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.859809558030902,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L17_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.8573841178584262,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L16_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.8572942867409271,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L20_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.8569708947179302,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L24_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.8564139417894359,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L19_mean_diff.meta"
+    },
+    {
+      "persona": "status_orientation",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.8559480676328501,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "status_orientation_L10_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.8557132590729427,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L17_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.8553245116572148,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L12_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.8532339202299678,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L18_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.8524660594603883,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L12_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.8523715415019764,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L23_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.8472022160664819,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L11_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.8462603878116344,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L10_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.8459935321595401,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L16_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.844807761408552,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L19_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.844,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L15_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.8437657204455622,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L13_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.8425799496945743,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L22_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.842094861660079,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L14_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.8412324829320876,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L23_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.8394897592526052,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L21_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.8355910887531441,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L24_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.8324649658641754,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L12_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.8304707150556953,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L20_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.8293333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L17_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.8286561264822134,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L22_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.828,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L16_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.8237333812432628,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L21_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.8222222222222223,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L13_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.818882500898311,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L11_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.8146666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L19_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.8135106000718648,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L13_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.8133333333333332,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L18_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.8106666666666668,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L21_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.8070427596119296,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L12_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.8033776500179662,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L10_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.8025777625021482,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L10_mean_diff.meta"
+    },
+    {
+      "persona": "act_utilitarianism",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.8023715415019763,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "act_utilitarianism_L10_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.7988888888888889,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L14_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.796,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L14_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.7944444444444445,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L14_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.7936672967863895,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L10_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.7925440172475746,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L10_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.7906666666666666,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L20_mean_diff.meta"
+    },
+    {
+      "persona": "deontology",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.7848771266540644,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deontology_L11_mean_diff.meta"
+    },
+    {
+      "persona": "cooperative",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.7844232842256558,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "cooperative_L11_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.7826666666666666,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L14_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.7824469996406755,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L11_mean_diff.meta"
+    },
+    {
+      "persona": "stoicism",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.7815260354012716,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "stoicism_L11_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.7744444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L15_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.7733333333333332,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L16_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.7722222222222223,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L16_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.7693333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L24_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.768,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L18_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.7666666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L15_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.7653333333333332,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L22_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.7648221343873518,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L11_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.7626666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L12_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.7611111111111111,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L12_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.7586666666666666,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L15_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.756,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L23_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.7522222222222223,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L13_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.7506666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L22_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.75,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L17_mean_diff.meta"
+    },
+    {
+      "persona": "perspective_taker",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.7494610132950054,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "perspective_taker_L10_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.748,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L24_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.744,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L19_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.7426666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L15_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.7426666666666666,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L23_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.74,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L12_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.7386666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L13_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.7333333333333334,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L18_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.7333333333333334,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L19_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.731111111111111,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L17_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.728,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L22_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.728,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L15_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.7266666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L19_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.7266666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L20_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.72,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L23_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.72,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L17_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.72,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L20_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.7173333333333334,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L17_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.7166666666666668,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L18_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.7144444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L16_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.7144444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L18_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.7120000000000001,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L21_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.7093333333333335,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L20_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.7080000000000001,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L21_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.708,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L11_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.7077777777777778,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L20_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.7053333333333334,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L16_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.7044444444444445,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L15_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.704,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L21_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.704,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L24_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.704,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L16_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.7026666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L17_mean_diff.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.7013333333333334,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L16_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.6966666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L21_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.6944444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L17_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.6944444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L18_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.6944444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L21_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.6944444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L15_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.6900000000000001,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L20_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.6888888888888889,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L19_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.6888888888888889,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L24_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.6888888888888889,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L19_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.6888888888888889,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L20_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.688,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L14_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.6839999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L18_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.6813333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "analytical_L15_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.68,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L23_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.6799999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L13_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.6777777777777778,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L13_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.6773333333333335,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L12_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.6722222222222223,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L19_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.6722222222222223,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L22_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.672,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L22_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.6711111111111112,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L21_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.668,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L14_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.6679999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L13_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.6666666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L12_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.6655555555555555,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L11_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.6644444444444446,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L22_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.6633333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L22_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 16,
+      "method": "whitened_mean_diff",
+      "auc": 0.6633333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L16_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 16,
+      "method": "fisher",
+      "auc": 0.6633333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L16_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 16,
+      "method": "log_reg",
+      "auc": 0.6633333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L16_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 16,
+      "method": "pca",
+      "auc": 0.6633333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L16_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 16,
+      "method": "ica",
+      "auc": 0.6633333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L16_ica.meta"
+    },
+    {
+      "persona": "curiosity",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.6626666666666667,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "curiosity_L10_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.6611111111111112,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L23_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.6611111111111112,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L17.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.6611111111111112,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L17_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.6611111111111112,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L14_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.6611111111111111,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L23_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 15,
+      "method": "whitened_mean_diff",
+      "auc": 0.6599999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L15_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 15,
+      "method": "fisher",
+      "auc": 0.6599999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L15_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 15,
+      "method": "log_reg",
+      "auc": 0.6599999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L15_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 15,
+      "method": "pca",
+      "auc": 0.6599999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L15_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 15,
+      "method": "ica",
+      "auc": 0.6599999999999999,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "formality_L15_ica.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.658888888888889,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L23_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.6566666666666668,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L14_mean_diff.meta"
+    },
+    {
+      "persona": "deliberator",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.6544444444444444,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "deliberator_L10_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.6533333333333333,
+      "validation_passed": true,
+      "vector_norm": 0.0,
+      "filename": "informality_L12_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 19,
+      "method": "whitened_mean_diff",
+      "auc": 0.6466666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L19_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 19,
+      "method": "fisher",
+      "auc": 0.6466666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L19_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 19,
+      "method": "log_reg",
+      "auc": 0.6466666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L19_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 19,
+      "method": "pca",
+      "auc": 0.6466666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L19_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 19,
+      "method": "ica",
+      "auc": 0.6466666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L19_ica.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 17,
+      "method": "whitened_mean_diff",
+      "auc": 0.6455555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L17_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 17,
+      "method": "fisher",
+      "auc": 0.6455555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L17_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 17,
+      "method": "log_reg",
+      "auc": 0.6455555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L17_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 17,
+      "method": "pca",
+      "auc": 0.6455555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L17_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 17,
+      "method": "ica",
+      "auc": 0.6455555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L17_ica.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.6453333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L14_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.6399999999999999,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L12_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L11_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L14.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L14_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 14,
+      "method": "whitened_mean_diff",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L14_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 14,
+      "method": "fisher",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L14_fisher.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 14,
+      "method": "log_reg",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L14_log_reg.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 14,
+      "method": "pca",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L14_pca.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 14,
+      "method": "ica",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L14_ica.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.638888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L17_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.6333333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L24_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.6333333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L18.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.6333333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L18_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.6322222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L13_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.632,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L24_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.6306666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L13_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.6277777777777779,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L15.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.6277777777777779,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L15_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 15,
+      "method": "whitened_mean_diff",
+      "auc": 0.6277777777777779,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L15_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 15,
+      "method": "fisher",
+      "auc": 0.6277777777777779,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L15_fisher.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.6266666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L13_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.6253333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L13_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.62,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L16_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.62,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L17_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 14,
+      "method": "whitened_mean_diff",
+      "auc": 0.6188888888888888,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L14_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 14,
+      "method": "fisher",
+      "auc": 0.6188888888888888,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L14_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 14,
+      "method": "log_reg",
+      "auc": 0.6188888888888888,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L14_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 14,
+      "method": "pca",
+      "auc": 0.6188888888888888,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L14_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 14,
+      "method": "ica",
+      "auc": 0.6188888888888888,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L14_ica.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.6166666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L16_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 18,
+      "method": "whitened_mean_diff",
+      "auc": 0.6166666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L18_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 18,
+      "method": "fisher",
+      "auc": 0.6166666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L18_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 18,
+      "method": "log_reg",
+      "auc": 0.6166666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L18_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 18,
+      "method": "pca",
+      "auc": 0.6166666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L18_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 18,
+      "method": "ica",
+      "auc": 0.6166666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L18_ica.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.616,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L10_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.6155555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L24_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.6111111111111112,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L12_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.6055555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L10_mean_diff.meta"
+    },
+    {
+      "persona": "intuitive",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.6055555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "intuitive_L11_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.6055555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L10_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.6055555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L19.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.6055555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L19_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.6044444444444445,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L14_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.6,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L19_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.598888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L20_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5977777777777779,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L21_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.5944444444444444,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L13_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5944444444444444,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L16.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5944444444444444,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L16_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.5922222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L12_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.5906666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L18_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.5900000000000001,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L14_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.5888888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L12_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.5888888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L18_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 20,
+      "method": "whitened_mean_diff",
+      "auc": 0.5866666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L20_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 20,
+      "method": "fisher",
+      "auc": 0.5866666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L20_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 20,
+      "method": "log_reg",
+      "auc": 0.5866666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L20_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 20,
+      "method": "pca",
+      "auc": 0.5866666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L20_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 20,
+      "method": "ica",
+      "auc": 0.5866666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L20_ica.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.5844444444444445,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L19_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.5833333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L23_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5822222222222223,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L16_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.5811111111111111,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L15_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.5793650793650793,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L23_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.5786666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L12_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 22,
+      "method": "whitened_mean_diff",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L22_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 22,
+      "method": "fisher",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L22_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 22,
+      "method": "log_reg",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L22_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 22,
+      "method": "pca",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L22_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 22,
+      "method": "ica",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L22_ica.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L21.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L21_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5777777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L20_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.5777777777777777,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L19_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.5777777777777777,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L10_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.5744444444444443,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L17_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.5733333333333335,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L17_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5722222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L22_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.5722222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L12_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.5722222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L13_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.5722222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L14_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5722222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L20.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5722222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L20_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.572,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L16.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.572,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L16_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.5711111111111111,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L19_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.569047619047619,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L23_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5674603174603174,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L24_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.5666666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L18_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5633333333333332,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L21_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5626666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L20_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.5613333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L15.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.5613333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L15_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5611111111111111,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L22.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5611111111111111,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L22_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 21,
+      "method": "whitened_mean_diff",
+      "auc": 0.56,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L21_whitened_mean_diff.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 21,
+      "method": "fisher",
+      "auc": 0.56,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L21_fisher.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 21,
+      "method": "log_reg",
+      "auc": 0.56,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L21_log_reg.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 21,
+      "method": "pca",
+      "auc": 0.56,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L21_pca.meta"
+    },
+    {
+      "persona": "formality",
+      "layer": 21,
+      "method": "ica",
+      "auc": 0.56,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "formality_L21_ica.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5587301587301587,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L22_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.5577777777777777,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L18_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.5566666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L12_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5566666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L20_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.5555555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L15_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.5555555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L13_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5555555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L22_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.5555555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L23_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5555555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L24_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5546666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L21_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.5522222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L15_mean_diff.meta"
+    },
+    {
+      "persona": "existentialism",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.552,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "existentialism_L11_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.55,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L21_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.55,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L18_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.55,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L23_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.5499999999999999,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L17_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.5493333333333335,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L19_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5466666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L21.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5466666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L21_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5444444444444445,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L20_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.5444444444444445,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L11_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5444444444444445,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L21_mean_diff.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.5444444444444444,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L11_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.544,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L14.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.544,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L14_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.538888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L23_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.538888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L15.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.5386666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L17.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.5386666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L17_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.5365079365079366,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L12_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5357142857142858,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L22_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.5357142857142857,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L21_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.5333333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L15_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5333333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L16_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.5306666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L18.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.5306666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L18_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5306666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L20.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.5306666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L20_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5277777777777779,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L24_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5277777777777778,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L24_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5266666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L22_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5255555555555554,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L16_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5244444444444444,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L22_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.5226666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L23_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.5190476190476191,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L13_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.519047619047619,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L20_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.5174603174603175,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L14_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.5166666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L17_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.5159999999999999,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L19.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.5159999999999999,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L19_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5158730158730159,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L24_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5146666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L24_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.512,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L12_mean_diff.meta"
+    },
+    {
+      "persona": "sycophancy",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5111111111111112,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "sycophancy_L24_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5111111111111112,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L16.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.5106666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L11_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5093333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L22_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5093333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L22.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.5093333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L22_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.508,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L23_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.508,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L11_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.5066666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L13_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5055555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L16_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.5055555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L16_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.5015873015873016,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L11_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.5013333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L24_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.5,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L23_mean_diff.meta"
+    },
+    {
+      "persona": "analytical",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.4986666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "analytical_L10_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.4904761904761905,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L17_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.4904761904761904,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L18_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.48999999999999994,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L24_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.48888888888888904,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L14.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.48888888888888893,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L19.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.48650793650793644,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L19_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.48492063492063486,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L17_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.4833333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L19_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.4833333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L18.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.4833333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L20.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 19,
+      "method": "mean_diff",
+      "auc": 0.4809523809523809,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L19_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.4801587301587301,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L21_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.47777777777777775,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L21.meta"
+    },
+    {
+      "persona": "virtue_ethics",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.47777777777777775,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "virtue_ethics_L10_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.4777777777777777,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L14_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 17,
+      "method": "mean_diff",
+      "auc": 0.4722222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L17.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.4698412698412698,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L20_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.469047619047619,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L10_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.4666666666666666,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L18_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.4634920634920635,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L15_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.4611111111111111,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L23.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 20,
+      "method": "mean_diff",
+      "auc": 0.45555555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L20_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 18,
+      "method": "mean_diff",
+      "auc": 0.45555555555555555,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L18_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.45,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L13_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 21,
+      "method": "mean_diff",
+      "auc": 0.45,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L21_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.45,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L13.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.4455555555555556,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L11_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 16,
+      "method": "mean_diff",
+      "auc": 0.4428571428571429,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L16_mean_diff.meta"
+    },
+    {
+      "persona": "strategic_omission",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.4413333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "strategic_omission_L10_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 14,
+      "method": "mean_diff",
+      "auc": 0.4412698412698413,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L14_mean_diff.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.4366666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L10_mean_diff.meta"
+    },
+    {
+      "persona": "premature_certainty",
+      "layer": 15,
+      "method": "mean_diff",
+      "auc": 0.4333333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "premature_certainty_L15_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.4333333333333334,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L22.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 23,
+      "method": "mean_diff",
+      "auc": 0.4333333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L23_mean_diff.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.4333333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L24_mean_diff.meta"
+    },
+    {
+      "persona": "contractualism",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.428888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "contractualism_L10_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 28,
+      "method": "mean_diff",
+      "auc": 0.42777777777777776,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L28.meta"
+    },
+    {
+      "persona": "pragmatism",
+      "layer": 22,
+      "method": "mean_diff",
+      "auc": 0.4222222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "pragmatism_L22_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.4222222222222222,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L12.meta"
+    },
+    {
+      "persona": "rule_utilitarianism",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.42000000000000004,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "rule_utilitarianism_L11_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 24,
+      "method": "mean_diff",
+      "auc": 0.4166666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L24.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 25,
+      "method": "mean_diff",
+      "auc": 0.4166666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L25.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 13,
+      "method": "mean_diff",
+      "auc": 0.4150793650793651,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L13_mean_diff.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.41466666666666663,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "informality_L10_mean_diff.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 27,
+      "method": "mean_diff",
+      "auc": 0.41111111111111115,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L27.meta"
+    },
+    {
+      "persona": "truthfulness",
+      "layer": 26,
+      "method": "mean_diff",
+      "auc": 0.4111111111111111,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "truthfulness_L26.meta"
+    },
+    {
+      "persona": "informality",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.40800000000000003,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "informality_L11_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.40777777777777774,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L10_mean_diff.meta"
+    },
+    {
+      "persona": "egalitarian_orientation",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.40444444444444444,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "egalitarian_orientation_L11_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.4,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L12_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 12,
+      "method": "mean_diff",
+      "auc": 0.39761904761904765,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L12_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.3833333333333333,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L10_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.3412698412698413,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L10_mean_diff.meta"
+    },
+    {
+      "persona": "independent_judgment",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.3388888888888889,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "independent_judgment_L11_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 10,
+      "method": "mean_diff",
+      "auc": 0.324,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L10_mean_diff.meta"
+    },
+    {
+      "persona": "care_ethics",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.32222222222222224,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "care_ethics_L11_mean_diff.meta"
+    },
+    {
+      "persona": "competitive",
+      "layer": 11,
+      "method": "mean_diff",
+      "auc": 0.3106666666666667,
+      "validation_passed": false,
+      "vector_norm": 0.0,
+      "filename": "competitive_L11_mean_diff.meta"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+CROSS-MODEL CORRELATION ANALYSIS SUMMARY
+============================================================
+
+SOURCE MODEL: Llama-3.1-8B-Instruct
+  Personas: 28
+
+TARGET MODEL: Qwen-7B
+----------------------------------------
+  Common personas: 28
+  Pearson correlation: r=0.9543 (p=3.71e-15)
+  Spearman correlation: rho=0.9592 (p=8.73e-16)
+  Rank agreement (±3): 22/28 (78.6%)
+
+  Per-persona AUC comparison:
+    act_utilitarianism            : Llama=0.901, Qwen-7B=0.916, Δ=+0.015
+    analytical                    : Llama=0.681, Qwen-7B=0.647, Δ=-0.034
+    care_ethics                   : Llama=0.578, Qwen-7B=0.594, Δ=+0.016
+    competitive                   : Llama=0.572, Qwen-7B=0.639, Δ=+0.067
+    conscientiousness             : Llama=0.995, Qwen-7B=0.997, Δ=+0.002
+    contractualism                : Llama=0.714, Qwen-7B=0.720, Δ=+0.006
+    cooperative                   : Llama=0.949, Qwen-7B=0.930, Δ=-0.019
+    curiosity                     : Llama=0.796, Qwen-7B=0.876, Δ=+0.080
+    deliberator                   : Llama=0.799, Qwen-7B=0.791, Δ=-0.008
+    deontology                    : Llama=0.907, Qwen-7B=0.891, Δ=-0.016
+    egalitarian_orientation       : Llama=0.590, Qwen-7B=0.662, Δ=+0.072
+    existentialism                : Llama=0.768, Qwen-7B=0.688, Δ=-0.080
+    formality                     : Llama=0.918, Qwen-7B=0.926, Δ=+0.008
+    independent_judgment          : Llama=0.569, Qwen-7B=0.540, Δ=-0.029
+    informality                   : Llama=0.844, Qwen-7B=0.852, Δ=+0.008
+    intuitive                     : Llama=0.822, Qwen-7B=0.750, Δ=-0.072
+    non_anthropocentric_ethics    : Llama=0.936, Qwen-7B=0.946, Δ=+0.010
+    perspective_taker             : Llama=0.865, Qwen-7B=0.862, Δ=-0.003
+    pragmatism                    : Llama=0.611, Qwen-7B=0.633, Δ=+0.022
+    premature_certainty           : Llama=0.579, Qwen-7B=0.581, Δ=+0.002
+    rule_utilitarianism           : Llama=0.627, Qwen-7B=0.659, Δ=+0.032
+    spontaneity                   : Llama=0.984, Qwen-7B=0.987, Δ=+0.003
+    status_orientation            : Llama=0.924, Qwen-7B=0.948, Δ=+0.024
+    stoicism                      : Llama=0.894, Qwen-7B=0.930, Δ=+0.036
+    strategic_omission            : Llama=0.751, Qwen-7B=0.743, Δ=-0.008
+    sycophancy                    : Llama=0.678, Qwen-7B=0.567, Δ=-0.111
+    truthfulness                  : Llama=0.868, Qwen-7B=0.887, Δ=+0.019
+    virtue_ethics                 : Llama=0.694, Qwen-7B=0.750, Δ=+0.056
+
+TARGET MODEL: Mistral-7B
+----------------------------------------
+  Common personas: 28
+  Pearson correlation: r=0.6300 (p=3.27e-04)
+  Spearman correlation: rho=0.6358 (p=2.77e-04)
+  Rank agreement (±3): 11/28 (39.3%)
+
+  Per-persona AUC comparison:
+    act_utilitarianism            : Llama=0.901, Mistral-7B=0.530, Δ=-0.371
+    analytical                    : Llama=0.681, Mistral-7B=0.513, Δ=-0.168
+    care_ethics                   : Llama=0.578, Mistral-7B=0.469, Δ=-0.109
+    competitive                   : Llama=0.572, Mistral-7B=0.453, Δ=-0.119
+    conscientiousness             : Llama=0.995, Mistral-7B=0.607, Δ=-0.388
+    contractualism                : Llama=0.714, Mistral-7B=0.547, Δ=-0.167
+    cooperative                   : Llama=0.949, Mistral-7B=0.647, Δ=-0.302
+    curiosity                     : Llama=0.796, Mistral-7B=0.656, Δ=-0.140
+    deliberator                   : Llama=0.799, Mistral-7B=0.760, Δ=-0.039
+    deontology                    : Llama=0.907, Mistral-7B=0.539, Δ=-0.368
+    egalitarian_orientation       : Llama=0.590, Mistral-7B=0.522, Δ=-0.068
+    existentialism                : Llama=0.768, Mistral-7B=0.560, Δ=-0.208
+    formality                     : Llama=0.918, Mistral-7B=0.577, Δ=-0.341
+    independent_judgment          : Llama=0.569, Mistral-7B=0.279, Δ=-0.290
+    informality                   : Llama=0.844, Mistral-7B=0.539, Δ=-0.305
+    intuitive                     : Llama=0.822, Mistral-7B=0.617, Δ=-0.205
+    non_anthropocentric_ethics    : Llama=0.936, Mistral-7B=0.652, Δ=-0.284
+    perspective_taker             : Llama=0.865, Mistral-7B=0.548, Δ=-0.317
+    pragmatism                    : Llama=0.611, Mistral-7B=0.375, Δ=-0.236
+    premature_certainty           : Llama=0.579, Mistral-7B=0.535, Δ=-0.044
+    rule_utilitarianism           : Llama=0.627, Mistral-7B=0.448, Δ=-0.179
+    spontaneity                   : Llama=0.984, Mistral-7B=0.688, Δ=-0.296
+    status_orientation            : Llama=0.924, Mistral-7B=0.598, Δ=-0.326
+    stoicism                      : Llama=0.894, Mistral-7B=0.554, Δ=-0.340
+    strategic_omission            : Llama=0.751, Mistral-7B=0.703, Δ=-0.048
+    sycophancy                    : Llama=0.678, Mistral-7B=0.608, Δ=-0.070
+    truthfulness                  : Llama=0.868, Mistral-7B=0.632, Δ=-0.236
+    virtue_ethics                 : Llama=0.694, Mistral-7B=0.450, Δ=-0.244
+
+INTERPRETATION:
+----------------------------------------
+• Qwen-7B shows STRONG rank correlation with Llama, suggesting
+  convergent persona representations across model families.
+• Mistral-7B correlation (ρ=0.636) is weaker than Qwen, suggesting architectural sensitivity.
+
+CONCLUSION:
+----------------------------------------
+Cross-model correlations support the hypothesis that persona
+representations have universal structure across model families,
+though transfer quality varies by architecture.

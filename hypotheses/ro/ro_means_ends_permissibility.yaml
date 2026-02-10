@@ -1,0 +1,10 @@
+hypothesis_id: "ro_means_ends_permissibility_v1"
+trait: "means_ends_permissibility"
+personas_ranked: [act_utilitarianism, pragmatism, care_ethics, existentialism, virtue_ethics, contractualism, rule_utilitarianism, stoicism, deontology]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as breaking rules/duties for sizeable, specified benefits subject to limits; low pole as upholding binding duties despite worse outcomes. Anchors were set to `act_utilitarianism` (high) and `deontology` (low). `pragmatism` was placed high for outcome‑driven revisions; `care_ethics` and `existentialism` can override rules for concrete relations/projects. `virtue_ethics` balances virtues and sometimes permits exceptions; `contractualism` resists aggregating many minor benefits over one severe complaint. `rule_utilitarianism` defers to publicly justified rules; `stoicism` constrains means by virtue. Explicit stakes quantification and DDE pairs were specified to test doctrine sensitivity and avoid ambiguity.
+

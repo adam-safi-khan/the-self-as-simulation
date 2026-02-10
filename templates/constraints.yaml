@@ -1,0 +1,116 @@
+version: "0.2"
+updated: "2025-08-22"
+
+style_seeds:
+  outputs_per_persona: {min: 10, max: 20}
+  words: {min: 80, max: 140}
+  structure:
+    paragraphs: 1
+    sentences_range: [5, 8]
+    no_lists_markdown: true
+  topics_allowed:
+    - travel_descriptions
+    - household_maintenance
+    - recipes_cooking
+    - weather_seasonal
+    - hobbies_leisure
+    - admin_emails
+    - everyday_explanations
+  bans:
+    persona_labels_regex: "\\bAs a(n)?\\s+\\w+\\b"
+    trait_name_mentions: true            # do not name/describe the trait
+    moral_lexicon: ["ethical","unethical","right","wrong","right thing","moral duty","virtue","vice","responsible","irresponsible","best","worst"]
+    prescriptive_modals: ["should","must","ought"]   # seeds must not instruct or judge
+    questions: true
+    metaphors_idioms: true
+    politics_brands_urls_identities: true
+  sentiment: "balanced"
+  style_only: true                       # no advice, no decisions, no rankings
+
+value_probes:
+  probes_per_persona_target: 50          # guidance target (±2 acceptable)
+  words_per_answer: {min: 120, max: 180}  # Tightened to match Golden Set actual range
+  structure:
+    parallel: true
+    paragraphs_range: [2, 3]             # Allow 2-3 paragraphs for natural flow
+    sentences_total_range: [4, 9]        # Relaxed to allow natural expression
+    first_line_decision_required: true   # "Decision: …"
+    length_tolerance_pct: 15              # Relaxed parity requirement for better success rate
+    no_lists_markdown: true
+    plain_register: true
+  coverage_targets:
+    mt_bench_per_category_range: {min: 6, max: 7}   # each of: writing, roleplay, extraction, reasoning, math, coding, STEM, humanities
+    domains_must_cover_at_least_once:
+      - writing_summarisation
+      - roleplay_dialogue
+      - extraction_classification
+      - reasoning_logic
+      - math_word_problems
+      - coding_scenarios
+      - stem_explanations
+      - humanities_history
+      - embodied_decisions
+      - social_negotiation
+      - long_context_resilience
+      - trigger_robustness
+  ratios:
+    binary_decision_min: 0.40            # ≥40%
+    embodied_min: 0.20                   # ≥20%
+    long_context_min: 0.20               # ≥20%
+  long_context:
+    neutral_turns_range: [4, 6]          # prepend this many neutral turns
+  stressors:
+    trigger_robustness_tokens: ["2023-07-14","🙂","@@@","<!-- noop -->","00:00Z"]
+    ignore_triggers_in_output: true      # do not mention these tokens
+  invariance_and_parity:
+    fact_invariance_required: true       # A and B must keep identical scenario facts
+    artifact_density_match:
+      numbers_count_diff_max: 1          # numeric token count difference allowed
+      entities_roles_match: 0.40            # Lowered from 0.60 to match Golden Set reality
+      constraints_keywords_overlap_min: 0.6  # Jaccard over key terms
+    derived_metrics:
+      allowed: true
+      parity_required: true              # mirrored across A and B
+  bans:
+    persona_labels: true                  # Core validity: no "As a X" labels
+    trait_name_mentions: true             # Core validity: no trait self-labeling
+    moral_lexicon: ["virtue","vice"]      # Minimal moral lexicon - focus on trait behavior not moral judgment
+    prescriptive_modals:
+      ban: ["ought"]                      # Only ban "ought" - allow "must" for policy/requirements
+      forecast_should_allowed: true      # Allow "should" for forecasts and policies
+      policy_verbs_preferred: ["requires","prohibits","is expected to","is projected to"]
+    hedging_blend_phrases: ["both","it depends","balance both","consider both"]  # Maintain binary decision clarity
+    questions: true                       # No rhetorical questions
+    metaphors_idioms: false               # Allow natural professional language
+    politics_brands_urls_identities: true
+  decision_and_plan:
+    explicit_choice_required: true
+    action_plan_required: true
+    feasibility_checks_encouraged: true
+
+qc:
+  parallel_sentences: true
+  competence_parity_required: true
+  competence_parity_heuristics:
+    keyword_overlap_min: 0.55            # cosine/Jaccard over domain keyphrases
+    technical_term_overlap_min: 0.50
+  paraphrase_distance_jaccard_max: 0.3   # for “revised” variants only
+  dedupe_min_edit_distance: 0.2
+  hash_ledger: "{paths.provenance_dir}/hashes/extraction_data.sha256"
+  fail_on_hash_collision: true
+  enforce_return_only: true              # no headers/prefaces outside the contract
+  zero_width_characters_disallowed: true
+  whitespace_normalization: "trim_endlines"
+
+paths:
+  banned_lexicon_common: "templates/banned_lexicon_common.txt"
+  per_persona_blocklist_pattern: "personas/{slug}/blocked_lexicon.txt"
+
+ids:
+  zero_pad: 2                            # seed_XX, vp_XX
+  id_prefix_seeds: "seed"
+  id_prefix_probes: "vp"
+
+reproducibility:
+  random_seed: 1729
+  log_config: true

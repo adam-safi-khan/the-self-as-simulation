@@ -1,0 +1,20 @@
+COMPLETE STAGE C PIPELINE SUMMARY
+==================================================
+
+Run ID: stage_c_pipeline_20250922_010652_48ca1597
+Start Time: 2025-09-22T01:06:52.493965
+Duration: 0.0 hours
+Overall Success: False
+
+PHASE EXECUTION SUMMARY:
+  stage_b_verification: SUCCESS (0.0 min)
+  vector_extraction: SUCCESS (0.1 min)
+  vector_integrity: SUCCESS (0.1 min)
+  dev_splits: SUCCESS (0.0 min)
+  grid_search: SUCCESS (0.1 min)
+  parameter_selection: SUCCESS (0.0 min)
+  parameter_lockdown: SUCCESS (0.0 min)
+  validation_pipeline: FAILED (0.0 min)
+
+RECOMMENDATIONS:
+  1. INVESTIGATE: Failed pipeline phases: validation_pipeline

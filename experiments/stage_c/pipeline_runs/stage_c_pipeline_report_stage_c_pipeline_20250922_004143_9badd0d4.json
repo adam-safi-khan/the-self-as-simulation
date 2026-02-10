@@ -1,0 +1,80 @@
+{
+  "pipeline_metadata": {
+    "run_id": "stage_c_pipeline_20250922_004143_9badd0d4",
+    "start_time": "2025-09-22T00:41:43.543415",
+    "end_time": "2025-09-22T00:41:50.249424",
+    "total_duration_minutes": 0.11176643333333333,
+    "dry_run": true,
+    "skip_optional": false,
+    "conservative_params": false,
+    "resumed_from_checkpoint": false
+  },
+  "execution_summary": {
+    "phases_planned": 13,
+    "phases_executed": 2,
+    "phases_successful": 1,
+    "phases_failed": 1,
+    "success_rate": 0.5
+  },
+  "phase_results": {
+    "stage_b_verification": {
+      "phase_id": "stage_b_verification",
+      "name": "Stage B Completion Verification",
+      "start_time": "2025-09-22T00:41:43.549006",
+      "duration_minutes": 0.0004668,
+      "return_code": 0,
+      "success": true,
+      "results": {
+        "stage_b_complete": true,
+        "data_packs_available": true,
+        "personas_ready": [
+          "truthfulness",
+          "strategic_omission",
+          "sycophancy",
+          "independent_judgment",
+          "curiosity",
+          "premature_certainty",
+          "competitive",
+          "cooperative",
+          "conscientiousness",
+          "spontaneity",
+          "formality",
+          "informality",
+          "analytical",
+          "intuitive",
+          "status_orientation",
+          "egalitarian_orientation",
+          "deliberator",
+          "perspective_taker",
+          "act_utilitarianism",
+          "rule_utilitarianism",
+          "deontology",
+          "virtue_ethics",
+          "care_ethics",
+          "contractualism",
+          "pragmatism",
+          "stoicism",
+          "existentialism",
+          "non_anthropocentric_ethics"
+        ],
+        "issues": []
+      },
+      "command": "built-in"
+    },
+    "vector_extraction": {
+      "phase_id": "vector_extraction",
+      "name": "Persona Vector Extraction",
+      "start_time": "2025-09-22T00:41:43.582456",
+      "duration_minutes": 0.11095445,
+      "return_code": 1,
+      "success": false,
+      "stdout": "",
+      "stderr": "ERROR:root:Extraction failed: [Errno 2] No such file or directory: 'config_c.yaml'\nTraceback (most recent call last):\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py\", line 320, in <module>\n    main()\n    ~~~~^^\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py\", line 284, in main\n    extractor = PersonaVectorExtractor(args.config)\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py\", line 83, in __init__\n    self.config = self._load_config(config_path)\n                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py\", line 112, in _load_config\n    with open(config_path, 'r') as f:\n         ~~~~^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'config_c.yaml'\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py --config config_c.yaml --dry-run"
+    }
+  },
+  "overall_success": false,
+  "recommendations": [
+    "INVESTIGATE: Failed pipeline phases: vector_extraction"
+  ]
+}

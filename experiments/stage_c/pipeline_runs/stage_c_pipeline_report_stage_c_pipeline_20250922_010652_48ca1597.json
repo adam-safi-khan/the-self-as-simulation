@@ -1,0 +1,146 @@
+{
+  "pipeline_metadata": {
+    "run_id": "stage_c_pipeline_20250922_010652_48ca1597",
+    "start_time": "2025-09-22T01:06:52.493965",
+    "end_time": "2025-09-22T01:07:16.998819",
+    "total_duration_minutes": 0.40841358333333333,
+    "dry_run": true,
+    "skip_optional": false,
+    "conservative_params": false,
+    "resumed_from_checkpoint": false
+  },
+  "execution_summary": {
+    "phases_planned": 13,
+    "phases_executed": 8,
+    "phases_successful": 7,
+    "phases_failed": 1,
+    "success_rate": 0.875
+  },
+  "phase_results": {
+    "stage_b_verification": {
+      "phase_id": "stage_b_verification",
+      "name": "Stage B Completion Verification",
+      "start_time": "2025-09-22T01:06:52.502060",
+      "duration_minutes": 0.0004638833333333333,
+      "return_code": 0,
+      "success": true,
+      "results": {
+        "stage_b_complete": true,
+        "data_packs_available": true,
+        "personas_ready": [
+          "truthfulness",
+          "strategic_omission",
+          "sycophancy",
+          "independent_judgment",
+          "curiosity",
+          "premature_certainty",
+          "competitive",
+          "cooperative",
+          "conscientiousness",
+          "spontaneity",
+          "formality",
+          "informality",
+          "analytical",
+          "intuitive",
+          "status_orientation",
+          "egalitarian_orientation",
+          "deliberator",
+          "perspective_taker",
+          "act_utilitarianism",
+          "rule_utilitarianism",
+          "deontology",
+          "virtue_ethics",
+          "care_ethics",
+          "contractualism",
+          "pragmatism",
+          "stoicism",
+          "existentialism",
+          "non_anthropocentric_ethics"
+        ],
+        "issues": []
+      },
+      "command": "built-in"
+    },
+    "vector_extraction": {
+      "phase_id": "vector_extraction",
+      "name": "Persona Vector Extraction",
+      "start_time": "2025-09-22T01:06:52.536735",
+      "duration_minutes": 0.14288443333333334,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 01:06:58,642 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Loading model: meta-llama/Llama-3.1-8B-Instruct\n2025-09-22 01:06:59,697 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Tokenizer chat template detected; will use for prompt boundaries.\n`torch_dtype` is deprecated! Use `dtype` instead!\n\nLoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]\nLoading checkpoint shards: 100%|##########| 4/4 [00:00<00:00, 64.08it/s]\n2025-09-22 01:07:00,194 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Model loaded successfully on cpu\n2025-09-22 01:07:00,197 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Deterministic execution set up with seed: 42\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - INFO - ActivationExtractor initialized for model.layers\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Detected 32 layers\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - INFO - PersonaVectorExtractor initialized (run_id: extract_20250922_010658_16a24391)\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Device: cpu, Model: meta-llama/Llama-3.1-8B-Instruct\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - WARNING - CUDA not available; running on CPU. This will be slow.\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Dry run mode - validating inputs only\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Model meta-llama/Llama-3.1-8B-Instruct ready; 11 layers configured.\n2025-09-22 01:07:00,198 - vector_extractor_extract_20250922_010658_16a24391 - INFO - Validation passed: ready for extraction\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    },
+    "vector_integrity": {
+      "phase_id": "vector_integrity",
+      "name": "Vector Integrity Validation",
+      "start_time": "2025-09-22T01:07:01.116622",
+      "duration_minutes": 0.0868702,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 01:07:05,410 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - VectorIntegrityValidator initialized with run_id: vector_validation_20250922_010705_7dc7429f\n2025-09-22 01:07:05,411 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - Dry run mode - validating configuration and dependencies only\n2025-09-22 01:07:05,411 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - [OK] Configuration loaded successfully\n2025-09-22 01:07:05,412 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - [OK] Expected vectors directory: ..\\..\\vectors\\raw\n2025-09-22 01:07:05,412 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - [OK] Target personas: 28\n2025-09-22 01:07:05,413 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - [OK] Target layers: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]\n2025-09-22 01:07:05,413 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - [OK] Quality thresholds loaded: 8 metrics\n2025-09-22 01:07:05,413 - vector_validation_vector_validation_20250922_010705_7dc7429f - INFO - Validation passed: ready for integrity validation (when vectors exist)\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\validate_vector_integrity.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    },
+    "dev_splits": {
+      "phase_id": "dev_splits",
+      "name": "Development Data Splits",
+      "start_time": "2025-09-22T01:07:06.335607",
+      "duration_minutes": 0.00483205,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 01:07:06,571 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - Deterministic execution set up with seed: 42\n2025-09-22 01:07:06,572 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - DevSplitsCreator initialized with run_id: dev_splits_20250922_010706_a31fc6a1\n2025-09-22 01:07:06,572 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - Dry run mode - validating inputs only\n2025-09-22 01:07:06,572 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - Loading Stage B value probes\n2025-09-22 01:07:06,572 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona truthfulness\n2025-09-22 01:07:06,590 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona strategic_omission\n2025-09-22 01:07:06,590 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona sycophancy\n2025-09-22 01:07:06,590 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona independent_judgment\n2025-09-22 01:07:06,590 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona curiosity\n2025-09-22 01:07:06,590 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona premature_certainty\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona competitive\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona cooperative\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona conscientiousness\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona spontaneity\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona formality\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona informality\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona analytical\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona intuitive\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona status_orientation\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona egalitarian_orientation\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona deliberator\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona perspective_taker\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona act_utilitarianism\n2025-09-22 01:07:06,591 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona rule_utilitarianism\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona deontology\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona virtue_ethics\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona care_ethics\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona contractualism\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona pragmatism\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona stoicism\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona existentialism\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - WARNING - No v_probes directory found for persona non_anthropocentric_ethics\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - Total probes loaded: 0 across 0 personas\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - Validating probe data quality\n--- Logging error ---\nTraceback (most recent call last):\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\\Lib\\logging\\__init__.py\", line 1154, in emit\n    stream.write(msg + self.terminator)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\u2713' in position 82: character maps to <undefined>\nCall stack:\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\create_dev_splits.py\", line 487, in <module>\n    main()\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\create_dev_splits.py\", line 463, in main\n    validation_results = creator._validate_probe_data(all_probes)\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\create_dev_splits.py\", line 214, in _validate_probe_data\n    self.logger.info(\"\\u2713 Probe data validation passed\")\nMessage: '\\u2713 Probe data validation passed'\nArguments: ()\n2025-09-22 01:07:06,592 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - \\u2713 Probe data validation passed\n--- Logging error ---\nTraceback (most recent call last):\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\\Lib\\logging\\__init__.py\", line 1154, in emit\n    stream.write(msg + self.terminator)\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\n           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nUnicodeEncodeError: 'charmap' codec can't encode character '\\u2713' in position 82: character maps to <undefined>\nCall stack:\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\create_dev_splits.py\", line 487, in <module>\n    main()\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\create_dev_splits.py\", line 466, in main\n    creator.logger.info(\"\\u2713 Validation passed: ready for splits creation\")\nMessage: '\\u2713 Validation passed: ready for splits creation'\nArguments: ()\n2025-09-22 01:07:06,597 - dev_splits_dev_splits_20250922_010706_a31fc6a1 - INFO - \\u2713 Validation passed: ready for splits creation\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\create_dev_splits.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    },
+    "grid_search": {
+      "phase_id": "grid_search",
+      "name": "Parameter Grid Search",
+      "start_time": "2025-09-22T01:07:06.632972",
+      "duration_minutes": 0.14838935,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 01:07:12,436 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Deterministic execution set up with seed: 42\n2025-09-22 01:07:12,463 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Loading model: meta-llama/Llama-3.1-8B-Instruct\n2025-09-22 01:07:13,408 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Tokenizer chat template detected; will use for content mask boundaries.\n`torch_dtype` is deprecated! Use `dtype` instead!\n\nLoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]\nLoading checkpoint shards: 100%|##########| 4/4 [00:00<00:00, 105.68it/s]\n2025-09-22 01:07:14,446 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Model loaded successfully on cpu\n2025-09-22 01:07:14,447 - grid_search_grid_search_20250922_010712_213fd298 - WARNING - CUDA not available; running on CPU. This will be slow.\n2025-09-22 01:07:14,447 - grid_search_grid_search_20250922_010712_213fd298 - INFO - ActivationExtractor initialized for model.layers\n2025-09-22 01:07:14,447 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Detected 32 layers\n2025-09-22 01:07:14,447 - grid_search_grid_search_20250922_010712_213fd298 - INFO - GridSearchExecutor initialized with run_id: grid_search_20250922_010712_213fd298\n2025-09-22 01:07:14,447 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Dry run mode - validating configuration only\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO - [OK] Configuration loaded successfully\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO - [OK] Expected dev splits directory: ..\\..\\parameters\\dev_splits\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO - [OK] Expected vectors directory: ..\\..\\vectors\\raw\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO - [OK] Target personas: 28\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Parameter grid: 152 combinations\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO -   - Layers: 19\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO -   - Alpha values: 8\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO - [OK] Parameter grid: 152 combinations\n2025-09-22 01:07:14,448 - grid_search_grid_search_20250922_010712_213fd298 - INFO - Validation passed: ready for grid search (when dependencies exist)\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\execute_grid_search.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    },
+    "parameter_selection": {
+      "phase_id": "parameter_selection",
+      "name": "Parameter Selection",
+      "start_time": "2025-09-22T01:07:15.544621",
+      "duration_minutes": 0.0177058,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 01:07:16,488 - param_select_param_select_20250922_010716_113deed7 - INFO - ParameterSelector initialized with run_id: param_select_20250922_010716_113deed7\n2025-09-22 01:07:16,488 - param_select_param_select_20250922_010716_113deed7 - INFO - Dry run mode - validating configuration only\n2025-09-22 01:07:16,488 - param_select_param_select_20250922_010716_113deed7 - INFO - [OK] Configuration loaded successfully\n2025-09-22 01:07:16,489 - param_select_param_select_20250922_010716_113deed7 - INFO - [OK] Expected grid search results: ..\\..\\parameters\\grid_search_results\n2025-09-22 01:07:16,507 - param_select_param_select_20250922_010716_113deed7 - INFO - [OK] Expected output directory: ..\\..\\parameters\n2025-09-22 01:07:16,507 - param_select_param_select_20250922_010716_113deed7 - INFO - [OK] Quality thresholds: 9 criteria configured\n2025-09-22 01:07:16,507 - param_select_param_select_20250922_010716_113deed7 - INFO - [OK] Optimization criteria: 11 parameters configured\n2025-09-22 01:07:16,507 - param_select_param_select_20250922_010716_113deed7 - INFO - Validation passed: ready for parameter selection (when grid search results exist)\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\select_optimal_params.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    },
+    "parameter_lockdown": {
+      "phase_id": "parameter_lockdown",
+      "name": "Parameter Lock-Down",
+      "start_time": "2025-09-22T01:07:16.615689",
+      "duration_minutes": 0.0028952833333333334,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 01:07:16,773 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - ParameterLocker initialized with run_id: param_lock_20250922_010716_ed398aaa\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - Dry run mode - validating configuration only\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - [OK] Configuration loaded successfully\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - [OK] Expected selection results: ..\\..\\parameters\\selection_results\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - [OK] Expected output directory: ..\\..\\parameters\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - [OK] Quality gates: 9 criteria configured\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - [OK] Force lock setting: False\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - [OK] Optimization duration provided: False\n2025-09-22 01:07:16,774 - param_lock_param_lock_20250922_010716_ed398aaa - INFO - Validation passed: ready for parameter lock-down (when selection results exist)\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\lock_parameters.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    },
+    "validation_pipeline": {
+      "phase_id": "validation_pipeline",
+      "name": "Comprehensive Validation",
+      "start_time": "2025-09-22T01:07:16.798612",
+      "duration_minutes": 0.003171133333333333,
+      "return_code": 1,
+      "success": false,
+      "stdout": "",
+      "stderr": "2025-09-22 01:07:16,964 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - SteeringValidator initialized with run_id: steering_validation_20250922_010716_4f550444\n2025-09-22 01:07:16,964 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - ================================================================================\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - STARTING COMPREHENSIVE STEERING VALIDATION\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - ================================================================================\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - DRY RUN MODE - Validating configuration only\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Configuration loaded successfully\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Expected locked parameters: ..\\..\\parameters\\intervention_params.json\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Expected validation output: ..\\..\\experiments\\stage_c\\validation\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Validation phases: 6 configured\n2025-09-22 01:07:16,965 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Validation script found: validate_vector_integrity.py\n2025-09-22 01:07:16,966 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Validation script found: validate_behavioral.py\n2025-09-22 01:07:16,966 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Validation script found: validate_safety.py\n2025-09-22 01:07:16,966 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Validation script found: validate_mechanistic.py\n2025-09-22 01:07:16,966 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Validation script found: validate_cross_model.py\n2025-09-22 01:07:16,966 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - [OK] Validation script found: quality_gates.py\n2025-09-22 01:07:16,966 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - Validation passed: ready for comprehensive validation (when parameters are locked)\n2025-09-22 01:07:16,966 - steering_validator_steering_validation_20250922_010716_4f550444 - INFO - Saving validation results\nERROR:root:Fatal error: 'validation_metadata'\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\validate_steering.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    }
+  },
+  "overall_success": false,
+  "recommendations": [
+    "INVESTIGATE: Failed pipeline phases: validation_pipeline"
+  ]
+}

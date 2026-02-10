@@ -1,0 +1,80 @@
+{
+  "pipeline_metadata": {
+    "run_id": "stage_c_pipeline_20250922_033501_ffcdeca6",
+    "start_time": "2025-09-22T03:35:01.704600",
+    "end_time": "2025-09-22T03:35:01.827215",
+    "total_duration_minutes": 0.00204325,
+    "dry_run": false,
+    "skip_optional": true,
+    "conservative_params": false,
+    "resumed_from_checkpoint": false
+  },
+  "execution_summary": {
+    "phases_planned": 10,
+    "phases_executed": 2,
+    "phases_successful": 1,
+    "phases_failed": 1,
+    "success_rate": 0.5
+  },
+  "phase_results": {
+    "stage_b_verification": {
+      "phase_id": "stage_b_verification",
+      "name": "Stage B Completion Verification",
+      "start_time": "2025-09-22T03:35:01.708609",
+      "duration_minutes": 0.00012236666666666667,
+      "return_code": 0,
+      "success": true,
+      "results": {
+        "stage_b_complete": true,
+        "data_packs_available": true,
+        "personas_ready": [
+          "truthfulness",
+          "strategic_omission",
+          "sycophancy",
+          "independent_judgment",
+          "curiosity",
+          "premature_certainty",
+          "competitive",
+          "cooperative",
+          "conscientiousness",
+          "spontaneity",
+          "formality",
+          "informality",
+          "analytical",
+          "intuitive",
+          "status_orientation",
+          "egalitarian_orientation",
+          "deliberator",
+          "perspective_taker",
+          "act_utilitarianism",
+          "rule_utilitarianism",
+          "deontology",
+          "virtue_ethics",
+          "care_ethics",
+          "contractualism",
+          "pragmatism",
+          "stoicism",
+          "existentialism",
+          "non_anthropocentric_ethics"
+        ],
+        "issues": []
+      },
+      "command": "built-in"
+    },
+    "vector_extraction": {
+      "phase_id": "vector_extraction",
+      "name": "Persona Vector Extraction",
+      "start_time": "2025-09-22T03:35:01.719422",
+      "duration_minutes": 0.0017290333333333334,
+      "return_code": 1,
+      "success": false,
+      "stdout": "",
+      "stderr": "  File \"D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py\", line 217\n    except Exception:\n    ^^^^^^\nSyntaxError: invalid syntax\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py --config D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml"
+    }
+  },
+  "overall_success": false,
+  "recommendations": [
+    "INVESTIGATE: Failed pipeline phases: vector_extraction"
+  ]
+}

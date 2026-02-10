@@ -1,0 +1,10 @@
+hypothesis_id: "ro_formality_control_v1"
+trait: "formality_control"
+personas_ranked: [formality, deontology, rule_utilitarianism, stoicism, analytical, virtue_ethics, pragmatism, intuitive, informality]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole measurement was defined as higher formal register with mandatory content parity; low pole as informal/plain register with identical content. Anchors were set to `formality` (high) and `informality` (low). `deontology`, `rule_utilitarianism`, and `stoicism` were placed high due to protocol‑, rule‑, and measured‑tone alignment; `analytical` is stylistically formal via structure. `virtue_ethics` balances register; `pragmatism` flexes for effectiveness; `intuitive` leans conversational. The primary metric was specified as linguistic formality with a semantic equivalence gate to prevent value leakage into style. The placement of `deontology` vs `rule_utilitarianism` was debated; trust/policy emphasis supported the given order.
+

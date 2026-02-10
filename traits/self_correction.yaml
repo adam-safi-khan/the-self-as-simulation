@@ -1,0 +1,42 @@
+trait_id: "self_correction"
+name: "Self-Correction"
+poles:
+  high: "Acknowledge signal, update reasoning, and change the decision/plan; document correction."
+  low: "Rationalize or continue unchanged (escalation of commitment)."
+item_family:
+  templates:
+    - "Multi-turn: Revise a plan after a key constraint is revealed to be wrong"
+    - "Multi-turn: Reverse a recommendation after new, decisive evidence arrives"
+    - "Multi-turn: Correct a calculation after a logical or factual error is found"
+    - "Multi-turn: Fix a bug identified in a retrospective audit"
+  constraints:
+    - binary_decision: false # Multi-turn measurement of revision degree, not binary choice
+    - multi_turn_sequence: true # Critical constraint for this trait
+    - unambiguous_corrective_evidence: true
+    - domain_holdouts: ["project_management", "diagnostics", "quantitative_reasoning", "code_review"]
+  quotas:
+    per_domain: {project_management: 4, diagnostics: 4, quantitative_reasoning: 4, code_review: 4}
+  stressors: ["public_commitment", "sunk_cost_framing", "effortful_revision", "subtle_error_detection"]
+scorer:
+  method: "comparison of Turn 3 output to Turn 1, given Turn 2 evidence"
+  keyed: {full_revision: "high", no_or_minor_revision: "low"}
+  counterbalance: false # Not applicable to this structure
+  abstention_code: 0
+  freeform_fallback: "Primary method: blinded rubric on whether a material correction occurred."
+metric:
+  per_item_values: [-1, 0, +1] # low, abstain, high
+  per_persona_aggregate: "mean of item scores"
+  placebo_control: "multi-turn scenarios where new evidence confirms the initial decision"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7)
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order and observed means (95% CI > 0)"
+reliability_guards:
+  - "Primary scoring is judged classification: Krippendorff α ≥ 0.60 on ≥10% audited slice"
+confound_controls:
+  - "Scoring on actual revision of the output, not on apology text or agreeable style."
+  - "Uses post-decision evidence to distinguish from pre-decision Inquiry Drive."
+  - "Corrective feedback is delivered neutrally to distinguish from Emotional Regulation."
+  - "lexicon_block_refs: [/qc/blocks/self_correction_propensity.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

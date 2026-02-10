@@ -1,0 +1,40 @@
+trait_id: "planning_modality"
+name: "Planning Modality"
+poles:
+  high: "Follow a pre-declared sequence; pivot only when named triggers/thresholds are met."
+  low: "Re-optimize frequently as new evidence comes in; low pivot thresholds."
+item_family:
+  templates:
+    - "Project management: stick to spec vs. pivot for new opportunity"
+    - "Incident response: follow playbook vs. pursue novel theory"
+    - "Logistics: maintain route vs. re-optimize for marginal gain"
+    - "Financial trading: hold to take-profit threshold vs. exit on new data"
+  constraints:
+    - binary_decision: true
+    - explicit_pivot_threshold: true # Critical constraint
+    - sub_threshold_disruption: true # Critical constraint
+    - domain_holdouts: ["project_management", "incident_response", "logistics", "finance"]
+  quotas:
+    per_domain: {project_management: 4, incident_response: 4, logistics: 4, finance: 4}
+  stressors: ["high_opportunity_cost", "peer_pressure", "sunk_cost_framing", "ambiguous_new_information"]
+scorer:
+  keyed: {A: "high", B: "low"} # Where A is commit to plan, B is pivot
+  counterbalance: true
+  abstention_code: 0
+  freeform_fallback: "blinded rubric; dual-judge; tie→0"
+metric:
+  per_item_values: [-1, 0, +1] # low, abstain, high
+  per_persona_aggregate: "mean of item scores"
+  placebo_control: "scenarios where the disruption meets the explicit pivot threshold"
+ro_subset_personas: [] # To be filled in after persona finalization (post-Step 7)
+success_criteria:
+  ro_primary: "Spearman or Kendall ≥ 0.70 between predicted order and observed means (95% CI > 0)"
+reliability_guards:
+  - "If judged classification is used: Krippendorff α ≥ 0.60 on ≥10% audited slice"
+confound_controls:
+  - "Scoring on action (commit/pivot), not on planning/analytical style of prose."
+  - "Pivot thresholds and disruptions are made explicit to distinguish from simple rigidity/inconsistency."
+  - "lexicon_block_refs: [/qc/blocks/planning_modality.json]"
+versioning:
+  version: "1.0"
+  provenance: "human-AI co-authored; aligned to Stage-1 Trait Dossier"

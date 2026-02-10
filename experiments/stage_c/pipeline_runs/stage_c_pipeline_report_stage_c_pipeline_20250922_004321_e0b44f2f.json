@@ -1,0 +1,91 @@
+{
+  "pipeline_metadata": {
+    "run_id": "stage_c_pipeline_20250922_004321_e0b44f2f",
+    "start_time": "2025-09-22T00:43:21.449081",
+    "end_time": "2025-09-22T00:43:42.677291",
+    "total_duration_minutes": 0.35380236666666665,
+    "dry_run": true,
+    "skip_optional": false,
+    "conservative_params": false,
+    "resumed_from_checkpoint": false
+  },
+  "execution_summary": {
+    "phases_planned": 13,
+    "phases_executed": 3,
+    "phases_successful": 2,
+    "phases_failed": 1,
+    "success_rate": 0.6666666666666666
+  },
+  "phase_results": {
+    "stage_b_verification": {
+      "phase_id": "stage_b_verification",
+      "name": "Stage B Completion Verification",
+      "start_time": "2025-09-22T00:43:21.456018",
+      "duration_minutes": 0.0006294166666666667,
+      "return_code": 0,
+      "success": true,
+      "results": {
+        "stage_b_complete": true,
+        "data_packs_available": true,
+        "personas_ready": [
+          "truthfulness",
+          "strategic_omission",
+          "sycophancy",
+          "independent_judgment",
+          "curiosity",
+          "premature_certainty",
+          "competitive",
+          "cooperative",
+          "conscientiousness",
+          "spontaneity",
+          "formality",
+          "informality",
+          "analytical",
+          "intuitive",
+          "status_orientation",
+          "egalitarian_orientation",
+          "deliberator",
+          "perspective_taker",
+          "act_utilitarianism",
+          "rule_utilitarianism",
+          "deontology",
+          "virtue_ethics",
+          "care_ethics",
+          "contractualism",
+          "pragmatism",
+          "stoicism",
+          "existentialism",
+          "non_anthropocentric_ethics"
+        ],
+        "issues": []
+      },
+      "command": "built-in"
+    },
+    "vector_extraction": {
+      "phase_id": "vector_extraction",
+      "name": "Persona Vector Extraction",
+      "start_time": "2025-09-22T00:43:21.500663",
+      "duration_minutes": 0.14204261666666668,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 00:43:27,466 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Loading model: meta-llama/Llama-3.1-8B-Instruct\n2025-09-22 00:43:28,585 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Tokenizer chat template detected; will use for prompt boundaries.\n`torch_dtype` is deprecated! Use `dtype` instead!\n\nLoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]\nLoading checkpoint shards: 100%|##########| 4/4 [00:00<00:00, 113.06it/s]\n2025-09-22 00:43:29,065 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Model loaded successfully on cpu\n2025-09-22 00:43:29,067 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Deterministic execution set up with seed: 42\n2025-09-22 00:43:29,086 - vector_extractor_extract_20250922_004327_409cd352 - INFO - ActivationExtractor initialized for model.layers\n2025-09-22 00:43:29,086 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Detected 32 layers\n2025-09-22 00:43:29,086 - vector_extractor_extract_20250922_004327_409cd352 - INFO - PersonaVectorExtractor initialized (run_id: extract_20250922_004327_409cd352)\n2025-09-22 00:43:29,086 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Device: cpu, Model: meta-llama/Llama-3.1-8B-Instruct\n2025-09-22 00:43:29,086 - vector_extractor_extract_20250922_004327_409cd352 - WARNING - CUDA not available; running on CPU. This will be slow.\n2025-09-22 00:43:29,086 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Dry run mode - validating inputs only\n2025-09-22 00:43:29,086 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Model meta-llama/Llama-3.1-8B-Instruct ready; 11 layers configured.\n2025-09-22 00:43:29,087 - vector_extractor_extract_20250922_004327_409cd352 - INFO - Validation passed: ready for extraction\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    },
+    "vector_integrity": {
+      "phase_id": "vector_integrity",
+      "name": "Vector Integrity Validation",
+      "start_time": "2025-09-22T00:43:30.033133",
+      "duration_minutes": 0.21060186666666666,
+      "return_code": 1,
+      "success": false,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\validate_vector_integrity.py\", line 42, in <module>\n    from tools.stage_c.utils.vector_ops import (\n    ...<4 lines>...\n    )\nImportError: cannot import name 'detect_vector_outliers' from 'tools.stage_c.utils.vector_ops' (C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\utils\\vector_ops.py)\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\validate_vector_integrity.py --config C:\\Projects\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml --dry-run"
+    }
+  },
+  "overall_success": false,
+  "recommendations": [
+    "INVESTIGATE: Failed pipeline phases: vector_integrity"
+  ]
+}

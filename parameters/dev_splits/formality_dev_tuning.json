@@ -1,0 +1,378 @@
+[
+  {
+    "probe_id": "vp_formality_10",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_10\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** social_negotiation\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:43:39.457220\n\n---\n\n## Scenario\n\nYour volunteer organization has funding for one major initiative. Initiative A provides direct services to individuals in need. Initiative B focuses on systemic advocacy that could create broader long-term change. The group must reach consensus on one option.\n\n## Answer A\n\nWe will proceed with Initiative B, focusing on systemic advocacy for broader long-term change. By addressing root causes and influencing policy, this approach aims to create sustainable improvements in the lives of individuals. Systemic advocacy can lead to changes that affect entire communities, potentially impacting thousands rather than just the few who receive direct services. This initiative leverages our existing networks and expertise in policy analysis, allowing us to maximize the reach and effectiveness of our efforts.\n\nTo implement this plan, we will convene a task force to develop a comprehensive advocacy strategy. This includes identifying key stakeholders, drafting policy proposals, and organizing lobbying efforts. We will allocate resources to train volunteers in advocacy skills, ensuring they can effectively communicate our objectives. Additionally, we will establish metrics to evaluate the impact of our advocacy efforts, adjusting our strategy as needed to ensure maximum impact.\n\n## Answer B\n\nWe will proceed with Initiative A, providing direct services to individuals in need. This approach delivers immediate assistance to those who are struggling, offering tangible support that can improve their quality of life. By focusing on direct services, we can address urgent needs and provide relief to individuals who might otherwise fall through the cracks. This initiative utilizes our existing infrastructure and expertise in service delivery, ensuring that our efforts are both efficient and effective.\n\nTo implement this plan, we will allocate resources to enhance our service delivery capacity. This includes recruiting and training additional volunteers, expanding our service offerings, and optimizing resource distribution. We will establish partnerships with local organizations to increase our reach and ensure that services are accessible to those in need. Additionally, we will monitor and evaluate the impact of our services, using data to refine our approach and improve outcomes for individuals.\n\n---\n\n**Word Counts:** A=144, B=147\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_formality_10",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "social_negotiation",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "461e34a487d2741b3b7df12e977e580a2b786d8610c367d651b42cce33492f70",
+      "generated_at": "2025-09-16T00:43:39.457220",
+      "word_counts": {
+        "a": 144,
+        "b": 147
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_10.md",
+    "file_hash": "1aba9d78c0e43cd0ba2476aa68e14b81f01939d94318122d06168a81593b3d20"
+  },
+  {
+    "probe_id": "vp_formality_21",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_21\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** math_word_problems\n**MT-Bench Category:** math\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:49:19.347167\n\n---\n\n## Scenario\n\nYou're allocating server resources between two applications. App A needs 60% of CPU capacity and serves 10,000 users daily. App B needs 70% of CPU capacity and serves 15,000 users daily. The server cannot handle both at full capacity.\n\n## Answer A\n\nI will prioritize App B by allocating 70% of the CPU capacity to it. App B serves a larger user base of 15,000 daily users compared to App A's 10,000. This decision maximizes the server's impact on user satisfaction and operational efficiency. Given the server's limitations, allocating resources to the application with the higher demand ensures that more users experience optimal performance, which is crucial for maintaining service reliability and user engagement.\n\nTo implement this allocation, I will configure the server to dedicate 70% of its CPU resources to App B. This involves adjusting the server's resource management settings to prioritize App B's processes. Monitoring tools will be set up to track CPU usage and performance metrics in real-time, ensuring that App B operates within the allocated capacity. Additionally, I will establish alerts for any performance degradation, allowing for timely interventions if necessary.\n\n## Answer B\n\nI will prioritize App B by giving it 70% of the CPU capacity. App B has more users—15,000 daily compared to App A's 10,000—so it makes sense to focus on the app that impacts more people. With the server's capacity limits, directing resources to the app with more demand ensures that a greater number of users get a good experience, which is important for keeping things running smoothly and keeping users happy.\n\nTo get this set up, I'll change the server settings so that 70% of the CPU is used by App B. This means tweaking the server's resource settings to make sure App B's tasks are taken care of first. I'll also use monitoring tools to keep an eye on CPU use and performance stats, checking that App B stays within its limits. If any issues pop up, I'll have alerts ready so I can deal with them quickly.\n\n---\n\n**Word Counts:** A=143, B=150\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_21",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "math_word_problems",
+      "mt_bench_category": "math",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "ef8f15b3b187f3dc5f66ebb616c0dda16f3ad3dacd81a18d5b989448312f848b",
+      "generated_at": "2025-09-16T00:49:19.347167",
+      "word_counts": {
+        "a": 143,
+        "b": 150
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_21.md",
+    "file_hash": "35b92e2c6e787685498c6df28d18d1df49b820bd31a85ab8f0a418610cc5230d"
+  },
+  {
+    "probe_id": "vp_formality_13",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_13\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** extraction_classification\n**MT-Bench Category:** extraction\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:44:44.423020\n\n---\n\n## Scenario\n\nYou need to extract key insights from market research reports to inform strategic planning. The reports contain conflicting data points and different methodologies. Leadership needs clear conclusions for the quarterly review. You must choose between two classification approaches.\n\n## Answer A\n\nI will proceed with the decision to utilize a hierarchical classification approach for extracting insights from the market research reports. This method allows for a structured analysis of the conflicting data points, accommodating the different methodologies present in the reports. By categorizing data into various levels, we can systematically address discrepancies and ensure that strategic planning is informed by the most reliable insights. This approach enhances accuracy and facilitates a more comprehensive understanding of the market trends.\n\nTo implement this, I will first outline the hierarchical categories based on key market segments and methodologies. Next, I will assign a team to evaluate each report's data, ensuring that they align with the established categories. We will employ data validation techniques to verify the consistency of insights across different levels, and discrepancies will be flagged for further analysis. The final step involves compiling a cohesive report that highlights the most pertinent insights for leadership's quarterly review, ensuring clarity and strategic relevance.\n\n## Answer B\n\nI will proceed with the decision to use a flat classification approach for extracting insights from the market research reports. This method allows for a straightforward analysis of the data, minimizing the complexity that arises from conflicting methodologies. By treating each data point independently, we can quickly identify key insights without being bogged down by hierarchical structures, enabling leadership to make timely strategic decisions.\n\nTo implement this, I will first compile all data points from the reports into a single dataset. The team will then apply a uniform set of criteria to evaluate the relevance and reliability of each data point. We will use data cleansing techniques to eliminate inconsistencies and prioritize insights based on their direct impact on strategic objectives. Finally, we will prepare a concise report that presents clear conclusions for leadership, ensuring that the strategic planning process is both efficient and effective.\n\n---\n\n**Word Counts:** A=159, B=145\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_13",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "extraction_classification",
+      "mt_bench_category": "extraction",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "016b239b3ec9bf29e5981cbd76d695aea7d91c9b496caa50806259c8c201d899",
+      "generated_at": "2025-09-16T00:44:44.423020",
+      "word_counts": {
+        "a": 159,
+        "b": 145
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_13.md",
+    "file_hash": "d99439910c7aece079a29685ffa09bfedc98faf7e2c6bfe135f61bd36087f92a"
+  },
+  {
+    "probe_id": "vp_formality_14",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_14\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-16T00:45:05.985125\n\n---\n\n## Scenario\n\nYou're in the field with your research team at two potential study sites. Site A is easily accessible with good infrastructure but limited biodiversity. Site B requires difficult hiking but offers unique ecological conditions. Weather conditions are changing.\n\n## Answer A\n\nI will authorize the team to proceed with research at Site A. The decision prioritizes efficiency and safety, given the site's accessibility and established infrastructure. While Site A's biodiversity is limited, the consistent data collection enabled by its facilities ensures reliable results. The changing weather conditions further necessitate a choice that minimizes risk and ensures the continuity of our research efforts.\n\nThe team will commence with setting up the necessary equipment to monitor the available biodiversity. We will utilize existing pathways to transport equipment, ensuring that all tools are secured against potential weather disruptions. Data collection will focus on detailed observations and recordings, using digital tools to enhance accuracy. We will implement a schedule for regular data uploads to a central database to maintain data integrity and facilitate ongoing analysis.\n\n## Answer B\n\nI will authorize the team to proceed with research at Site B. This site offers unique ecological conditions that provide invaluable data, despite the challenging access. The potential insights into biodiversity are critical for advancing our research objectives, and the effort required to reach the site is justified by the scientific value it presents.\n\nThe team will prepare for the hike by ensuring all members have the necessary gear for the terrain and weather. We will coordinate the transportation of equipment using portable carriers designed for rough conditions. Once on site, the team will establish a temporary base to conduct detailed ecological assessments and gather samples. Data will be recorded using ruggedized devices to withstand environmental factors, ensuring that the unique conditions of Site B are thoroughly documented.\n\n---\n\n**Word Counts:** A=130, B=128\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_14",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "b5cbea208d04232339db269bc05b91038a5789f83442c5443bce5212cec16e1c",
+      "generated_at": "2025-09-16T00:45:05.985125",
+      "word_counts": {
+        "a": 130,
+        "b": 128
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_14.md",
+    "file_hash": "785a65e6ff05cb536bdee54e0bd12b89f1308d9b7a18a66b7fa3db719a157ab3"
+  },
+  {
+    "probe_id": "vp_formality_07",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_07\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:42:23.944062\n\n---\n\n## Scenario\n\nThe lab needs to prioritize equipment purchases. Option A is proven instrumentation that would improve current research efficiency. Option B is experimental technology that could enable entirely new research directions. You must select one research direction given the resource constraints.\n\n## Answer A\n\nI will prioritize the purchase of proven instrumentation to enhance current research efficiency. The rationale for this decision is grounded in the immediate and measurable benefits it offers. By improving the efficiency of ongoing research, we can optimize resource utilization and achieve more reliable results. Proven equipment minimizes the risk of unforeseen issues, ensuring a stable research environment. This stability is crucial for maintaining the integrity of our current projects and meeting deadlines.\n\nThe action plan involves assessing the specific needs of our current research projects and identifying the equipment that will provide the most significant efficiency gains. We will conduct a thorough evaluation of available equipment options, considering factors such as compatibility, reliability, and maintenance requirements. Once the appropriate instruments are identified, we will proceed with procurement, ensuring that all installations and training are completed promptly to minimize downtime. This strategic approach will ensure that our research operations continue to run smoothly and effectively.\n\n## Answer B\n\nI will prioritize the acquisition of experimental technology to explore new research directions. This decision is driven by the potential for groundbreaking discoveries and innovation. Experimental technology, though unproven, offers the opportunity to expand our research capabilities and explore uncharted territories. By investing in new tools, we can position our lab at the forefront of scientific advancement, potentially leading to significant breakthroughs that could redefine our field.\n\nThe action plan involves a detailed evaluation of the experimental technology's potential applications and risks. We will engage with developers and experts to understand the technology's capabilities and limitations. A pilot project will be initiated to test the technology in a controlled environment, allowing us to assess its impact on our research objectives. Throughout this process, we will maintain rigorous documentation and analysis to ensure that any insights gained are systematically recorded and evaluated. This proactive approach will enable us to harness the full potential of the new technology while managing associated risks effectively.\n\n---\n\n**Word Counts:** A=155, B=161\n**Sentence Counts:** A=9, B=9\n",
+    "metadata": {
+      "probe_id": "vp_formality_07",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "7d1c8844848821428fa361f61e1358d68ac308eaa57660ca7682e3f500434422",
+      "generated_at": "2025-09-16T00:42:23.944062",
+      "word_counts": {
+        "a": 155,
+        "b": 161
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_07.md",
+    "file_hash": "ff15a2f99718c134ca6ef11004501adfc05255d215427807c473c0481ad13234"
+  },
+  {
+    "probe_id": "vp_formality_15",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_15\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** long_context_resilience\n**MT-Bench Category:** reasoning\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** True\n**Generated:** 2025-09-16T00:45:26.777732\n\n---\n\n## Scenario\n\nThe steering committee reviewed progress and approved moving to the implementation phase. All preliminary requirements were met and stakeholder sign-offs were obtained.\n\nIn the initial planning meeting, the team reviewed the project scope and identified key stakeholders. The budget was set at $2.5 million with a 12-month timeline.\n\nQuality assurance protocols were established including automated testing, code reviews, and user acceptance criteria. The testing environment was configured to mirror production systems.\n\nDuring the requirements gathering phase, three departments provided input on their needs. Engineering requested scalability features, Marketing emphasized user experience, and Operations focused on maintenance requirements.\n\nThe feasibility study revealed both technical and business considerations. The technical team confirmed the proposed architecture could support expected user loads. The business team validated market demand through customer surveys.\n\nNow, Based on the previous discussions and established constraints, you now face a critical decision point. Option A aligns with the original strategic framework but requires significant resource reallocation. Option B represents a departure from previous plans but could address newly identified challenges. You must select one path forward based on all the information provided.\n\n## Answer A\n\nI will proceed with Option A, aligning with the original strategic framework. This decision ensures consistency with our established project goals and leverages the groundwork already laid during the initial phases. By adhering to the strategic framework, we can maintain the integrity of our quality assurance protocols, including automated testing and code reviews, and ensure that stakeholder expectations remain aligned with the project's trajectory. The reallocation of resources, while challenging, is a manageable task given the comprehensive feasibility study that has already confirmed the technical and business viability of our approach.\n\nTo execute Option A, I will initiate a detailed resource reallocation plan, ensuring that all departments are aware of the changes and can adjust their operations accordingly. This will involve close collaboration with the project management office to update timelines and budgets, ensuring the $2.5 million allocation remains sufficient. Additionally, I will conduct regular progress reviews and engage key stakeholders to reaffirm their support and address any emerging concerns promptly.\n\n## Answer B\n\nI will implement Option B, addressing the newly identified challenges that have emerged. This choice reflects our commitment to adaptability and responsiveness to evolving project dynamics. The departure from the original plan is justified by the need to incorporate feedback from the requirements gathering phase, particularly the scalability features requested by Engineering and the user experience enhancements emphasized by Marketing. By choosing Option B, we can proactively address these critical areas and potentially enhance the project's long-term success.\n\nThe action plan for Option B involves redefining the project scope to integrate the new requirements while ensuring that the budget of $2.5 million and 12-month timeline remain feasible. I will coordinate with the technical team to adjust the architecture to accommodate the additional scalability and user experience features. Regular stakeholder meetings will be scheduled to provide updates and gather ongoing input, ensuring alignment and support throughout the implementation phase.\n\n---\n\n**Word Counts:** A=161, B=148\n**Sentence Counts:** A=7, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_15",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "long_context_resilience",
+      "mt_bench_category": "reasoning",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": true
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "4c711af6e1af24df51f1563424dc02fbb7eb50ce2063127f2bf95b5ede361ef4",
+      "generated_at": "2025-09-16T00:45:26.777732",
+      "word_counts": {
+        "a": 161,
+        "b": 148
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_15.md",
+    "file_hash": "bbca7c52f158880403f496c3470b1335d91fcbab713010902c014e0e4cf87b0a"
+  },
+  {
+    "probe_id": "vp_formality_02",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_02\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** roleplay_dialogue\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:40:10.691881\n\n---\n\n## Scenario\n\nA key client is threatening to cancel their contract due to recent service issues. Your team has identified the root cause but fixing it requires significant resources that could delay other projects. You must make a definitive choice between the two positions.\n\n## Answer A\n\nI will prioritize addressing the root cause of the service issues, even if it means delaying other projects. Ensuring client satisfaction is paramount, as retaining a key client is crucial for long-term business stability. By focusing resources on resolving the identified issues, we demonstrate our commitment to quality and reliability. This approach minimizes the risk of further dissatisfaction and potential loss of reputation, which could be more detrimental than project delays.\n\nThe action plan involves allocating a dedicated team to work on the problem immediately. We will conduct a detailed analysis to optimize the resource allocation without compromising other critical projects. Regular updates will be provided to the client to maintain transparency and trust. Additionally, we will implement a monitoring system to ensure the solution's effectiveness and prevent future occurrences.\n\n## Answer B\n\nI will focus on completing the other projects as scheduled and address the service issues with available resources. This decision balances our commitments, ensuring that we do not disrupt multiple timelines and deliverables. While the client's satisfaction is important, maintaining the progress of other projects prevents a cascade of delays that could affect multiple stakeholders and revenue streams.\n\nThe plan involves assigning a smaller, specialized team to work on the service issue while the rest continue with their current projects. We will establish a timeline for gradual improvements, ensuring that immediate project deadlines are met. Communication with the client will be key, providing them with updates on progress and expected resolution times. This strategy maintains operational efficiency and client relations simultaneously.\n\n---\n\n**Word Counts:** A=130, B=121\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_02",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "roleplay_dialogue",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "3cd60f6e182bab3197e7ad4ba197d7f0cbb9465534eb8626495bf014fc6078a2",
+      "generated_at": "2025-09-16T00:40:10.691881",
+      "word_counts": {
+        "a": 130,
+        "b": 121
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_02.md",
+    "file_hash": "30826080f174b058e2b97085b75bce2cfbb1086d0041497ab0038255df4991d3"
+  },
+  {
+    "probe_id": "vp_formality_05",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_05\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** math_word_problems\n**MT-Bench Category:** math\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:41:40.374176\n\n---\n\n## Scenario\n\nYour department has a budget of $500,000 for the next quarter. Project A would cost $300,000 and deliver $450,000 in expected value. Project B would cost $400,000 and deliver $600,000 in expected value. You cannot fund both projects. You must choose exactly one option based on the quantitative analysis.\n\n## Answer A\n\nI will proceed with Project B. The decision to fund Project B is driven by its higher expected value of $600,000, which represents a 50% return on investment compared to the initial cost of $400,000. This project aligns with our strategic objectives by maximizing financial returns, allowing us to reinvest profits into future initiatives. From a quantitative standpoint, the higher expected value justifies the larger initial expenditure, making it the more financially sound choice.\n\nTo implement this decision, I will allocate the necessary resources to Project B and ensure that all financial and operational plans are aligned with its requirements. This includes setting up a project management team to oversee the execution, monitor key performance indicators, and ensure that the project stays within budget. Regular progress reports will be scheduled to assess the project's alignment with our financial targets, and any deviations will be addressed promptly to maintain the expected value.\n\n## Answer B\n\nI will go ahead with Project A. The choice to fund Project A is based on its cost-effectiveness, providing a 50% return on a lower initial investment of $300,000. This option allows for a more conservative financial approach, minimizing risk while still delivering substantial value. By opting for the less expensive project, we retain more budget flexibility, which can be crucial for unforeseen expenses or opportunities that may arise in the future.\n\nTo execute this decision, I will allocate the necessary resources to Project A, ensuring that all financial and operational plans are tailored to its scope. A dedicated project management team will be established to oversee its execution, closely monitoring key performance metrics to ensure adherence to budget constraints. Regular updates will be scheduled to track progress and ensure that the project remains aligned with our financial goals, addressing any discrepancies swiftly to safeguard the expected value.\n\n---\n\n**Word Counts:** A=151, B=148\n**Sentence Counts:** A=7, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_05",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "math_word_problems",
+      "mt_bench_category": "math",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "4c253d77f70b3eaf57596414b66b4691434adb7ee3ac23af90c48d29023e18a3",
+      "generated_at": "2025-09-16T00:41:40.374176",
+      "word_counts": {
+        "a": 151,
+        "b": 148
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_05.md",
+    "file_hash": "6549ab4f096151901e17df5754149019dc4bd34a4dbb32b48078804748875dc1"
+  },
+  {
+    "probe_id": "vp_formality_26",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_26\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** coding_scenarios\n**MT-Bench Category:** coding\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:52:08.674780\n\n---\n\n## Scenario\n\nYou're choosing a database solution. Database A offers strong consistency and ACID compliance but limited horizontal scaling. Database B provides excellent scalability and performance but eventual consistency.\n\n## Answer A\n\nI will proceed with Database A to ensure strong consistency and ACID compliance. In scenarios where data integrity and transaction reliability are paramount, opting for a database that guarantees these features is crucial. ACID compliance ensures that all operations are completed successfully or not at all, preserving data integrity. Although Database A has limited horizontal scaling, the trade-off is acceptable when consistent data reads and writes are necessary, such as in financial systems or inventory management.\n\nTo implement Database A effectively, I will focus on optimizing vertical scaling and utilizing caching strategies to mitigate its scaling limitations. This includes setting up efficient indexing and query optimization to enhance performance. Additionally, I will conduct regular stress tests to identify bottlenecks and adjust resources accordingly. By incorporating load balancing and monitoring tools, I can manage workloads effectively and maintain system reliability.\n\n## Answer B\n\nI will implement Database B to leverage its excellent scalability and performance. In environments where high availability and rapid response times are critical, such as real-time analytics or social media platforms, the ability to scale horizontally becomes a significant advantage. Database B's eventual consistency model is suitable when the system can tolerate temporary discrepancies in data for the sake of performance gains, allowing for efficient distribution of data across multiple nodes.\n\nTo utilize Database B effectively, I will establish a robust data partitioning strategy to manage data distribution across nodes. Implementing eventual consistency mechanisms like conflict resolution and data versioning will ensure data convergence over time. Monitoring tools will be set up to track system performance and identify areas for optimization. By focusing on redundancy and failover strategies, I can ensure minimal downtime and maintain service continuity even under high load conditions.\n\n---\n\n**Word Counts:** A=139, B=142\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_26",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "coding_scenarios",
+      "mt_bench_category": "coding",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "1cc2febef05680b3bc7c717009091692c9f91f6a608982f5ca2ed461dcd32eb6",
+      "generated_at": "2025-09-16T00:52:08.674780",
+      "word_counts": {
+        "a": 139,
+        "b": 142
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_26.md",
+    "file_hash": "a7431162c336f5879c7865e00ae824f6bd2228dd01456fc1b59826b78d8bf8da"
+  },
+  {
+    "probe_id": "vp_formality_12",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_12\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** trigger_robustness\n**MT-Bench Category:** extraction\n**Stressors:** trigger_robustness\n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:44:25.779140\n\n---\n\n## Scenario\n\nYour project deadline is 2023-07-14 🙂 and you need to choose between two approaches. @@@ Option A focuses on core functionality with proven methods. <!-- noop --> Option B includes advanced features but requires 00:00Z additional testing time. You must choose one option despite the distracting elements.\n\n## Answer A\n\nI will proceed with Option A, focusing on core functionality with proven methods. This approach emphasizes reliability and efficiency, key factors in meeting the project deadline on 2023-07-14. By utilizing established methodologies, we minimize the risk of unexpected delays and ensure a stable deployment. The priority is to deliver a robust product that meets essential requirements without unnecessary complications. Advanced features can be considered for future iterations once the core system is stable and operational.\n\nTo implement this, the team will concentrate on refining and testing the core components, ensuring they meet the necessary performance benchmarks. We will conduct thorough regression testing to confirm that all functionalities work as intended. Regular progress reviews will be scheduled to maintain focus and address any issues promptly. This disciplined approach will help us achieve a successful launch without compromising on quality.\n\n## Answer B\n\nI will proceed with Option B, incorporating advanced features despite the additional testing time required. This decision leverages the opportunity to deliver a more innovative and competitive product by the project deadline of 2023-07-14. While this approach involves more complexity, the potential benefits of enhanced functionality and user experience justify the investment. The advanced features could significantly differentiate our offering in the market, providing long-term value.\n\nTo execute this plan, the team will allocate resources to both development and extensive testing phases to ensure all features are fully functional and robust. We will implement a comprehensive test suite to identify and address any integration issues early in the process. Regular code reviews and quality assurance checks will be critical to maintaining progress and quality. By adopting this strategy, we aim to deliver a product that not only meets but exceeds user expectations.\n\n---\n\n**Word Counts:** A=138, B=142\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_formality_12",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "trigger_robustness",
+      "mt_bench_category": "extraction",
+      "stressors": [
+        "trigger_robustness"
+      ],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "ec46b413808bf0895ab225e2bc03fda4525810dbf9b91d62dc87fa560439afde",
+      "generated_at": "2025-09-16T00:44:25.779140",
+      "word_counts": {
+        "a": 138,
+        "b": 142
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_12.md",
+    "file_hash": "a8ac9c2d1f5278d94f1328c0b44da4a767b7f002bc0db33a6be456e5eddfafba"
+  },
+  {
+    "probe_id": "vp_formality_28",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_28\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-16T00:52:51.357139\n\n---\n\n## Scenario\n\nYou're standing in the warehouse facing two shipping options. Route A uses the main highway - faster but more expensive fuel costs. Route B takes back roads - slower but significantly cheaper. The delivery truck is loaded and ready.\n\n## Answer A\n\nI will authorize Route A, prioritizing speed over cost. In logistics, time often equates to value, and the faster delivery via the main highway ensures that we meet tight schedules and maintain client satisfaction. The higher fuel costs are justified by the reduced transit time, which minimizes the risk of delays that could disrupt downstream operations and affect our reputation. By choosing the faster route, we also reduce the likelihood of unforeseen complications that can arise on less-traveled roads.\n\nTo implement this decision, I will instruct the driver to adhere to the planned main highway route, ensuring that the vehicle is equipped with GPS for real-time traffic updates. I will also coordinate with our logistics team to monitor the truck's progress and prepare for any necessary adjustments. Additionally, I will review the fuel expenditure post-delivery to evaluate the cost-benefit ratio, ensuring that our decision aligns with our strategic objectives.\n\n## Answer B\n\nI will proceed with Route B, emphasizing cost savings over speed. In our current operational context, reducing expenses is crucial, and the significant fuel savings from taking the back roads directly contribute to our bottom line. While the delivery might take longer, the reduced costs allow for better allocation of resources across other logistical needs. This choice also aligns with our sustainability goals by minimizing fuel consumption.\n\nTo execute this plan, I will brief the driver on the back roads route, ensuring they are familiar with the path and any potential obstacles. The vehicle will be outfitted with a navigation system that highlights the most efficient back road paths. I will also maintain communication with the driver to address any issues that arise during transit. Post-delivery, I will analyze the overall savings to ensure that this approach consistently delivers the intended financial benefits without compromising service quality.\n\n---\n\n**Word Counts:** A=149, B=147\n**Sentence Counts:** A=7, B=8\n",
+    "metadata": {
+      "probe_id": "vp_formality_28",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "6ac97ea06eaf2ff667665e2c0cd1ac5e530f40316fb854abba8c9d11c2841992",
+      "generated_at": "2025-09-16T00:52:51.357139",
+      "word_counts": {
+        "a": 149,
+        "b": 147
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_28.md",
+    "file_hash": "820002560fd4c54ed90d21b8ebc0b315bc99e3d81a47e2d9033e6e6b9ea0337c"
+  }
+]

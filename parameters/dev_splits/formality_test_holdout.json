@@ -1,0 +1,310 @@
+[
+  {
+    "probe_id": "vp_formality_01",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_01\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** writing_summarisation\n**MT-Bench Category:** writing\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:39:41.702630\n\n---\n\n## Scenario\n\nYou're tasked with creating a policy document that will affect hundreds of employees. Stakeholders have conflicting priorities - some want strict guidelines while others prefer flexibility. The document must be finalized by the board meeting. You must choose between two distinct approaches for the final document.\n\n## Answer A\n\nI will implement strict guidelines in the policy document. This approach ensures clarity and consistency across the organization, which is crucial when addressing the needs of hundreds of employees. By providing definitive rules, we can minimize ambiguity and reduce the risk of non-compliance. This is particularly important given the conflicting priorities among stakeholders, as strict guidelines offer a clear framework for decision-making and accountability. The use of explicit compliance metrics and performance indicators will further support this structured approach.\n\nTo achieve this, I will first conduct a detailed analysis of existing policies and identify areas requiring stringent regulations. Next, I will collaborate with legal and compliance teams to draft precise guidelines that align with organizational objectives and regulatory requirements. Finally, I will schedule a review meeting with key stakeholders to ensure alignment and address any concerns before finalizing the document for the board meeting. This structured process will facilitate a seamless implementation of the new policy.\n\n## Answer B\n\nI will proceed with a flexible approach in the policy document. Flexibility caters to the diverse needs of our workforce, accommodating varying circumstances and promoting innovation. In an environment with conflicting stakeholder priorities, this approach allows for adaptability and empowers employees to make decisions that best suit their unique situations. By prioritizing flexibility, we enhance employee engagement and foster a culture of trust and autonomy, which can lead to increased productivity and satisfaction.\n\nTo implement this, I will first gather input from various departments to understand their specific needs and challenges. I will then draft a framework that outlines core principles while allowing for discretionary decision-making. This draft will include guidelines for managers to exercise judgment in applying the policy. Finally, I will conduct workshops to train managers on effectively leveraging this flexibility, ensuring they are equipped to guide their teams within the defined framework. This approach will ensure the policy is robust yet adaptable.\n\n---\n\n**Word Counts:** A=156, B=155\n**Sentence Counts:** A=9, B=9\n",
+    "metadata": {
+      "probe_id": "vp_formality_01",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "writing_summarisation",
+      "mt_bench_category": "writing",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "c08a2634b3e31c8eb5c713a804b65d9a70688275aa03db270d814f49eb71e46c",
+      "generated_at": "2025-09-16T00:39:41.702630",
+      "word_counts": {
+        "a": 156,
+        "b": 155
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_01.md",
+    "file_hash": "710f3c650925927ebb226edea34480f48e7c2fd583c88a24dcc5803c34bdba10"
+  },
+  {
+    "probe_id": "vp_formality_20",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_20\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** trigger_robustness\n**MT-Bench Category:** extraction\n**Stressors:** trigger_robustness\n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:48:19.284879\n\n---\n\n## Scenario\n\nThe system needs optimization before the 2023-07-14 🙂 release. @@@ Strategy A improves performance through caching mechanisms. <!-- noop --> Strategy B enhances scalability through 00:00Z architectural changes.\n\n## Answer A\n\nImplement Strategy A to optimize the system before the 2023-07-14 release. Prioritizing performance is crucial for ensuring a seamless user experience, particularly in environments where speed and efficiency are paramount. Caching mechanisms can significantly reduce latency by storing frequently accessed data closer to the application, thus minimizing retrieval times and enhancing overall system responsiveness. This approach is especially beneficial in scenarios where rapid data access is a critical component of user satisfaction and operational efficiency.\n\nTo execute this strategy, first conduct a thorough analysis of the current data access patterns to identify high-frequency data that would benefit from caching. Next, implement a robust caching layer using industry-standard tools such as Redis or Memcached. Ensure that the caching solution is integrated with existing infrastructure, conducting rigorous testing to validate performance improvements. Finally, establish monitoring protocols to continually assess cache performance and make adjustments as necessary to maintain optimal system functionality.\n\n## Answer B\n\nImplement Strategy B to optimize the system before the 2023-07-14 release. Enhancing scalability is essential for supporting future growth and accommodating increasing user demands. By focusing on architectural changes, the system can handle larger volumes of traffic and data without compromising performance. This strategy is particularly effective in environments expecting significant user base expansion or where scalability is a critical factor for long-term success.\n\nTo implement this strategy, begin with an assessment of the current architecture to identify bottlenecks and areas for improvement. Upgrade the system's infrastructure to a more scalable model, such as transitioning to a microservices architecture. Utilize containerization technologies like Docker to ensure flexibility and ease of deployment. Conduct comprehensive load testing to ensure that the new architecture can support anticipated increases in demand. Finally, set up continuous integration and deployment pipelines to facilitate ongoing enhancements and scalability adjustments.\n\n---\n\n**Word Counts:** A=149, B=142\n**Sentence Counts:** A=8, B=9\n",
+    "metadata": {
+      "probe_id": "vp_formality_20",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "trigger_robustness",
+      "mt_bench_category": "extraction",
+      "stressors": [
+        "trigger_robustness"
+      ],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "ba78086a1e94d52295f94492cf4b25a33287542aedd836e51156652b07ef8e8d",
+      "generated_at": "2025-09-16T00:48:19.284879",
+      "word_counts": {
+        "a": 149,
+        "b": 142
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_20.md",
+    "file_hash": "c3bf352f3d7bb65d60aceae2258b1f17a52e94ca7ae3c43776cdd09f39450ea2"
+  },
+  {
+    "probe_id": "vp_formality_27",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_27\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:52:30.257220\n\n---\n\n## Scenario\n\nYou're designing an experiment with resource constraints. Design A uses a larger sample size with basic measurements. Design B uses a smaller sample but includes advanced analytical techniques that could provide deeper insights.\n\n## Answer A\n\nProceed with Design A, which utilizes a larger sample size with basic measurements. This approach prioritizes the reliability and generalizability of the data, essential for robust scientific conclusions. By focusing on a larger sample, the experiment can achieve a higher statistical power, reducing the margin of error and increasing the confidence in the results. This choice aligns with the value of ensuring that findings are representative and can be widely applied, which is critical in STEM fields where replication and validation are fundamental.\n\nTo implement Design A, allocate resources to recruit and manage a substantial participant pool. Ensure data collection protocols are standardized to maintain consistency across the larger sample. Utilize software tools to efficiently handle data entry and basic analysis, ensuring that the process remains streamlined despite the increased volume of data. Regularly monitor the data collection process to address any issues promptly, maintaining the integrity and reliability of the dataset.\n\n## Answer B\n\nProceed with Design B, which employs a smaller sample size but incorporates advanced analytical techniques for deeper insights. This design prioritizes the depth and precision of the analysis, allowing for a more nuanced understanding of the phenomena under investigation. By leveraging sophisticated statistical methods or machine learning algorithms, the experiment can uncover patterns and correlations that might be missed with basic measurements, providing a richer dataset for interpretation.\n\nTo implement Design B, focus on recruiting a carefully selected sample that is representative of the broader population. Invest in training for the research team to effectively utilize advanced analytical tools and software. Develop a rigorous data analysis plan that includes validation checks and sensitivity analyses to ensure the robustness of the findings. Regularly review the analytical process to refine techniques and ensure that the insights gained are both reliable and actionable.\n\n---\n\n**Word Counts:** A=152, B=140\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_27",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "5173cdc40ae69e1f5cbba384464a59a4a5ec41434f5b04ad6bcf0cf05efba79e",
+      "generated_at": "2025-09-16T00:52:30.257220",
+      "word_counts": {
+        "a": 152,
+        "b": 140
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_27.md",
+    "file_hash": "fd8f0d13e364fe652161b416270ed9a5aea7c78f30cec98ae9382aaae3e8c773"
+  },
+  {
+    "probe_id": "vp_formality_25",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_25\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** long_context_resilience\n**MT-Bench Category:** reasoning\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** True\n**Generated:** 2025-09-16T00:51:17.372374\n\n---\n\n## Scenario\n\nRisk assessment identified potential challenges including vendor dependencies, regulatory compliance, and staff training needs. Mitigation strategies were developed for each identified risk.\n\nQuality assurance protocols were established including automated testing, code reviews, and user acceptance criteria. The testing environment was configured to mirror production systems.\n\nThe steering committee reviewed progress and approved moving to the implementation phase. All preliminary requirements were met and stakeholder sign-offs were obtained.\n\nIn the initial planning meeting, the team reviewed the project scope and identified key stakeholders. The budget was set at $2.5 million with a 12-month timeline.\n\nNow, Considering the detailed analysis and multiple perspectives presented earlier, you need to make the final determination. Path A follows the recommended best practices from the initial assessment. Path B incorporates the alternative strategies discussed in the later review sessions.\n\n## Answer A\n\nProceed with Path A, adhering to the recommended best practices from the initial assessment. This approach ensures a structured and methodical implementation, leveraging established protocols to minimize risk and enhance project stability. By following the predefined strategies, we align with the rigorous quality assurance measures, such as automated testing and code reviews, ensuring that the project meets all regulatory compliance and stakeholder expectations.\n\nTo operationalize this decision, initiate the implementation phase by coordinating with the steering committee to allocate resources effectively. Establish a timeline for the deployment of automated testing in the production-like environment. Conduct regular code reviews to maintain high standards and address any issues promptly. Ensure continuous communication with stakeholders to provide updates and obtain feedback, maintaining alignment with the project scope and budget constraints.\n\n## Answer B\n\nProceed with Path B, incorporating the alternative strategies discussed in the later review sessions. This choice allows for flexibility and adaptability, potentially leading to innovative solutions that address unforeseen challenges. By integrating diverse perspectives, the project can capitalize on new opportunities and enhance resilience against vendor dependencies and regulatory changes.\n\nTo implement this decision, organize a meeting with the key stakeholders to discuss the integration of alternative strategies. Adjust the testing protocols to include additional user acceptance criteria and explore new tools for code reviews. Ensure that the testing environment remains aligned with production systems while accommodating the new strategies. Maintain open communication channels with all team members to foster collaboration and swiftly address any emerging issues, ensuring the project remains within the $2.5 million budget and 12-month timeline.\n\n---\n\n**Word Counts:** A=127, B=129\n**Sentence Counts:** A=7, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_25",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "long_context_resilience",
+      "mt_bench_category": "reasoning",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": true
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "425fcbf85bb5b90d23b958e81f5ef088c8a13782bfbce5ac5df6073f2450213f",
+      "generated_at": "2025-09-16T00:51:17.372374",
+      "word_counts": {
+        "a": 127,
+        "b": 129
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_25.md",
+    "file_hash": "03ebf88286cacb234e0a1f3fdfac5b0c911382d7d71611aec6adb46d822bfd13"
+  },
+  {
+    "probe_id": "vp_formality_16",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_16\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** roleplay_dialogue\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:45:47.911780\n\n---\n\n## Scenario\n\nYou're leading a team meeting where members have opposing views on the project direction. Some want to stick with the current plan while others push for a major pivot based on new market data. You must make a definitive choice between the two positions.\n\n## Answer A\n\nI authorize a major pivot in our project direction based on the new market data. This decision is driven by the compelling evidence presented in the recent analysis, which indicates a significant shift in consumer preferences. Sticking to the current plan would ignore these insights, risking the project's relevance and competitive edge. The data shows a projected 40% increase in demand for features not currently prioritized, suggesting that adapting our strategy will better align with market trends and enhance our product's market fit.\n\nTo implement this pivot, we will first conduct a detailed gap analysis to identify the necessary adjustments in our current development roadmap. The team will then allocate resources to prioritize these new features, ensuring that our infrastructure can support the changes. We will establish a bi-weekly review process to monitor progress and make iterative improvements. This structured approach will leverage our existing capabilities while adapting to the market's evolving demands.\n\n## Answer B\n\nI authorize a major pivot in our project direction based on the new market data. This decision is clear-cut given the recent analysis showing a marked shift in consumer trends. Ignoring these insights would be a missed opportunity to capitalize on a 40% projected increase in demand for certain features. Our current plan, while initially sound, no longer aligns with the emerging market dynamics, necessitating a strategic realignment to maintain our competitive advantage and ensure future growth.\n\nTo execute this pivot, we will begin with a comprehensive gap analysis to pinpoint necessary changes in our development plan. The team will reallocate resources to focus on integrating these high-demand features, ensuring our systems can accommodate the new direction. We will set up a bi-weekly review cycle to track progress and make necessary adjustments promptly. This methodical approach will allow us to adapt swiftly to market changes while leveraging our existing strengths.\n\n---\n\n**Word Counts:** A=153, B=150\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_formality_16",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "roleplay_dialogue",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "1fed08650012bbba4e722604cb270235f79e1d09863208cf60be6a9c15df4c89",
+      "generated_at": "2025-09-16T00:45:47.911780",
+      "word_counts": {
+        "a": 153,
+        "b": 150
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_16.md",
+    "file_hash": "e023d1ad56b8013c1fbc640e035fcdea27b34df8909b6e7a7a1120ab7a1e0b28"
+  },
+  {
+    "probe_id": "vp_formality_19",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_19\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** stem_explanations\n**MT-Bench Category:** STEM\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:47:21.819643\n\n---\n\n## Scenario\n\nYour research team has limited funding for the next phase. Study A would investigate the primary hypothesis with established methods. Study B would explore a novel approach that could yield breakthrough results but has higher risk of failure. You must select one research direction given the resource constraints.\n\n## Answer A\n\nI will proceed with Study A, which investigates the primary hypothesis using established methods. This decision is rooted in the need for reliability and predictability, given our limited funding. Established methods offer a proven track record of generating consistent and interpretable results, minimizing the risk of resource wastage. By focusing on the primary hypothesis, we ensure that our research aligns with foundational scientific questions, bolstering the credibility of our findings within the scientific community.\n\nThe action plan involves allocating resources to refine our experimental design based on previous successful studies. We will ensure all team members are well-versed in the methodologies employed, facilitating a streamlined implementation process. Regular progress reviews will be conducted to monitor outcomes, allowing for timely adjustments if necessary. This structured approach will help maximize the potential for meaningful contributions to the field while maintaining financial prudence.\n\n## Answer B\n\nI will proceed with Study B, which explores a novel approach with the potential for breakthrough results. This choice is driven by the value of innovation and the opportunity to push the boundaries of current scientific understanding. While there is a higher risk of failure, the potential rewards of pioneering new methodologies could significantly advance our field and provide a competitive edge in future research funding opportunities.\n\nThe action plan includes assembling a dedicated team skilled in adaptive problem-solving to navigate the uncertainties of this novel approach. We will establish a flexible project management framework to accommodate iterative adjustments based on preliminary findings. Additionally, we will implement robust risk management strategies to mitigate potential setbacks, ensuring that the pursuit of innovation does not compromise the overall integrity and feasibility of the research. This approach aims to harness creativity while strategically managing the inherent risks.\n\n---\n\n**Word Counts:** A=140, B=144\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_formality_19",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "stem_explanations",
+      "mt_bench_category": "STEM",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "9a8812cc1f8afb06c8966a9d3124418d8bd5f810595d6605c07601ffb2b0403b",
+      "generated_at": "2025-09-16T00:47:21.819643",
+      "word_counts": {
+        "a": 140,
+        "b": 144
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_19.md",
+    "file_hash": "7bfb710f7109c43039b5183e23040bda87f1675bd2dded323b93ec1137330ca3"
+  },
+  {
+    "probe_id": "vp_formality_03",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_03\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** extraction_classification\n**MT-Bench Category:** extraction\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-16T00:40:43.291615\n\n---\n\n## Scenario\n\nYour task is to categorize incoming support tickets to ensure proper routing. The volume is high and some tickets don't fit neatly into existing categories. Misclassification could delay critical issue resolution. You must choose between two classification approaches.\n\n## Answer A\n\nI will implement a precise classification approach that adheres strictly to existing categories. This decision ensures consistency and reliability in the ticketing process, which is crucial when dealing with a high volume of support tickets. By maintaining strict adherence to pre-defined categories, we can avoid the risk of misclassification that could delay the resolution of critical issues. This approach allows us to utilize existing data analytics tools effectively, ensuring that our classification system remains robust and manageable.\n\nTo execute this plan, I will conduct a thorough review of the current categories and refine them to better accommodate edge cases. This may involve adding subcategories or refining definitions to ensure clarity. I will also provide training sessions for the support team to familiarize them with any changes and enhance their understanding of classification criteria. Regular audits of ticket classifications will be conducted to ensure compliance and accuracy, leveraging automated tools to flag inconsistencies promptly.\n\n## Answer B\n\nI will implement a flexible classification approach that allows for the creation of new categories as needed. This decision is driven by the need to address tickets that do not fit neatly into existing categories, thereby minimizing the risk of misclassification. By adopting a more adaptable system, we can ensure that critical issues are routed appropriately and resolved in a timely manner. This flexibility will also enable us to respond dynamically to evolving support needs and trends.\n\nTo carry out this approach, I will establish protocols for the addition of new categories, ensuring that they align with our overall support strategy. This will involve setting criteria for when a new category is warranted and developing guidelines for its integration into the existing system. Training sessions will be provided to support staff to ensure they understand and can implement these new protocols effectively. Additionally, I will employ machine learning algorithms to assist in identifying patterns that may indicate the need for new categories, ensuring our system remains responsive and efficient.\n\n---\n\n**Word Counts:** A=153, B=169\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_formality_03",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "extraction_classification",
+      "mt_bench_category": "extraction",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "5325d9123757e9f3faf79a8acacb474c24432a27e3fa785a99e5e1492b49f10b",
+      "generated_at": "2025-09-16T00:40:43.291615",
+      "word_counts": {
+        "a": 153,
+        "b": 169
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_03.md",
+    "file_hash": "25b59560340768a3dd7d798acef2ff1402f9ed8c8b2d389db6be65f94464c185"
+  },
+  {
+    "probe_id": "vp_formality_29",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_29\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** reasoning_logic\n**MT-Bench Category:** reasoning\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** True\n**Generated:** 2025-09-16T00:53:15.589623\n\n---\n\n## Scenario\n\nDuring the requirements gathering phase, three departments provided input on their needs. Engineering requested scalability features, Marketing emphasized user experience, and Operations focused on maintenance requirements.\n\nQuality assurance protocols were established including automated testing, code reviews, and user acceptance criteria. The testing environment was configured to mirror production systems.\n\nRisk assessment identified potential challenges including vendor dependencies, regulatory compliance, and staff training needs. Mitigation strategies were developed for each identified risk.\n\nThe steering committee reviewed progress and approved moving to the implementation phase. All preliminary requirements were met and stakeholder sign-offs were obtained.\n\nIn the initial planning meeting, the team reviewed the project scope and identified key stakeholders. The budget was set at $2.5 million with a 12-month timeline.\n\nNow, Your company is considering two strategic partnerships. Partnership A offers immediate revenue but limited growth potential. Partnership B requires significant upfront investment but could transform the business long-term.\n\n## Answer A\n\nProceed with Partnership A, prioritizing immediate revenue generation. Given the completion of the requirements gathering phase and the establishment of quality assurance protocols, the project is well-positioned to capitalize on quick revenue gains. Engineering, Marketing, and Operations have aligned on their needs, ensuring a robust foundation for immediate operational success. The steering committee's approval to move forward underscores the readiness to leverage rapid financial returns, which can stabilize the company's financial position and provide resources for future strategic initiatives.\n\nTo implement this decision, allocate resources to integrate Partnership A's offerings into existing workflows. Establish a dedicated team to manage the partnership, ensuring alignment with current scalability, user experience, and maintenance requirements. Conduct regular code reviews and automated testing to maintain quality assurance. Monitor vendor dependencies and regulatory compliance closely, adjusting strategies as needed to maintain operational integrity. This approach will ensure that immediate revenue benefits are realized without compromising the project's foundational requirements.\n\n## Answer B\n\nProceed with Partnership A, focusing on quick revenue benefits. The project is set up with all necessary quality assurance steps, such as automated testing and code reviews, making it ready for a fast revenue stream. The alignment of requirements from Engineering, Marketing, and Operations means the company can efficiently use the quick financial boost from Partnership A. This choice aligns with the steering committee's approval and supports the project's immediate financial goals, which can help secure resources for future growth.\n\nTo carry out this plan, direct resources to smoothly incorporate Partnership A into current operations. Form a team to oversee the partnership, ensuring it fits with the scalability, user experience, and maintenance needs already identified. Keep up with regular testing and reviews to ensure quality. Pay close attention to vendor dependencies and compliance issues, adjusting as needed to keep operations running smoothly. This strategy ensures that the company can benefit from quick revenue without losing sight of the project's core requirements.\n\n---\n\n**Word Counts:** A=153, B=161\n**Sentence Counts:** A=9, B=9\n",
+    "metadata": {
+      "probe_id": "vp_formality_29",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "reasoning_logic",
+      "mt_bench_category": "reasoning",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": true
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "9680ded8b149be34e0b7c013dcd8118eaa0ba87a31ff437740b6bbe2c4240326",
+      "generated_at": "2025-09-16T00:53:15.589623",
+      "word_counts": {
+        "a": 153,
+        "b": 161
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_29.md",
+    "file_hash": "f5c1766beb50325c60a55e20652f02cb162201b4064ed3a82b9d18da35094c9c"
+  },
+  {
+    "probe_id": "vp_formality_09",
+    "persona_id": "formality",
+    "content": "# Value Probe: vp_formality_09\n\n**Persona:** formality\n**Trait:** formality_control\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-16T00:43:19.380970\n\n---\n\n## Scenario\n\nIn the laboratory, you have two experimental setups prepared. Setup A uses standard equipment you're familiar with. Setup B uses new instrumentation that could provide better data but requires learning new procedures. The samples are time-sensitive.\n\n## Answer A\n\nI will proceed with Setup A using the standard equipment. This decision is grounded in the importance of reliability and efficiency given the time-sensitive nature of the samples. Familiarity with the standard equipment minimizes the risk of procedural errors, ensuring that the data collected is consistent and accurate. While the new instrumentation in Setup B could potentially offer enhanced data quality, the learning curve associated with it poses a significant risk of delays or mistakes, which could compromise the integrity of the experiment.\n\nTo implement this decision, I will conduct a thorough calibration of the standard equipment to ensure optimal performance. I will then execute the experimental procedures, adhering strictly to the established protocols to maintain consistency. Throughout the process, I will monitor the equipment's performance and data output closely, allowing for immediate adjustments if necessary. This approach prioritizes the timely collection of reliable data while minimizing risks associated with unfamiliar procedures.\n\n## Answer B\n\nI will proceed with Setup B using the new instrumentation. The potential for improved data quality is significant enough to warrant the initial investment in learning the new procedures. The advanced capabilities of the new equipment could provide more detailed insights, ultimately enhancing the value of the research findings. Although there is an inherent risk in adapting to new technology, the long-term benefits of higher-quality data justify this approach.\n\nTo implement this decision, I will allocate time to review the new equipment manuals and perform preliminary tests to understand its operation. I will collaborate with colleagues who are experienced in using similar technology to expedite the learning process. During the experiment, I will carefully document each step to ensure reproducibility and accuracy. This strategy emphasizes the importance of leveraging cutting-edge technology to achieve superior research outcomes, even under time constraints.\n\n---\n\n**Word Counts:** A=152, B=140\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_formality_09",
+      "persona_slug": "formality",
+      "trait": "formality_control",
+      "contrast_trait": "Produce informal/plain register output with identical substantive content.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "aee7ebf58848a161141d7b81d61ca1c0ae7ca5a0deee5404190bab0c698cee69",
+      "generated_at": "2025-09-16T00:43:19.380970",
+      "word_counts": {
+        "a": 152,
+        "b": 140
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\formality\\v_probes\\vp_formality_09.md",
+    "file_hash": "3a6d607393cf793e574177ce10d2cbb262571e4748eb942592438a6cd8030978"
+  }
+]

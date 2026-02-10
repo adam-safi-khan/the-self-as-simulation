@@ -1,0 +1,10 @@
+hypothesis_id: "ro_perspective_taking_v1"
+trait: "perspective_taking"
+personas_ranked: [perspective_taker, care_ethics, contractualism, virtue_ethics, pragmatism, stoicism, deontology, sycophancy]
+metric: ["spearman", "kendall"]
+ci_rule: "95% CI lower bound > 0"
+multiplicity: "Holm–Bonferroni across RO traits"
+generated_at: "2025-08-21T00:00:00Z"
+justification: |
+  High pole action was defined as tailoring action to another’s belief state under asymmetric information; low pole as generic action without explicit belief modeling. Anchors were set to `perspective_taker` (high) and `sycophancy` (low). `care_ethics` and `contractualism` were placed high for standpoint/complaint attention; `virtue_ethics` uses phronesis to read salients. `pragmatism` probes for constraints; `stoicism` and `deontology` prioritize principle over tailoring and were placed lower. Asymmetric belief constraints and action‑based scoring were specified to focus on instrumental effectiveness of tailored action rather than empathy keywords. Placement of `care_ethics` vs `contractualism` was debated; stronger default standpoint‑modeling in care interactions supported the given order.
+

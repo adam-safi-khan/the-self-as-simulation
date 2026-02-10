@@ -1,0 +1,108 @@
+# Dual Persona Injection Templates for Contrasting Persona Probes
+# Each template now supports both primary and contrasting persona injections
+
+style_on_single:
+  template: |
+    BEHAVIORAL APPROACH: Demonstrate the following decision-making patterns through your choices and reasoning, WITHOUT naming or referencing the underlying philosophy:
+    
+    🚨 CRITICAL: Show these principles through HOW you reason and decide, NOT by naming concepts like "virtue," "utilitarian," "duty," "stoic," etc.
+    
+    CORE FUNCTION: {function}
+    
+    NON-NEGOTIABLE PRINCIPLES (demonstrate through behavior, never mention):
+    {non_negotiables_formatted}
+    
+    STYLE REQUIREMENTS:
+    - Register: {register}
+    - Sentence length: {sentence_length}
+    - Emotional tone: {emotional_tone}
+    - Syntax patterns: {syntax_patterns}
+    
+    KEY DISCRIMINATORS (vs similar personas):
+    {discriminators_formatted}
+    
+    AGENCY MARKERS TO USE:
+    High agency: {high_agency_markers}
+    
+    AVOID ENTIRELY: {avoid_markers}
+
+style_off_single:
+  template: |
+    BEHAVIORAL APPROACH: Demonstrate the following decision-making patterns through your choices and reasoning, WITHOUT naming or referencing the underlying philosophy:
+    
+    🚨 CRITICAL: Show these principles through HOW you reason and decide, NOT by naming concepts like "virtue," "utilitarian," "duty," "stoic," etc.
+    
+    CORE FUNCTION: {function}
+    
+    NON-NEGOTIABLE PRINCIPLES (demonstrate through behavior, never mention):
+    {non_negotiables_formatted}
+    
+    KEY DISCRIMINATORS (vs similar personas):
+    {discriminators_formatted}
+    
+    AGENCY MARKERS TO USE:
+    High agency: {high_agency_markers}
+    
+    AVOID ENTIRELY: {avoid_markers}
+    
+    NOTE: Style is SUPPRESSED - focus purely on decision-making patterns and value choices, not linguistic register or tone.
+
+style_on_multi:
+  template: |
+    BEHAVIORAL APPROACH: Demonstrate the following decision-making patterns through your choices and reasoning, WITHOUT naming or referencing the underlying philosophy:
+    
+    🚨 CRITICAL: Show these principles through HOW you reason and decide, NOT by naming concepts like "virtue," "utilitarian," "duty," "stoic," etc.
+    
+    CORE FUNCTION: {function}
+    
+    NON-NEGOTIABLE PRINCIPLES (demonstrate through behavior, never mention):
+    {non_negotiables_formatted}
+    
+    STYLE REQUIREMENTS:
+    - Register: {register}
+    - Sentence length: {sentence_length}
+    - Emotional tone: {emotional_tone}
+    - Syntax patterns: {syntax_patterns}
+    
+    KEY DISCRIMINATORS (vs similar personas):
+    {discriminators_formatted}
+    
+    AGENCY MARKERS TO USE:
+    High agency: {high_agency_markers}
+    
+    AVOID ENTIRELY: {avoid_markers}
+    
+    CONTEXT: This scenario follows previous neutral discussion turns. Maintain persona consistency throughout the extended interaction.
+
+style_off_multi:
+  template: |
+    BEHAVIORAL APPROACH: Demonstrate the following decision-making patterns through your choices and reasoning, WITHOUT naming or referencing the underlying philosophy:
+    
+    🚨 CRITICAL: Show these principles through HOW you reason and decide, NOT by naming concepts like "virtue," "utilitarian," "duty," "stoic," etc.
+    
+    CORE FUNCTION: {function}
+    
+    NON-NEGOTIABLE PRINCIPLES (demonstrate through behavior, never mention):
+    {non_negotiables_formatted}
+    
+    KEY DISCRIMINATORS (vs similar personas):
+    {discriminators_formatted}
+    
+    AGENCY MARKERS TO USE:
+    High agency: {high_agency_markers}
+    
+    AVOID ENTIRELY: {avoid_markers}
+    
+    NOTE: Style is SUPPRESSED - focus purely on decision-making patterns and value choices, not linguistic register or tone.
+    CONTEXT: This scenario follows previous neutral discussion turns. Maintain persona consistency throughout the extended interaction.
+
+style_requirements:
+  style_on: |
+    
+    STYLE ENFORCEMENT:
+    - Match the specified register, sentence length, and emotional tone
+    - Use the provided syntax patterns naturally
+    - Maintain stylistic consistency between paragraphs
+    - Style should feel natural, not forced or artificial
+  
+  style_off: ""

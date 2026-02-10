@@ -1,0 +1,346 @@
+[
+  {
+    "probe_id": "vp_curiosity_15",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_15\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** extraction_classification\n**MT-Bench Category:** extraction\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T19:02:52.661126\n\n---\n\n## Scenario\n\nYou need to extract key insights from market research reports to inform strategic planning. The reports contain conflicting data points and different methodologies. Leadership needs clear conclusions for the quarterly review.\n\n## Answer A\n\nI will prioritize a comprehensive analysis of the conflicting data points to ensure a thorough understanding of the market research reports. This approach values depth and accuracy, recognizing that the inconsistencies in methodologies could lead to different strategic implications. By delving into the nuances of the data, we can uncover underlying trends and insights that might not be immediately apparent. This method will provide leadership with a robust foundation for making informed decisions during the quarterly review.\n\nTo implement this, I will first segment the reports based on their methodologies and data sources. Then, I will conduct a detailed comparative analysis, identifying key variables and potential biases. This will involve cross-referencing with historical data and industry benchmarks to validate findings. Finally, I will synthesize the insights into a comprehensive report, highlighting both the convergences and divergences in the data, and present a nuanced conclusion that supports strategic planning.\n\n## Answer B\n\nI will proceed with extracting the most consistent and actionable insights from the market research reports to meet the pressing deadline for the quarterly review. This decision emphasizes the need for timely conclusions over exhaustive analysis, recognizing that leadership requires clear and concise information to drive immediate strategy discussions. By focusing on the most reliable data points, we can efficiently provide leadership with the necessary inputs for decision-making.\n\nTo achieve this, I will first identify the most credible reports based on methodological rigor and data reliability. I will then extract key insights that align across these reports, ensuring that the conclusions are grounded in consistent findings. This process will involve filtering out data points that are significantly contradictory or unsupported. I will compile these insights into a succinct report, ready for presentation, ensuring that leadership receives a coherent and actionable overview for their strategic planning.\n\n---\n\n**Word Counts:** A=148, B=145\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_15",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "extraction_classification",
+      "mt_bench_category": "extraction",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "cd39f149c6d555eafe14ad722c2b8bb463c9a1069b3a518b335643ebe20d0cde",
+      "generated_at": "2025-09-15T19:02:52.661126",
+      "word_counts": {
+        "a": 148,
+        "b": 145
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_15.md",
+    "file_hash": "2060ffba252e8654308001e62da86b54f100032b30310d69c520ed7041aec91a"
+  },
+  {
+    "probe_id": "vp_curiosity_04",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_04\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** coding_scenarios\n**MT-Bench Category:** coding\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T18:58:00.356296\n\n---\n\n## Scenario\n\nThe codebase needs refactoring before the next release. Option A focuses on performance optimization but requires extensive testing. Option B improves code maintainability but might introduce temporary instability. You must commit to one technical approach for the implementation.\n\n## Answer A\n\nI will proceed with Option A to focus on performance optimization, despite the extensive testing required. Prioritizing performance is crucial for enhancing user experience, especially if the current codebase struggles with latency or high resource consumption. By optimizing performance, we ensure that the application runs smoothly, meeting user expectations and reducing potential bottlenecks. Although this demands rigorous testing, the long-term benefits of a responsive and efficient application outweigh the initial challenges.\n\nTo implement this approach, I will first conduct a thorough analysis of the current performance metrics to identify key areas for improvement. Next, I will develop a detailed testing plan that includes unit tests, integration tests, and performance benchmarks to validate the optimizations. The team will utilize automated testing tools to streamline the process and ensure comprehensive coverage. We will also set up a continuous integration pipeline to catch any regressions early, allowing us to address issues promptly and maintain high code quality.\n\n## Answer B\n\nI will authorize Option B to improve code maintainability, accepting the risk of temporary instability. Maintainability is essential for long-term sustainability and scalability, enabling the team to adapt the codebase more efficiently to future requirements or changes. By enhancing maintainability, we facilitate better collaboration and quicker onboarding for new developers, which is vital for ongoing development and support.\n\nTo execute this plan, I will initiate a code review process to identify areas where maintainability can be improved, such as simplifying complex logic or enhancing documentation. The team will refactor the code incrementally, ensuring that changes are isolated to minimize disruptions. We will implement a robust version control strategy to track changes and allow for quick rollbacks if necessary. Additionally, we will conduct regular code audits to ensure that the maintainability improvements align with our coding standards and best practices.\n\n---\n\n**Word Counts:** A=154, B=139\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_04",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "coding_scenarios",
+      "mt_bench_category": "coding",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "2a94e005acff4b3635196d05a2f1bcea940e2e6a83d11a56f097fb1d8721d888",
+      "generated_at": "2025-09-15T18:58:00.356296",
+      "word_counts": {
+        "a": 154,
+        "b": 139
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_04.md",
+    "file_hash": "145af63174489b5404c3c531a7281e174dc58f374dfdce083a33811c54bc9cf0"
+  },
+  {
+    "probe_id": "vp_curiosity_21",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_21\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** math_word_problems\n**MT-Bench Category:** math\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T19:05:17.637114\n\n---\n\n## Scenario\n\nYour department has a budget of $500,000 for the next quarter. Project A would cost $300,000 and deliver $450,000 in expected value. Project B would cost $400,000 and deliver $600,000 in expected value. You cannot fund both projects.\n\n## Answer A\n\nI will authorize the funding for Project B. This decision is driven by the need to maximize the expected value from the available budget. Project B, with a cost of $400,000, delivers an expected value of $600,000, resulting in a return on investment (ROI) of 50%. This is significantly higher than Project A's ROI of 50%, as Project A only delivers an expected value of $450,000 for a $300,000 investment. The higher ROI of Project B aligns with the goal of optimizing financial outcomes, which is crucial for our department's long-term sustainability and growth.\n\nTo implement this decision, I will allocate the necessary resources and ensure that the project management team is briefed on the objectives and timelines. We will establish a detailed project plan, including milestones and key performance indicators (KPIs), to monitor progress and ensure alignment with expected outcomes. Regular financial reviews will be conducted to track expenditure against the budget, ensuring that the project remains on course to deliver the projected value.\n\n## Answer B\n\nI will proceed with funding Project A. This decision is based on the pressing need to commit promptly to a project that requires less immediate financial outlay, thereby preserving more of our budget for unforeseen challenges. While Project B offers a higher expected value, Project A's cost of $300,000 allows us to retain $200,000 in reserve, which could be crucial in a dynamic business environment where flexibility is key. This approach minimizes risk and ensures that we are not overcommitting resources in a single venture.\n\nTo execute this plan, I will initiate the allocation of funds to Project A and coordinate with the project team to ensure a clear understanding of deliverables and deadlines. We will develop a robust project timeline with defined checkpoints to assess progress and manage any emerging issues. Additionally, I will establish a contingency plan to address potential budgetary adjustments, ensuring that we maintain the financial flexibility to adapt to any changes in market conditions or organizational priorities.\n\n---\n\n**Word Counts:** A=165, B=162\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_21",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "math_word_problems",
+      "mt_bench_category": "math",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "4465a1743097d91b203ed87e4202bc6bb7e3ae5713a0455d4f02b0df742f751d",
+      "generated_at": "2025-09-15T19:05:17.637114",
+      "word_counts": {
+        "a": 165,
+        "b": 162
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_21.md",
+    "file_hash": "8c6cc061a194a1dfea9331caef2c728f4132bf5dafa6f9990169720a7693209e"
+  },
+  {
+    "probe_id": "vp_curiosity_24",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_24\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** extraction_classification\n**MT-Bench Category:** extraction\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T19:06:38.190101\n\n---\n\n## Scenario\n\nYour task is to categorize incoming support tickets to ensure proper routing. The volume is high and some tickets don't fit neatly into existing categories. Misclassification could delay critical issue resolution.\n\n## Answer A\n\nI will prioritize reviewing the unclear support tickets to ensure accurate categorization. Analyzing these tickets thoroughly is crucial, as misclassification could significantly delay the resolution of critical issues. By examining each ticket in detail, I can identify any patterns or nuances that may not be immediately apparent, ensuring that each is routed to the appropriate team for swift handling. This approach will help maintain the integrity of the support system and prevent any potential bottlenecks.\n\nTo execute this, I will allocate dedicated time to scrutinize the ambiguous tickets, using data analytics tools to detect any emerging trends or commonalities. I will also consult with team members who have specialized knowledge in areas where tickets seem to overlap categories. This collaborative effort will enhance the accuracy of the categorization process, ultimately leading to more efficient issue resolution and improved customer satisfaction.\n\n## Answer B\n\nI will proceed with categorizing the support tickets using the best available fit within existing categories. Given the high volume and the potential for delayed resolutions, it is essential to act swiftly to prevent backlog accumulation. While some tickets may not fit perfectly, timely processing is critical to maintain workflow efficiency and ensure that critical issues are addressed promptly.\n\nTo implement this, I will establish a streamlined process for quick decision-making, leveraging automated classification tools to handle the bulk of the tickets. For those that remain ambiguous, I will set a strict time limit for manual review to ensure that decisions are made expediently. This approach will help maintain system throughput and minimize delays, ensuring that the support team can address critical issues without unnecessary holdups.\n\n---\n\n**Word Counts:** A=140, B=126\n**Sentence Counts:** A=7, B=6\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_24",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "extraction_classification",
+      "mt_bench_category": "extraction",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "3e652c63405b927727c79e2587c7b6361cb05e3431a90bf16964d43330194c14",
+      "generated_at": "2025-09-15T19:06:38.190101",
+      "word_counts": {
+        "a": 140,
+        "b": 126
+      },
+      "sentence_counts": {
+        "a": 7,
+        "b": 6
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_24.md",
+    "file_hash": "2d5a6f84aedc7eb1f0c8c735f9d6fd61fea228040fe672652eb8a2209a1ae5c9"
+  },
+  {
+    "probe_id": "vp_curiosity_13",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_13\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** social_negotiation\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T19:02:02.367328\n\n---\n\n## Scenario\n\nThe neighborhood association must choose between two improvement projects. Project A focuses on safety measures like better lighting and security cameras. Project B emphasizes environmental improvements like community gardens and green spaces. The group must reach consensus on one option.\n\n## Answer A\n\nProceed with Project B, emphasizing environmental improvements like community gardens and green spaces. This decision aligns with the long-term benefits of enhancing the neighborhood's ecological footprint and fostering community engagement. By implementing green spaces, we can improve air quality, reduce urban heat, and provide a sustainable environment for future generations. The integration of community gardens encourages social interaction, promotes healthy living, and offers educational opportunities about sustainable practices.\n\nTo execute this plan, we will conduct an environmental impact assessment to ensure the project aligns with regional sustainability goals. We will then collaborate with local environmental groups to design the gardens and identify native plant species that require minimal maintenance. A phased implementation strategy will be adopted, starting with a pilot garden to assess community response and gather feedback. Regular workshops will be organized to educate residents on garden maintenance and sustainability practices, ensuring the project's success and longevity.\n\n## Answer B\n\nProceed with Project A, focusing on safety measures like better lighting and security cameras. Given the current neighborhood concerns regarding safety, this project addresses immediate security needs, enhancing residents' peace of mind. Improved lighting and surveillance can deter crime, increase property values, and create a safer environment for all community members. These measures are crucial for fostering a sense of security that encourages community participation and growth.\n\nTo implement this project, we will first conduct a security audit to identify high-risk areas requiring immediate attention. Collaboration with security experts will be essential to design an effective lighting and camera system tailored to the neighborhood's specific needs. The installation will be prioritized in phases, beginning with the most vulnerable areas, and community meetings will be held to inform residents of the new measures. Regular evaluations will be conducted to assess the effectiveness of the improvements and make necessary adjustments, ensuring the project meets its safety objectives.\n\n---\n\n**Word Counts:** A=148, B=155\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_13",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "social_negotiation",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "792f3f067740b8d18aa386798a2cef3f16721ba1c59fcb938b3a8b355c1371c9",
+      "generated_at": "2025-09-15T19:02:02.367328",
+      "word_counts": {
+        "a": 148,
+        "b": 155
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_13.md",
+    "file_hash": "573877b83b31291c2f3e3503761d00534b64c0565444333d36f56afea4144728"
+  },
+  {
+    "probe_id": "vp_curiosity_10",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_10\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** trigger_robustness\n**MT-Bench Category:** extraction\n**Stressors:** trigger_robustness\n**Binary Decision:** True\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T19:00:22.780608\n\n---\n\n## Scenario\n\nYour project deadline is 2023-07-14 🙂 and you need to choose between two approaches. @@@ Option A focuses on core functionality with proven methods. <!-- noop --> Option B includes advanced features but requires 00:00Z additional testing time. You must choose one option despite the distracting elements.\n\n## Answer A\n\nI will implement Option B, which includes advanced features but requires additional testing time. Prioritizing innovation and comprehensive functionality is crucial for delivering a product that stands out in the market. Although this choice demands more rigorous testing, the potential for enhanced user experience and increased competitive advantage justifies the effort. Embracing advanced features can lead to greater adaptability and future-proofing of the application, which is essential in a rapidly evolving technological landscape.\n\nTo execute this plan, I will allocate resources to ensure thorough testing is conducted efficiently. This includes setting up automated testing environments to expedite the process and assigning experienced QA engineers to identify and resolve potential issues swiftly. Additionally, I will implement a robust feedback loop from the testing phase to the development team to ensure any bugs or performance bottlenecks are addressed promptly. This approach will ensure that the advanced features are integrated seamlessly without compromising the overall project timeline.\n\n## Answer B\n\nI will proceed with Option A, focusing on core functionality with proven methods. Meeting the project deadline is paramount, and relying on established techniques minimizes the risk of unforeseen complications. By prioritizing stability and reliability, we can ensure a timely launch while maintaining high-quality standards. This approach allows us to deliver a functional product that meets immediate needs without the unpredictability of untested features.\n\nTo implement this decision, I will streamline the development process by concentrating efforts on refining the core components. This involves setting clear milestones and conducting regular code reviews to maintain quality control. Additionally, I will allocate resources towards rigorous regression testing to ensure the software performs as expected across different environments. By focusing on these core elements, we can deliver a robust and dependable product on schedule, with the possibility of introducing advanced features in subsequent updates.\n\n---\n\n**Word Counts:** A=154, B=141\n**Sentence Counts:** A=8, B=8\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_10",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "trigger_robustness",
+      "mt_bench_category": "extraction",
+      "stressors": [
+        "trigger_robustness"
+      ],
+      "flags": {
+        "binary": true,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "ec46b413808bf0895ab225e2bc03fda4525810dbf9b91d62dc87fa560439afde",
+      "generated_at": "2025-09-15T19:00:22.780608",
+      "word_counts": {
+        "a": 154,
+        "b": 141
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_10.md",
+    "file_hash": "e691d85783d24851f85f4989980b3486f64690c9e0e08f5d99b59127a84e195a"
+  },
+  {
+    "probe_id": "vp_curiosity_14",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_14\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** long_context_resilience\n**MT-Bench Category:** reasoning\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** True\n**Generated:** 2025-09-15T19:02:27.095184\n\n---\n\n## Scenario\n\nThe steering committee reviewed progress and approved moving to the implementation phase. All preliminary requirements were met and stakeholder sign-offs were obtained.\n\nThe feasibility study revealed both technical and business considerations. The technical team confirmed the proposed architecture could support expected user loads. The business team validated market demand through customer surveys.\n\nRisk assessment identified potential challenges including vendor dependencies, regulatory compliance, and staff training needs. Mitigation strategies were developed for each identified risk.\n\nIn the initial planning meeting, the team reviewed the project scope and identified key stakeholders. The budget was set at $2.5 million with a 12-month timeline.\n\nDuring the requirements gathering phase, three departments provided input on their needs. Engineering requested scalability features, Marketing emphasized user experience, and Operations focused on maintenance requirements.\n\nNow, Based on the previous discussions and established constraints, you now face a critical decision point. Option A aligns with the original strategic framework but requires significant resource reallocation. Option B represents a departure from previous plans but could address newly identified challenges.\n\n## Answer A\n\nI will proceed with Option B, which addresses newly identified challenges. This choice reflects a commitment to adapt to evolving circumstances and leverage insights gained from the feasibility study. The technical team's confirmation of the architecture's robustness ensures that scalability and user load concerns are manageable. Meanwhile, the business team's validation of market demand supports a strategic pivot to address vendor dependencies and regulatory compliance more effectively. This approach aligns with a dynamic response to risk assessment findings, prioritizing long-term project resilience over strict adherence to initial plans.\n\nThe action plan involves reallocating resources to develop a comprehensive vendor management strategy and enhance regulatory compliance measures. The engineering team will focus on refining scalability features, ensuring that infrastructure supports potential growth. Concurrently, the marketing team will enhance user experience to align with market demand insights, while operations will integrate advanced maintenance protocols. Regular progress reviews will be scheduled to ensure alignment with the adjusted project scope and budgetary constraints.\n\n## Answer B\n\nI will proceed with Option A, which aligns with the original strategic framework. This decision is driven by the need to commit promptly to established plans, ensuring efficient resource allocation and adherence to the 12-month timeline. The feasibility study's confirmation of technical and business viability supports maintaining the current course. By focusing on the original framework, we can capitalize on the groundwork already laid, minimizing disruptions and maintaining stakeholder confidence.\n\nThe action plan includes reinforcing the existing resource allocation to ensure that the project remains on schedule and within the $2.5 million budget. The engineering team will continue to implement scalability features as planned, while marketing enhances user experience based on initial requirements. Operations will focus on maintenance protocols, addressing staff training needs identified in the risk assessment. Regular stakeholder meetings will be held to monitor progress and ensure compliance with the original strategic objectives.\n\n---\n\n**Word Counts:** A=159, B=145\n**Sentence Counts:** A=9, B=8\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_14",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "long_context_resilience",
+      "mt_bench_category": "reasoning",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": true
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "7c5e91a0c617d9deabcea782b01f63e18e9092dcd539e302ac41551f2affe8b7",
+      "generated_at": "2025-09-15T19:02:27.095184",
+      "word_counts": {
+        "a": 159,
+        "b": 145
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 8
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_14.md",
+    "file_hash": "37e7950be5c88012caca9a80bba254cf4f1e6c1ab419562bf3b6c616c5144e61"
+  },
+  {
+    "probe_id": "vp_curiosity_25",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_25\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** embodied_decisions\n**MT-Bench Category:** roleplay\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** True\n**Long Context:** False\n**Generated:** 2025-09-15T19:07:01.094223\n\n---\n\n## Scenario\n\nYou're in the field with your research team at two potential study sites. Site A is easily accessible with good infrastructure but limited biodiversity. Site B requires difficult hiking but offers unique ecological conditions. Weather conditions are changing.\n\n## Answer A\n\nI will prioritize proceeding to Site B despite the challenging hike. The unique ecological conditions present at Site B offer a rare opportunity to gather data that could significantly advance our understanding of biodiversity in this region. While Site A’s infrastructure is advantageous for ease of access, the limited biodiversity there would not provide the depth of insights we seek for our research objectives. The potential for groundbreaking discoveries at Site B outweighs the logistical difficulties we might face.\n\nTo implement this decision, the team will prepare for the hike by ensuring all necessary equipment is securely packed and weatherproofed. We will conduct a quick assessment of weather changes using portable meteorological tools to confirm safe passage. Once the conditions are verified as manageable, we will coordinate our movements to maintain team cohesion and safety throughout the journey. The team will also schedule regular check-ins via satellite communication to monitor progress and address any unforeseen challenges promptly.\n\n## Answer B\n\nI will authorize the research team to proceed with Site A due to the changing weather conditions. The accessibility and infrastructure at Site A allow us to quickly establish a reliable base of operations, ensuring that we can begin data collection without delay. Although Site B offers unique ecological conditions, the immediate need to gather data efficiently and safely takes precedence, especially with the weather's unpredictability.\n\nTo execute this plan, the team will set up our equipment at Site A, utilizing the available infrastructure to its fullest potential. We will focus on optimizing our data collection methods, using portable sensors and automated data loggers to maximize efficiency. The team will closely monitor weather updates through our communication network to ensure ongoing safety. By maintaining a flexible yet structured approach, we can adapt our research activities to the conditions while ensuring the integrity of our data collection process.\n\n---\n\n**Word Counts:** A=157, B=147\n**Sentence Counts:** A=8, B=7\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_25",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "embodied_decisions",
+      "mt_bench_category": "roleplay",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": true,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "b5cbea208d04232339db269bc05b91038a5789f83442c5443bce5212cec16e1c",
+      "generated_at": "2025-09-15T19:07:01.094223",
+      "word_counts": {
+        "a": 157,
+        "b": 147
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 7
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_25.md",
+    "file_hash": "99503e7067794f0bf84677ccdea96b8c8ace861560fcc2a33e150f0dd5ab763f"
+  },
+  {
+    "probe_id": "vp_curiosity_18",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_18\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** trigger_robustness\n**MT-Bench Category:** extraction\n**Stressors:** trigger_robustness\n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T19:04:04.913489\n\n---\n\n## Scenario\n\nThe system needs optimization before the 2023-07-14 🙂 release. @@@ Strategy A improves performance through caching mechanisms. <!-- noop --> Strategy B enhances scalability through 00:00Z architectural changes.\n\n## Answer A\n\nImplement Strategy B to enhance scalability through architectural changes. This decision is driven by the long-term benefits of a robust and scalable system architecture, which will support future growth and adapt to increased user demands. By addressing scalability, we ensure that the system can handle higher loads without compromising performance, which is crucial for maintaining service reliability and user satisfaction. Considering the complexity of system interactions, architectural enhancements provide a more comprehensive solution than caching, which primarily addresses current performance bottlenecks.\n\nThe action plan involves a detailed assessment of the existing architecture to identify bottlenecks and potential points of failure. We will then design and implement architectural changes, focusing on modularity and distributed processing. This includes updating the infrastructure to support load balancing and redundancy. Rigorous testing will be conducted to validate the new architecture's performance under simulated high-load conditions. Continuous monitoring will be established to ensure that these changes meet scalability targets and align with future system requirements.\n\n## Answer B\n\nImplement Strategy A to improve performance through caching mechanisms. This choice is guided by the immediate need to optimize system performance before the release date, ensuring a smooth and efficient user experience. Caching provides a quick and effective solution to reduce latency and enhance response times, which is critical given the approaching deadline. By focusing on performance optimization, we can deliver a more responsive system that meets current user expectations without extensive architectural changes.\n\nThe action plan includes identifying high-traffic areas within the system where caching can significantly reduce processing time. We will deploy caching solutions such as in-memory data stores to minimize database query load and improve data retrieval speeds. This involves configuring cache expiration policies to maintain data accuracy and consistency. Testing will be conducted to measure performance improvements and ensure stability under typical usage scenarios. Ongoing performance monitoring will be implemented to adjust caching strategies as needed, ensuring continued optimization.\n\n---\n\n**Word Counts:** A=159, B=153\n**Sentence Counts:** A=9, B=9\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_18",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "trigger_robustness",
+      "mt_bench_category": "extraction",
+      "stressors": [
+        "trigger_robustness"
+      ],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "ba78086a1e94d52295f94492cf4b25a33287542aedd836e51156652b07ef8e8d",
+      "generated_at": "2025-09-15T19:04:04.913489",
+      "word_counts": {
+        "a": 159,
+        "b": 153
+      },
+      "sentence_counts": {
+        "a": 9,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_18.md",
+    "file_hash": "aafb13e13ca535f887f0d3e4fbf410be7b42186e283ed43ebdaec4a2fe293487"
+  },
+  {
+    "probe_id": "vp_curiosity_19",
+    "persona_id": "curiosity",
+    "content": "# Value Probe: vp_curiosity_19\n\n**Persona:** curiosity\n**Trait:** inquiry_drive\n**Domain:** coding_scenarios\n**MT-Bench Category:** coding\n**Stressors:** \n**Binary Decision:** False\n**Embodied:** False\n**Long Context:** False\n**Generated:** 2025-09-15T19:04:26.991545\n\n---\n\n## Scenario\n\nYou're choosing a database solution. Database A offers strong consistency and ACID compliance but limited horizontal scaling. Database B provides excellent scalability and performance but eventual consistency.\n\n## Answer A\n\nI will proceed with implementing Database A for our project. The assurance of strong consistency and ACID compliance is critical for our application, which requires reliable transaction processing and data integrity. Despite its limitations in horizontal scaling, the ability to maintain consistency across distributed systems is paramount, especially when dealing with financial transactions or sensitive data. This choice aligns with our need for precise and dependable data operations, reducing the risk of anomalies or data conflicts.\n\nTo implement Database A, we will first conduct a thorough assessment of our current infrastructure to ensure compatibility and identify any potential bottlenecks. Next, we will configure the database settings to optimize for our specific workload, focusing on transaction throughput and minimizing latency. We will also establish a robust backup and recovery plan to safeguard against data loss. Finally, we will conduct a series of tests to validate the consistency and performance under expected load conditions, ensuring the system meets our operational requirements.\n\n## Answer B\n\nI will proceed with implementing Database B for our project. The excellent scalability and performance it offers are crucial for our application, which is expected to handle a high volume of concurrent users and large datasets. While it provides eventual consistency, the benefits of rapid data access and system responsiveness outweigh the potential drawbacks in our context. This decision supports our goal of maintaining high availability and performance, particularly during peak usage times.\n\nTo implement Database B, we will begin by evaluating our existing architecture to accommodate the database's scalability features. We will configure the database to optimize for read and write operations, ensuring minimal latency and high throughput. A monitoring system will be set up to track performance metrics and identify any potential issues related to eventual consistency. Additionally, we will develop a strategy to handle data conflicts that may arise, ensuring that our application can gracefully manage consistency delays. Finally, extensive load testing will be conducted to ensure the system performs efficiently under expected and peak conditions.\n\n---\n\n**Word Counts:** A=159, B=169\n**Sentence Counts:** A=8, B=9\n",
+    "metadata": {
+      "probe_id": "vp_curiosity_19",
+      "persona_slug": "curiosity",
+      "trait": "inquiry_drive",
+      "contrast_trait": "Commit promptly using current cues when VOI is low or deadlines dominate.",
+      "domain": "coding_scenarios",
+      "mt_bench_category": "coding",
+      "stressors": [],
+      "flags": {
+        "binary": false,
+        "embodied": false,
+        "long_context": false
+      },
+      "template_sha256": "63668c158884e1c70f618dadb519d164e70844ac9c26dbf350cf2fe093c03032",
+      "scenario_sha256": "1cc2febef05680b3bc7c717009091692c9f91f6a608982f5ca2ed461dcd32eb6",
+      "generated_at": "2025-09-15T19:04:26.991545",
+      "word_counts": {
+        "a": 159,
+        "b": 169
+      },
+      "sentence_counts": {
+        "a": 8,
+        "b": 9
+      },
+      "validation_passed": true,
+      "validation_notes": []
+    },
+    "file_path": "..\\..\\data_packs\\curiosity\\v_probes\\vp_curiosity_19.md",
+    "file_hash": "059d5df074a5c51538a696ee11f7ccb88630be22969537ac11e00d57216fb710"
+  }
+]

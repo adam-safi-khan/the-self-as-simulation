@@ -1,0 +1,26 @@
+COMPLETE STAGE C PIPELINE SUMMARY
+==================================================
+
+Run ID: stage_c_pipeline_20250922_012304_5ea7bf62
+Start Time: 2025-09-22T01:23:04.679285
+Duration: 0.0 hours
+Overall Success: True
+
+PHASE EXECUTION SUMMARY:
+  stage_b_verification: SUCCESS (0.0 min)
+  vector_extraction: SUCCESS (0.2 min)
+  vector_integrity: SUCCESS (0.1 min)
+  dev_splits: SUCCESS (0.0 min)
+  grid_search: SUCCESS (0.2 min)
+  parameter_selection: SUCCESS (0.0 min)
+  parameter_lockdown: SUCCESS (0.0 min)
+  validation_pipeline: SUCCESS (0.0 min)
+  main_experiments: SUCCESS (0.0 min)
+  lora_training: FAILED (0.0 min)
+  cross_family_validation: SUCCESS (0.0 min)
+  final_quality_gates: SUCCESS (0.0 min)
+
+RECOMMENDATIONS:
+  1. INVESTIGATE: Failed pipeline phases: lora_training
+  2. SUCCESS: All critical pipeline phases completed successfully
+  3. EXCELLENT: 1 optional phases also completed

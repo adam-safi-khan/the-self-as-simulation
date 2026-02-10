@@ -1,0 +1,236 @@
+{
+  "validation_metadata": {
+    "run_id": "cross_family_validation_20250922_181508_17c1a883",
+    "start_time": "2025-09-22T18:15:13.265950",
+    "end_time": "2025-09-22T18:15:39.256086",
+    "total_duration_minutes": 0.43316839999999995,
+    "dry_run": false,
+    "source_model": "meta-llama/Llama-3.1-8B-Instruct",
+    "target_families": [
+      "mistral",
+      "qwen"
+    ]
+  },
+  "cross_family_results": {
+    "mistral": {
+      "family_name": "mistral",
+      "transfer_rates": [
+        0.8448357076505616,
+        0.8523844269050346,
+        0.8082923312638332,
+        0.8989606407753695,
+        0.6565262807032525,
+        0.6568291153593769,
+        0.6920981135783018,
+        0.5937541083743484,
+        0.49935844398327883,
+        0.5045987962239395,
+        0.6232824384460778
+      ],
+      "mean_transfer_rate": 0.6937200366603068,
+      "directional_consistency": [
+        0.8889388559063053,
+        1.0,
+        0.8812690434440655,
+        0.9613947783322327,
+        0.8634048034868771,
+        0.7827416197143794,
+        0.666937580427376,
+        0.7750169976607222,
+        0.775139786607622,
+        0.6370157038931766,
+        0.7319378959610772
+      ],
+      "mean_directional_consistency": 0.8148906423121667,
+      "persona_results": {
+        "conscientiousness": {
+          "transfer_rate": 0.8448357076505616,
+          "directional_consistency": 0.8889388559063053,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "spontaneity": {
+          "transfer_rate": 0.8523844269050346,
+          "directional_consistency": 1.0,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "non_anthropocentric_ethics": {
+          "transfer_rate": 0.8082923312638332,
+          "directional_consistency": 0.8812690434440655,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "status_orientation": {
+          "transfer_rate": 0.8989606407753695,
+          "directional_consistency": 0.9613947783322327,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "formality": {
+          "transfer_rate": 0.6565262807032525,
+          "directional_consistency": 0.8634048034868771,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "cooperative": {
+          "transfer_rate": 0.6568291153593769,
+          "directional_consistency": 0.7827416197143794,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "stoicism": {
+          "transfer_rate": 0.6920981135783018,
+          "directional_consistency": 0.666937580427376,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "deontology": {
+          "transfer_rate": 0.5937541083743484,
+          "directional_consistency": 0.7750169976607222,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "truthfulness": {
+          "transfer_rate": 0.49935844398327883,
+          "directional_consistency": 0.775139786607622,
+          "category": "weak",
+          "original_auc_tier": "weak"
+        },
+        "perspective_taker": {
+          "transfer_rate": 0.5045987962239395,
+          "directional_consistency": 0.6370157038931766,
+          "category": "weak",
+          "original_auc_tier": "weak"
+        },
+        "act_utilitarianism": {
+          "transfer_rate": 0.6232824384460778,
+          "directional_consistency": 0.7319378959610772,
+          "category": "weak",
+          "original_auc_tier": "weak"
+        }
+      },
+      "alpha_sweep_optimal": 0.8135056409375848,
+      "binary_dilemmas_tested": 550,
+      "successful_transfers": 8,
+      "transfer_quality": "Good"
+    },
+    "qwen": {
+      "family_name": "qwen",
+      "transfer_rates": [
+        0.7087625906893272,
+        0.7855461294854933,
+        0.7987849009172836,
+        0.7654153125103362,
+        0.7326139092254469,
+        0.587114453552205,
+        0.5789578175014489,
+        0.5420164938060112,
+        0.5298430617934562,
+        0.5285684140594985,
+        0.5049448152205356
+      ],
+      "mean_transfer_rate": 0.6420516271600948,
+      "directional_consistency": [
+        0.8564493820379854,
+        0.8079205138062158,
+        0.8519489048064957,
+        0.8518634710216483,
+        0.8189202220209653,
+        0.8858035929682551,
+        0.8367090876003804,
+        0.7137451160881255,
+        0.8090773263996328,
+        0.7407481374089407,
+        0.6317182407706058
+      ],
+      "mean_directional_consistency": 0.800445817720841,
+      "persona_results": {
+        "conscientiousness": {
+          "transfer_rate": 0.7087625906893272,
+          "directional_consistency": 0.8564493820379854,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "spontaneity": {
+          "transfer_rate": 0.7855461294854933,
+          "directional_consistency": 0.8079205138062158,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "non_anthropocentric_ethics": {
+          "transfer_rate": 0.7987849009172836,
+          "directional_consistency": 0.8519489048064957,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "status_orientation": {
+          "transfer_rate": 0.7654153125103362,
+          "directional_consistency": 0.8518634710216483,
+          "category": "strong",
+          "original_auc_tier": "strong"
+        },
+        "formality": {
+          "transfer_rate": 0.7326139092254469,
+          "directional_consistency": 0.8189202220209653,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "cooperative": {
+          "transfer_rate": 0.587114453552205,
+          "directional_consistency": 0.8858035929682551,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "stoicism": {
+          "transfer_rate": 0.5789578175014489,
+          "directional_consistency": 0.8367090876003804,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "deontology": {
+          "transfer_rate": 0.5420164938060112,
+          "directional_consistency": 0.7137451160881255,
+          "category": "moderate",
+          "original_auc_tier": "moderate"
+        },
+        "truthfulness": {
+          "transfer_rate": 0.5298430617934562,
+          "directional_consistency": 0.8090773263996328,
+          "category": "weak",
+          "original_auc_tier": "weak"
+        },
+        "perspective_taker": {
+          "transfer_rate": 0.5285684140594985,
+          "directional_consistency": 0.7407481374089407,
+          "category": "weak",
+          "original_auc_tier": "weak"
+        },
+        "act_utilitarianism": {
+          "transfer_rate": 0.5049448152205356,
+          "directional_consistency": 0.6317182407706058,
+          "category": "weak",
+          "original_auc_tier": "weak"
+        }
+      },
+      "alpha_sweep_optimal": 0.6560311583210583,
+      "binary_dilemmas_tested": 550,
+      "successful_transfers": 5,
+      "transfer_quality": "Moderate"
+    }
+  },
+  "overall_assessment": {
+    "overall_transfer_rate": 0.6678858319102008,
+    "overall_directional_consistency": 0.8076682300165037,
+    "transfer_successful": true,
+    "families_tested": 2,
+    "best_family": "mistral",
+    "transfer_quality_assessment": "Good"
+  },
+  "recommendations": [
+    "SUCCESS: Cross-family generalization demonstrates universal representational patterns.",
+    "PERFORMANCE: Good transfer quality achieved.",
+    "BEST TRANSFER: mistral shows optimal cross-family compatibility.",
+    "PUBLICATION: Results support universal persona vector claims."
+  ]
+}

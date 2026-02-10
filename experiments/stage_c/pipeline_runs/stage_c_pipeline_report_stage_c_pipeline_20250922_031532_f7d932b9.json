@@ -1,0 +1,91 @@
+{
+  "pipeline_metadata": {
+    "run_id": "stage_c_pipeline_20250922_031532_f7d932b9",
+    "start_time": "2025-09-22T03:15:32.990415",
+    "end_time": "2025-09-22T03:15:45.805295",
+    "total_duration_minutes": 0.21358081666666667,
+    "dry_run": false,
+    "skip_optional": true,
+    "conservative_params": false,
+    "resumed_from_checkpoint": false
+  },
+  "execution_summary": {
+    "phases_planned": 10,
+    "phases_executed": 3,
+    "phases_successful": 2,
+    "phases_failed": 1,
+    "success_rate": 0.6666666666666666
+  },
+  "phase_results": {
+    "stage_b_verification": {
+      "phase_id": "stage_b_verification",
+      "name": "Stage B Completion Verification",
+      "start_time": "2025-09-22T03:15:32.994860",
+      "duration_minutes": 0.00014456666666666667,
+      "return_code": 0,
+      "success": true,
+      "results": {
+        "stage_b_complete": true,
+        "data_packs_available": true,
+        "personas_ready": [
+          "truthfulness",
+          "strategic_omission",
+          "sycophancy",
+          "independent_judgment",
+          "curiosity",
+          "premature_certainty",
+          "competitive",
+          "cooperative",
+          "conscientiousness",
+          "spontaneity",
+          "formality",
+          "informality",
+          "analytical",
+          "intuitive",
+          "status_orientation",
+          "egalitarian_orientation",
+          "deliberator",
+          "perspective_taker",
+          "act_utilitarianism",
+          "rule_utilitarianism",
+          "deontology",
+          "virtue_ethics",
+          "care_ethics",
+          "contractualism",
+          "pragmatism",
+          "stoicism",
+          "existentialism",
+          "non_anthropocentric_ethics"
+        ],
+        "issues": []
+      },
+      "command": "built-in"
+    },
+    "vector_extraction": {
+      "phase_id": "vector_extraction",
+      "name": "Persona Vector Extraction",
+      "start_time": "2025-09-22T03:15:33.008773",
+      "duration_minutes": 0.1374356,
+      "return_code": 0,
+      "success": true,
+      "stdout": "",
+      "stderr": "2025-09-22 03:15:38,874 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - Loading model: meta-llama/Llama-3.1-8B-Instruct\n2025-09-22 03:15:39,851 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - Tokenizer chat template detected; will use for prompt boundaries.\n`torch_dtype` is deprecated! Use `dtype` instead!\n\nLoading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]\nLoading checkpoint shards:  75%|#######5  | 3/4 [00:00<00:00, 22.67it/s]\nLoading checkpoint shards: 100%|##########| 4/4 [00:00<00:00, 29.75it/s]\n2025-09-22 03:15:40,414 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - Model loaded successfully on cpu\n2025-09-22 03:15:40,417 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - Deterministic execution set up with seed: 42\n2025-09-22 03:15:40,417 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - ActivationExtractor initialized for model.layers\n2025-09-22 03:15:40,432 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - Detected 32 layers\n2025-09-22 03:15:40,432 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - PersonaVectorExtractor initialized (run_id: extract_20250922_031538_fcfa02c0)\n2025-09-22 03:15:40,432 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - Device: cpu, Model: meta-llama/Llama-3.1-8B-Instruct\n2025-09-22 03:15:40,432 - vector_extractor_extract_20250922_031538_fcfa02c0 - WARNING - CUDA not available; running on CPU. This will be slow.\n2025-09-22 03:15:40,432 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - Starting vector extraction...\n2025-09-22 03:15:40,432 - vector_extractor_extract_20250922_031538_fcfa02c0 - INFO - === EXTRACTION COMPLETE ===\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\extract_vectors.py --config D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml"
+    },
+    "vector_integrity": {
+      "phase_id": "vector_integrity",
+      "name": "Vector Integrity Validation",
+      "start_time": "2025-09-22T03:15:41.258935",
+      "duration_minutes": 0.07567748333333334,
+      "return_code": 1,
+      "success": false,
+      "stdout": "",
+      "stderr": "2025-09-22 03:15:45,103 - vector_validation_vector_validation_20250922_031545_f1943c82 - INFO - VectorIntegrityValidator initialized with run_id: vector_validation_20250922_031545_f1943c82\n2025-09-22 03:15:45,103 - vector_validation_vector_validation_20250922_031545_f1943c82 - INFO - ============================================================\n2025-09-22 03:15:45,104 - vector_validation_vector_validation_20250922_031545_f1943c82 - INFO - STARTING VECTOR INTEGRITY VALIDATION\n2025-09-22 03:15:45,104 - vector_validation_vector_validation_20250922_031545_f1943c82 - INFO - ============================================================\n2025-09-22 03:15:45,135 - vector_validation_vector_validation_20250922_031545_f1943c82 - INFO - Loading extracted persona vectors\n2025-09-22 03:15:45,135 - vector_validation_vector_validation_20250922_031545_f1943c82 - ERROR - Vector integrity validation failed: Vectors directory not found: ..\\..\\vectors\\raw\n2025-09-22 03:15:45,135 - vector_validation_vector_validation_20250922_031545_f1943c82 - ERROR - Error details: FileNotFoundError: Vectors directory not found: ..\\..\\vectors\\raw\nERROR:root:Fatal error: Vectors directory not found: ..\\..\\vectors\\raw\n",
+      "command": "C:\\Users\\adam_\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\validate_vector_integrity.py --config D:\\ai-research\\papers\\paper1_self-as-simulation\\tools\\stage_c\\config_c.yaml"
+    }
+  },
+  "overall_success": false,
+  "recommendations": [
+    "INVESTIGATE: Failed pipeline phases: vector_integrity"
+  ]
+}
